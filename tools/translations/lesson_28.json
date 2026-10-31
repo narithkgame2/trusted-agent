@@ -1,0 +1,218 @@
+{
+  "id": 18,
+  "week": 4,
+  "title": "Pipeline & deal management",
+  "short": "Pipeline Management",
+  "objectives": [
+    "Know the pipeline stages and what moves each one",
+    "Manage many clients at once without losing quality",
+    "Decide which leads get your time, and which to park or close"
+  ],
+  "sections": [
+    {
+      "label": "Pipeline stages",
+      "heading": "Every client is at a stage. Know which one",
+      "body": "Managing a pipeline is not about tracking. It is about knowing what each client needs next, and delivering it. 20 leads managed precisely beat 50 managed loosely.",
+      "table": {
+        "headers": [
+          "Stage",
+          "Meaning",
+          "What the client needs next"
+        ],
+        "rows": [
+          [
+            "New lead",
+            "First contact, not yet qualified",
+            "The 5-minute qualification"
+          ],
+          [
+            "Qualified",
+            "Client type, budget and timeline confirmed",
+            "A shortlist and first proposal within 48 hours"
+          ],
+          [
+            "Presented",
+            "Projects shown, first proposal sent",
+            "Answers to concerns, a site visit offer"
+          ],
+          [
+            "Site visited",
+            "Viewing done",
+            "A summary, then a contract review or a better match"
+          ],
+          [
+            "Proposal sent",
+            "Full written proposal delivered",
+            "Space to decide, a useful check-in at 7 days"
+          ],
+          [
+            "Legal review",
+            "Contract with the client's lawyer",
+            "Help the review, answer questions, don't rush"
+          ],
+          [
+            "Ready to close",
+            "Client has confirmed",
+            "The booking deposit and a clear timeline"
+          ],
+          [
+            "Closed",
+            "Booking paid, contract signed",
+            "Handover help, property management set-up"
+          ],
+          [
+            "Parked",
+            "Not ready, 6+ months away",
+            "A light update every 4 to 6 weeks"
+          ]
+        ]
+      },
+      "short": "Know what each client needs next. 20 leads managed well beat 50 managed loosely.",
+      "photo": {
+        "src": "img/learn-28-0.jpg",
+        "alt": "Every client is at a stage. Know which one"
+      }
+    },
+    {
+      "label": "Your time",
+      "heading": "Who deserves your time this week",
+      "body": "Most agents spread their time evenly. That's a mistake. Put your time where your action moves a deal forward. The rest get a light touch.",
+      "rules": [
+        {
+          "title": "High focus",
+          "detail": "Qualified leads who have seen at least one project and plan to decide within 3 months. Work on these every day."
+        },
+        {
+          "title": "Keep warm",
+          "detail": "Qualified, but 3 to 6 months away. A weekly or fortnightly check-in with something useful. No heavy selling."
+        },
+        {
+          "title": "Parked",
+          "detail": "6+ months away, or missing something important. A monthly update, like a market figure or a new project. No meetings until they re-qualify."
+        },
+        {
+          "title": "Close politely",
+          "detail": "No clear budget, unrealistic yield (15% net or more) or a nominee request. Close politely and don't invest time."
+        }
+      ],
+      "short": "Put your time where it moves a deal forward. The rest get a light touch.",
+      "photo": {
+        "src": "img/learn-28-1.jpg",
+        "alt": "Who deserves your time this week"
+      }
+    },
+    {
+      "label": "Weekly review",
+      "heading": "Know your numbers before you're asked",
+      "body": "Good managers review these numbers every week. Know yours before anyone asks.",
+      "grid": [
+        [
+          "Leads this week",
+          "New first contacts, with the source: Realestate.com.kh (REAKH), referral, social media, walk-in"
+        ],
+        [
+          "Qualification rate",
+          "The share of leads that pass qualification. A low rate means you're talking to the wrong people"
+        ],
+        [
+          "Site visits",
+          "Qualified leads who have seen a project in person. The best predictor of closings"
+        ],
+        [
+          "Proposals sent",
+          "Every qualified client gets one within 48 hours"
+        ],
+        [
+          "Closings",
+          "Deposits paid and contracts in progress. The result that counts"
+        ],
+        [
+          "Pipeline value",
+          "The total value of all active qualified leads. Know this number"
+        ]
+      ],
+      "short": "Know your weekly numbers before anyone asks.",
+      "photo": {
+        "src": "img/learn-28-2.jpg",
+        "alt": "Know your numbers before you're asked"
+      }
+    }
+  ],
+  "roleplay": {
+    "scenario": "Your weekly pipeline review with your manager",
+    "instructions": "One person plays the manager, one plays the agent. Then swap.",
+    "turns": [
+      {
+        "client": [
+          "Walk me through your pipeline. How many qualified leads do you have this week?"
+        ],
+        "agent": "*Seven* qualified leads. \u2027\u2027\u2027 *Three* have proposals from last week. \u2027\u2027\u2027 *Two* have seen a site, \u2027\u2027\u2027 and are reviewing the *contract*.",
+        "who": "Manager"
+      },
+      {
+        "client": [],
+        "agent": "*One* is ready to close: \u2027\u2027\u2027 the deposit is due *Friday*. \u2027\u2027\u2027 And *one* is now parked: \u2027\u2027\u2027 their timeline moved to the *end* of the year. \u2198"
+      },
+      {
+        "client": [
+          "And the three with proposals?"
+        ],
+        "agent": "The German investor asked about *Capital Gains Tax*. \u2027\u2027\u2027 I'm sending the worked example *today*. \u2027\u2027\u2027 The Japanese couple hasn't replied in *six* days, \u2027\u2027\u2027 so this afternoon I'm sending them the new *pre-sale* news.",
+        "who": "Manager"
+      },
+      {
+        "client": [],
+        "agent": "The overseas Cambodian family \u2027\u2027\u2027 needs *one* more week \u2027\u2027\u2027 to talk it *through*. \u2198"
+      }
+    ],
+    "note": "Was the agent specific? Did they know where each lead stands, and what it needs next?",
+    "debrief": "Pipeline discipline is what separates a productive week from a reactive one. If you don't know every qualified lead's status by Monday morning, you are already behind."
+  },
+  "quiz": [
+    {
+      "q": "A client has sat at \"proposal sent\" for 10 days with no reply. You:",
+      "opts": [
+        "Mark them lost",
+        "Send a useful check-in with something new, not pressure",
+        "Call every day",
+        "Resend with a lower price"
+      ],
+      "correct": 1,
+      "explain": "Ten days of silence is normal. Something new, like a quota update or an answered question, reopens the conversation."
+    },
+    {
+      "q": "Which lead gets the most of your time this week?",
+      "opts": [
+        "A new $500K enquiry with no timeline",
+        "A qualified lead who saw a site 5 days ago, plans to decide in 2 months and asked about the contract",
+        "A parked lead from 6 months ago",
+        "An overseas lead silent for 3 weeks"
+      ],
+      "correct": 1,
+      "explain": "Put your time where your next action can move the deal to the next stage."
+    },
+    {
+      "q": "Which leads do you close politely?",
+      "opts": [
+        "Clients who ask many questions",
+        "Clients 6 months away",
+        "No clear budget, net expectations of 15% or more, or nominee requests",
+        "Clients from certain countries"
+      ],
+      "correct": 2,
+      "explain": "These leads take time and put your standards at risk."
+    },
+    {
+      "q": "Which number best predicts upcoming closings?",
+      "opts": [
+        "New leads",
+        "Messages sent",
+        "Site visits by qualified leads",
+        "Proposals sent"
+      ],
+      "correct": 2,
+      "explain": "A qualified client who has seen a project and has a short timeline is the closest thing to a sale."
+    }
+  ],
+  "reflection": "Write your honest pipeline review for this week: how many qualified leads, what stage each is at, and the one action each needs."
+}

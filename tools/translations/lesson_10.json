@@ -1,0 +1,54 @@
+{
+  "id": "d1",
+  "week": "1.7",
+  "title": "The ground-floor unit",
+  "short": "The ground-floor unit",
+  "review": true,
+  "decision": {
+    "situation": "A Japanese client loves unit G-02: ground floor, private garden, perfect layout. The developer's sales manager tells you quietly: \u201cDon't worry, we can find a way for foreigners.\u201d",
+    "svg": "d-garden",
+    "steps": [
+      {
+        "prompt": "What do you do?",
+        "options": [
+          {
+            "t": "Trust the developer. They know the rules.",
+            "v": "wrong",
+            "result": "The developer isn't the one giving the advice. A ground-floor unit can't be registered in the client's own name, so it needs a proper legal route, checked by a lawyer, not a promise."
+          },
+          {
+            "t": "Tell the client it can't be in their own name, and explain both paths: one floor up, or a legal route with a lawyer.",
+            "v": "best",
+            "result": "Exact, then options. The client decides with the full picture."
+          },
+          {
+            "t": "Say nothing for now and let the lawyer raise it later.",
+            "v": "risky",
+            "result": "Delaying a hard truth feels polite, but the client keeps falling for a unit they can't own in their name, and trust breaks later."
+          }
+        ]
+      },
+      {
+        "prompt": "The client says: \u201cBut I really want the garden.\u201d Now?",
+        "options": [
+          {
+            "t": "Suggest buying it in a Cambodian friend's name.",
+            "v": "wrong",
+            "result": "A nominee puts the client's money in one person's hands. A professional agent never arranges it."
+          },
+          {
+            "t": "Show both: a 1st-floor unit with a big terrace, and the legal routes, with your manager and an independent lawyer.",
+            "v": "best",
+            "result": "Redirect, don't reject. A legal route exists. Make sure it's done properly, by people qualified to do it."
+          },
+          {
+            "t": "Tell them you can't help with that.",
+            "v": "risky",
+            "result": "Not true, and a dead end. There are legal routes, and there may be a better unit. Offer real options."
+          }
+        ]
+      }
+    ],
+    "principle": "A hard rule gets an exact answer, then real options. Redirect, don't reject."
+  }
+}

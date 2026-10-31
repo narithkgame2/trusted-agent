@@ -1,0 +1,184 @@
+{
+  "Risk before return": [
+    "L16.s[0].f[1].title",
+    "L22.s[1].f[1].title"
+  ],
+  "No pressure": [
+    "L16.s[0].f[3].title",
+    "L22.s[1].f[3].title"
+  ],
+  "\"Don't worry about CGT\"": [
+    "L18.s[2].table.cell",
+    "L22.s[2].table.cell"
+  ],
+  "Understand how Japanese investors think about risk and decisions": [
+    "L22.obj[0]"
+  ],
+  "Know the protocol for every stage of a Japanese investor conversation": [
+    "L22.obj[1]"
+  ],
+  "Match your tone, evidence and follow-up to Japanese professional standards": [
+    "L22.obj[2]"
+  ],
+  "Understanding the client": [
+    "L22.s[0].label",
+    "L23.s[0].label"
+  ],
+  "Who you're talking to": [
+    "L22.s[0].heading"
+  ],
+  "Usually 40 to 65, high income, low risk tolerance. Stability over high returns, and evidence before deciding.": [
+    "L22.s[0].short"
+  ],
+  "Japanese investors in Cambodia are usually professionals aged 40 to 65 with a high income and low risk tolerance. They prefer stability over high returns, think long term, distrust urgency, and need evidence they can check before they decide.": [
+    "L22.s[0].body"
+  ],
+  "Age: usually 40 to 65. Income: high. Risk tolerance: low": [
+    "L22.s[0].box[0]"
+  ],
+  "Main goal: stable passive income and a safe capital": [
+    "L22.s[0].box[1]"
+  ],
+  "Decision style: structured, evidence-based, often with the family": [
+    "L22.s[0].box[2]"
+  ],
+  "Best fit: completed buildings by a Japanese developer or with Japanese management, and a verified delivery record": [
+    "L22.s[0].box[3]"
+  ],
+  "The protocol": [
+    "L22.s[1].label"
+  ],
+  "This exact order, every time": [
+    "L22.s[1].heading"
+  ],
+  "With Japanese investors the order never changes. Yield before risk ends the trust.": [
+    "L22.s[1].short"
+  ],
+  "With Japanese investors, the order is not flexible. Showing yield before risk signals inexperience and ends the trust at once.": [
+    "L22.s[1].body"
+  ],
+  "Open with respect, not a product": [
+    "L22.s[1].r[0].title"
+  ],
+  "\"Thank you for your time today. Before I share anything about our projects, I'd like to understand your goals and concerns.\"": [
+    "L22.s[1].r[0].detail"
+  ],
+  "Never mention a project in your first sentence.": [
+    "L22.s[1].r[0].action"
+  ],
+  "Never rush a decision": [
+    "L22.s[1].r[1].title"
+  ],
+  "\"I need to discuss this with my family\" is normal, not a stall. Respect it and set up a second meeting.": [
+    "L22.s[1].r[1].detail"
+  ],
+  "Say: \"Of course. Take the time you need. I'll prepare a written summary for that conversation.\"": [
+    "L22.s[1].r[1].action"
+  ],
+  "Respectful open": [
+    "L22.s[1].f[0].title"
+  ],
+  "No product talk yet": [
+    "L22.s[1].f[0].sub"
+  ],
+  "Always, no exceptions": [
+    "L22.s[1].f[1].sub"
+  ],
+  "2 options at most": [
+    "L22.s[1].f[2].title"
+  ],
+  "With verified evidence": [
+    "L22.s[1].f[2].sub"
+  ],
+  "Family consultation is normal": [
+    "L22.s[1].f[3].sub"
+  ],
+  "Same-day written summary": [
+    "L22.s[1].f[4].title"
+  ],
+  "Non-negotiable": [
+    "L22.s[1].f[4].sub"
+  ],
+  "Language and evidence": [
+    "L22.s[2].label"
+  ],
+  "What to say, and never say": [
+    "L22.s[2].heading"
+  ],
+  "Precision matters more with this client than with any other.": [
+    "L22.s[2].short",
+    "L22.s[2].body"
+  ],
+  "Never say": [
+    "L22.s[2].table.h"
+  ],
+  "Say instead": [
+    "L22.s[2].table.h"
+  ],
+  "\"Guaranteed 8% return\"": [
+    "L22.s[2].table.cell"
+  ],
+  "\"On verified data, net yield is 5 to 7%\"": [
+    "L22.s[2].table.cell"
+  ],
+  "\"Buy now, prices are rising\"": [
+    "L22.s[2].table.cell"
+  ],
+  "\"Four major projects launched in early 2026. Here is the data on timing\"": [
+    "L22.s[2].table.cell"
+  ],
+  "\"This is a great opportunity\"": [
+    "L22.s[2].table.cell"
+  ],
+  "\"This developer has a verified delivery record. Here are the facts\"": [
+    "L22.s[2].table.cell"
+  ],
+  "\"Capital Gains Tax applies when you sell. Here is the calculation for you\"": [
+    "L22.s[2].table.cell"
+  ],
+  "\"Other Japanese investors are buying\"": [
+    "L22.s[2].table.cell"
+  ],
+  "Never use social pressure. Show data instead": [
+    "L22.s[2].table.cell"
+  ],
+  "With a Japanese investor, when do you disclose risk?": [
+    "L22.quiz[0].prompt"
+  ],
+  "Risk before return, with no exceptions. It is the most important rule for this client.": [
+    "L22.quiz[0].why"
+  ],
+  "A Japanese client says \"I need to discuss this with my family.\" This means:": [
+    "L22.quiz[1].prompt"
+  ],
+  "Family consultation is normal. Respect it and prepare a written summary they can take home.": [
+    "L22.quiz[1].why"
+  ],
+  "Which kind of project fits a cautious Japanese investor best?": [
+    "L22.quiz[2].prompt"
+  ],
+  "A Japanese developer or Japanese management, plus a verified delivery record, are the strongest trust signals for this client.": [
+    "L22.quiz[2].why"
+  ],
+  "What must follow every meeting with a Japanese investor?": [
+    "L22.quiz[3].prompt"
+  ],
+  "A same-day written summary is required. It is the professionalism this client expects.": [
+    "L22.quiz[3].why"
+  ],
+  "Write the first 3 sentences you would say to open a meeting with a 55-year-old Japanese investor, building trust before any product is mentioned.": [
+    "L22.reflection"
+  ],
+  "Opening a first meeting with a Japanese investor": [
+    "L22.rp.scenario"
+  ],
+  "Risk before return, never the reverse.": [
+    "L22.rp.instructions"
+  ],
+  "Was risk mentioned before any return figure? Did the agent use verified data instead of enthusiasm?": [
+    "L22.rp.note"
+  ],
+  "Risk before return, evidence before enthusiasm. This order is why a Japanese client trusts one agent over another.": [
+    "L22.rp.debrief"
+  ]
+}

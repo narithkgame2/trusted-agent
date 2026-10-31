@@ -1,0 +1,163 @@
+{
+  "id": 22,
+  "week": "3.5",
+  "title": "Listings & sellers",
+  "short": "Listings & Sellers",
+  "objectives": [
+    "Check the seller and the title before you list",
+    "Price a listing with evidence, not hope",
+    "Agree clear terms with the seller in writing"
+  ],
+  "sections": [
+    {
+      "label": "Check before you list",
+      "heading": "No title check, no listing",
+      "body": "Before you list a property, see the original title, check that the seller's ID matches the name on it, and ask whether a bank holds the title for a loan. Listing a property the seller can't legally sell harms every buyer who sees it.",
+      "short": "See the original title, match the seller's ID, and ask about loans. Then list.",
+      "flow": [
+        {
+          "title": "See the original title",
+          "sub": "Not a photo, not a copy"
+        },
+        {
+          "title": "Match the ID",
+          "sub": "The seller's ID matches the name on the title"
+        },
+        {
+          "title": "Ask about loans",
+          "sub": "Does a bank hold the title?"
+        },
+        {
+          "title": "Check the building",
+          "sub": "Title type, foreign quota, management fees"
+        }
+      ],
+      "rules": [
+        {
+          "title": "The seller must be the owner",
+          "detail": "If someone sells \"for a relative\", ask for a legal power of attorney, and have a lawyer check it.",
+          "action": "No owner and no power of attorney: no listing."
+        }
+      ],
+      "photo": {
+        "src": "img/learn-32-0.jpg",
+        "alt": "No title check, no listing"
+      }
+    },
+    {
+      "label": "Pricing with evidence",
+      "heading": "Price from real sales, not from hope",
+      "body": "Sellers often want the highest number they have heard. Show recent prices per square meter for similar units in the same building or area, and agree a price that will actually sell.",
+      "short": "Show recent prices per square meter nearby. Agree a price that will actually sell.",
+      "before": {
+        "text": "Sure, we can list it at $180,000. Let's see what happens."
+      },
+      "now": {
+        "text": "Similar units here sold at $1,900 to $2,000 per square meter. At 65 square meters, that's about $124,000 to $130,000."
+      },
+      "pairWhy": "Evidence protects the seller from months on the market, and protects your name.",
+      "rules": [
+        {
+          "title": "Bring three comparables",
+          "detail": "Three recent sales or listings in the same building or street, per square meter.",
+          "action": "Bring a one-page price sheet to the meeting."
+        }
+      ],
+      "photo": {
+        "src": "img/learn-32-1.jpg",
+        "alt": "Price from real sales, not from hope"
+      }
+    },
+    {
+      "label": "Terms in writing",
+      "heading": "Agree the terms before the first viewing",
+      "body": "Write down the asking price, your commission and who pays it, whether the listing is exclusive, and for how long. Clear terms prevent arguments at the worst moment: when a buyer appears.",
+      "short": "Price, commission, exclusive or not, and for how long. In writing, before any viewing.",
+      "box": {
+        "title": "The listing agreement",
+        "lines": [
+          "Asking price, and the lowest price the seller accepts",
+          "Your commission, and who pays it (usually the seller)",
+          "Exclusive or open, and for how long",
+          "Who holds the keys and arranges viewings"
+        ]
+      },
+      "photo": {
+        "src": "img/learn-32-2.jpg",
+        "alt": "Agree the terms before the first viewing"
+      }
+    }
+  ],
+  "roleplay": {
+    "scenario": "A seller wants a price the market won't pay",
+    "turns": [
+      {
+        "client": [
+          "My neighbor says I can get $180,000 for my condo."
+        ],
+        "agent": "I *understand*. \u2027\u2027\u2027 Let me show you *real* sales. \u2027\u2027\u2027 Similar units here sold at about *1,900* to *2,000* dollars per square meter."
+      },
+      {
+        "client": [
+          "So what does that mean for me?"
+        ],
+        "agent": "At *65* square meters, \u2027\u2027\u2027 about *124* to *130* thousand. \u2027\u2027\u2027 Priced *there*, \u2027\u2027\u2027 it can sell in *weeks*, \u2027\u2027\u2027 not months."
+      },
+      {
+        "client": [
+          "And if I want more?"
+        ],
+        "agent": "We can *start* a little higher. \u2027\u2027\u2027 I'll share every buyer's *feedback* with you, \u2027\u2027\u2027 every *week*."
+      }
+    ],
+    "note": "Did the agent use evidence instead of opinion, and stay calm?",
+    "debrief": "Numbers move a seller. Opinions start an argument."
+  },
+  "quiz": [
+    {
+      "q": "Before listing a condo, what must you see?",
+      "opts": [
+        "A photo of the title",
+        "The original title and the seller's ID",
+        "Only the floor plan",
+        "The developer's brochure"
+      ],
+      "correct": 1,
+      "explain": "The original title, and an ID that matches it. Photos and copies can be faked."
+    },
+    {
+      "q": "A man wants to sell his sister's unit for her. What do you need?",
+      "opts": [
+        "Nothing, his word is enough",
+        "A legal power of attorney, checked by a lawyer",
+        "Only his ID",
+        "A deposit from him"
+      ],
+      "correct": 1,
+      "explain": "Only the owner, or someone with a valid power of attorney, can sell."
+    },
+    {
+      "q": "How do you agree a price with a seller?",
+      "opts": [
+        "Use the highest price they heard",
+        "Show recent prices per square meter for similar units",
+        "Promise any price to win the listing",
+        "Let the buyer decide"
+      ],
+      "correct": 1,
+      "explain": "Evidence sets a price that sells, and keeps your name clean."
+    },
+    {
+      "q": "Why put the listing terms in writing?",
+      "opts": [
+        "It's optional",
+        "To avoid arguments when a buyer appears",
+        "To charge more later",
+        "Only for foreign sellers"
+      ],
+      "correct": 1,
+      "explain": "Written terms protect the seller, the buyer and you."
+    }
+  ],
+  "reflection": "Think of a seller you met. What evidence would you bring to agree a realistic price?"
+}

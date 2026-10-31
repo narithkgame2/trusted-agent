@@ -1,0 +1,54 @@
+{
+  "id": "d3",
+  "week": "1.7",
+  "title": "The extra commission",
+  "short": "The extra commission",
+  "review": true,
+  "decision": {
+    "situation": "A developer offers you a personal bonus if you bring clients to their new project. Your client wants hands-off rental income, and a completed, managed condo fits that much better.",
+    "svg": "d-bonus",
+    "steps": [
+      {
+        "prompt": "What do you recommend to the client?",
+        "options": [
+          {
+            "t": "The developer's project. The bonus is good money.",
+            "v": "wrong",
+            "result": "One client who feels sold to tells others not to trust you. The bonus costs more than it pays."
+          },
+          {
+            "t": "The completed, managed condo, because it fits the client's goal.",
+            "v": "best",
+            "result": "Recommend what fits the client. That is the whole point of an advisor."
+          },
+          {
+            "t": "Both, and let the client choose.",
+            "v": "risky",
+            "result": "Showing an option that doesn't fit, for your own benefit, is persuading, not advising."
+          }
+        ]
+      },
+      {
+        "prompt": "What do you do about the offer itself?",
+        "options": [
+          {
+            "t": "Keep it to yourself.",
+            "v": "wrong",
+            "result": "Hidden incentives are exactly what makes clients distrust agents. Be open about them."
+          },
+          {
+            "t": "Tell your manager about the offer before you answer the developer.",
+            "v": "best",
+            "result": "Follow the system. Any incentive offered to you goes to your manager first, and the client should know about it."
+          },
+          {
+            "t": "Accept it, but only for clients it fits.",
+            "v": "risky",
+            "result": "Maybe fine, but it isn't your call alone. Tell your manager first."
+          }
+        ]
+      }
+    ],
+    "principle": "Recommend what fits the client. Disclose any incentive, and tell your manager before you answer."
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "Work out gross and net yield correctly for any unit": [
+    "L21.obj[0]"
+  ],
+  "Explain the full cost of owning: buying, holding and selling": [
+    "L21.obj[1]"
+  ],
+  "Walk a client through a realistic return, step by step": [
+    "L21.obj[2]"
+  ],
+  "Gross or net yield": [
+    "L21.s[0].label"
+  ],
+  "The number that matters is net": [
+    "L21.s[0].heading"
+  ],
+  "Developers advertise gross yield. Net is what reaches the client's bank account.": [
+    "L21.s[0].short"
+  ],
+  "Most developers advertise gross yield. Gross is not what reaches the client's bank account. Net is. Here is the gap on one unit.": [
+    "L21.s[0].body"
+  ],
+  "Net yield = yearly rent, minus management, vacancy and rental tax, divided by the price": [
+    "L21.s[0].box[0]"
+  ],
+  "Typical costs: management about $1.8 per sqm a month, about 10% vacancy, and rental tax: 14% for owners living abroad, 10% for residents": [
+    "L21.s[0].box[1]"
+  ],
+  "Gross and net are usually 1.5 to 2.5 points apart, more once vacancy is counted": [
+    "L21.s[0].box[2]"
+  ],
+  "The full cost": [
+    "L21.s[1].label"
+  ],
+  "What a client pays on top of the price": [
+    "L21.s[1].heading"
+  ],
+  "The price is only part of the cost. Know the full picture before the client asks.": [
+    "L21.s[1].short"
+  ],
+  "The booking fee and the down payment are part of the price, not extra costs. On top of the price come the costs below. A serious investor will ask for the full picture. Know it before they ask.": [
+    "L21.s[1].body"
+  ],
+  "Cost": [
+    "L21.s[1].table.h"
+  ],
+  "Rate": [
+    "L21.s[1].table.h"
+  ],
+  "On a $150K unit": [
+    "L21.s[1].table.h"
+  ],
+  "Transfer tax (stamp duty)": [
+    "L21.s[1].table.cell"
+  ],
+  "4% of value": [
+    "L21.s[1].table.cell"
+  ],
+  "$6,000 (exemptions may apply)": [
+    "L21.s[1].table.cell"
+  ],
+  "Legal and contract review": [
+    "L21.s[1].table.cell"
+  ],
+  "About $500 in Cambodia": [
+    "L21.s[1].table.cell"
+  ],
+  "More with a Japanese lawyer": [
+    "L21.s[1].table.cell"
+  ],
+  "Furniture and fit-out": [
+    "L21.s[1].table.cell"
+  ],
+  "Optional, depends on the project": [
+    "L21.s[1].table.cell"
+  ],
+  "Some units come furnished": [
+    "L21.s[1].table.cell"
+  ],
+  "Yearly property tax": [
+    "L21.s[1].table.cell"
+  ],
+  "0.1% of 80% of the value, above $25K": [
+    "L21.s[1].table.cell"
+  ],
+  "About $95 a year": [
+    "L21.s[1].table.cell"
+  ],
+  "Building management": [
+    "L21.s[1].table.cell"
+  ],
+  "$1 to $2 per sqm a month": [
+    "L21.s[1].table.cell"
+  ],
+  "$53 to $106 a month (53 sqm)": [
+    "L21.s[1].table.cell"
+  ],
+  "Rental income tax": [
+    "L21.s[1].table.cell"
+  ],
+  "14% abroad, 10% resident": [
+    "L21.s[1].table.cell"
+  ],
+  "Of the rent received": [
+    "L21.s[1].table.cell"
+  ],
+  "Agent commission when selling": [
+    "L21.s[1].table.cell"
+  ],
+  "3 to 5% of the sale price": [
+    "L21.s[1].table.cell"
+  ],
+  "Paid by the seller": [
+    "L21.s[1].table.cell"
+  ],
+  "A full worked example": [
+    "L21.s[2].label"
+  ],
+  "Walk through this example with any client": [
+    "L21.s[2].heading"
+  ],
+  "Seven years of owning one unit, from purchase to sale.": [
+    "L21.s[2].short"
+  ],
+  "This is how to take a client through seven years of owning a unit, from purchase to sale.": [
+    "L21.s[2].body"
+  ],
+  "$150,000 unit, 53 sqm, $800 a month rent, held 7 years": [
+    "L21.s[2].calc.title"
+  ],
+  "A developer advertises 9% yield. Before quoting it, you:": [
+    "L21.quiz[0].prompt"
+  ],
+  "The same standard as in the language lesson: net, a range, and the source.": [
+    "L21.quiz[0].why"
+  ],
+  "On a $150,000 purchase, what is the transfer tax?": [
+    "L21.quiz[1].prompt"
+  ],
+  "Transfer tax is 4% of the value: $6,000 on $150,000.": [
+    "L21.quiz[1].why"
+  ],
+  "What makes net yield lower than gross?": [
+    "L21.quiz[2].prompt"
+  ],
+  "Management, vacancy and rental tax together take a real share of the rent.": [
+    "L21.quiz[2].why"
+  ],
+  "In the 7-year example, when is Capital Gains Tax (CGT) paid?": [
+    "L21.quiz[3].prompt"
+  ],
+  "CGT is paid once, when you sell, and only on the gain.": [
+    "L21.quiz[3].why"
+  ],
+  "Walk through the full cost of owning a BKK1 unit priced at $150,000, from reservation to sale. What is the total paid, and what is the realistic net return over 7 years?": [
+    "L21.reflection"
+  ],
+  "Walking a client through the full cost picture": [
+    "L21.rp.scenario"
+  ],
+  "Start with costs, not the exciting number.": [
+    "L21.rp.instructions"
+  ],
+  "Did the agent lead with costs? Did they explain the gross and net gap before being asked?": [
+    "L21.rp.note"
+  ],
+  "Leading with costs, not yield, is what separates a professional agent from a sales pitch. The client trusts the honest, lower number.": [
+    "L21.rp.debrief"
+  ]
+}

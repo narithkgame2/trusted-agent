@@ -1,0 +1,85 @@
+{
+  "id": "p6",
+  "week": "1.5",
+  "title": "Say less",
+  "short": "Say less",
+  "objectives": [
+    "Answer first, then one reason",
+    "Ask instead of defending",
+    "Say less than the client expects"
+  ],
+  "sections": [
+    {
+      "label": "Brevity",
+      "heading": "Answer first. Then stop.",
+      "body": "Long answers sound like selling. Senior clients judge you by precision: short sentences, exact numbers, and questions that show you understand their situation. Answer first, give one reason, then stop.",
+      "before": {
+        "label": "Most agents",
+        "text": "No, no, the numbers are realistic, we checked very carefully, really, and the market is growing, and\u2026"
+      },
+      "now": {
+        "label": "A professional agent",
+        "text": "Fair question. Which number concerns you most?"
+      },
+      "rules": [
+        {
+          "title": "Ask instead of defending",
+          "detail": "When a client challenges you, a calm question sounds more secure than any defense, and it finds the real doubt.",
+          "action": "When you're challenged, answer with a question: \u201cWhich part concerns you most?\u201d"
+        }
+      ],
+      "short": "Answer first. Give one reason. Then stop.",
+      "photo": {
+        "src": "img/learn-9-0.jpg",
+        "alt": "Answer first. Then stop."
+      }
+    }
+  ],
+  "roleplay": {
+    "scenario": "A challenged number",
+    "instructions": "Practice with a colleague: one plays the client, then switch.",
+    "turns": [
+      {
+        "client": [
+          "Your rental numbers look optimistic."
+        ],
+        "agent": "*Fair* question. \u2027\u2027\u2027 Which number *concerns* you most?"
+      },
+      {
+        "client": [
+          "The rent for the 2BR."
+        ],
+        "agent": "It's the Realestate.com.kh average for *BKK1*: \u2027\u2027\u2027 one thousand four hundred and *fifty* dollars. \u2198 \u2027\u2027\u2027 I'll send you the *source* today. \u2198"
+      }
+    ],
+    "note": "No defending, no \u201creally\u201d, no long explanation.",
+    "debrief": "The data does the defending for you."
+  },
+  "quiz": [
+    {
+      "type": "weak",
+      "prompt": "Tap the words to cut",
+      "text": "So basically I think maybe this project could possibly work.",
+      "answer": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        8
+      ],
+      "why": "Say it straight: this project will work for you."
+    },
+    {
+      "q": "\u201cYour numbers look optimistic.\u201d Your best reply?",
+      "opts": [
+        "\u201cNo, they're realistic. We checked carefully.\u201d",
+        "\u201cFair question. Which number concerns you most?\u201d",
+        "\u201cTrust me, they're conservative.\u201d"
+      ],
+      "correct": 1,
+      "explain": "A calm question sounds more secure than any defense."
+    }
+  ],
+  "reflection": "Think of the last client question you answered too long. Write the short version: answer, one reason, stop."
+}

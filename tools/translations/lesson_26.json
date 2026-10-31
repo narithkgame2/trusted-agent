@@ -1,0 +1,214 @@
+{
+  "id": 16,
+  "week": 4,
+  "title": "Site visits & property presentations",
+  "short": "Site Visits",
+  "objectives": [
+    "Prepare, run and debrief a site visit professionally",
+    "Know what to point out on a walkthrough, and what never to say",
+    "Turn a strong site visit into one clear next step"
+  ],
+  "sections": [
+    {
+      "label": "Before the visit",
+      "heading": "Preparation is the visit",
+      "body": "Most agents turn up and react to whatever happens. Professional agents prepare, and preparation decides most of the outcome. A well-prepared visit builds authority before a single door opens.",
+      "flow": [
+        {
+          "title": "Research the unit",
+          "sub": "Floor, sqm, view, fees, payment plan"
+        },
+        {
+          "title": "Set the agenda",
+          "sub": "Tell the client what to expect"
+        },
+        {
+          "title": "Check the quota",
+          "sub": "Confirm the foreign share left"
+        },
+        {
+          "title": "Prepare for objections",
+          "sub": "Think through likely concerns"
+        }
+      ],
+      "rules": [
+        {
+          "title": "Research the unit before you arrive",
+          "detail": "Know the floor, unit number, size, view, management fee and payment schedule. If you check your phone for basic answers on site, you have already lost ground."
+        },
+        {
+          "title": "Set the agenda before arrival",
+          "detail": "Message the client first: \"We'll see the unit and the facilities, meet the building team if they're in, and I'll take you through the full costs.\" It signals structure."
+        },
+        {
+          "title": "Know the foreign quota",
+          "detail": "Confirm how much of the foreign quota is left before the visit. If it's low, tell the client before, not on site. Surprises on site destroy confidence."
+        },
+        {
+          "title": "Prepare your answers",
+          "detail": "Expect the 2 or 3 concerns most likely for this client's profile, and prepare the data before you walk in."
+        }
+      ],
+      "short": "Preparation decides most of the visit, before a single door opens.",
+      "photo": {
+        "src": "img/learn-26-0.jpg",
+        "alt": "Preparation is the visit"
+      }
+    },
+    {
+      "label": "During the visit",
+      "heading": "What to do, and what never to say",
+      "body": "A site visit is not a sales show. It is the client's chance to discover and check. Your role is to guide, not to sell.",
+      "rules": [
+        {
+          "title": "Let the client lead",
+          "detail": "Open the door and step back. Let the client move through the space and note what they comment on. Their reactions are qualifying information."
+        },
+        {
+          "title": "Specifics, not general praise",
+          "detail": "\"This is the 17th floor, facing south. Direct sun from 9 a.m. to 3 p.m.\" Not \"the views are amazing.\" Specifics sound like an expert. Praise sounds like a tour guide."
+        },
+        {
+          "title": "Introduce the building team",
+          "detail": "If you can, introduce the building manager or reception. A third party, especially a Japanese management brand, carries more weight than you do."
+        },
+        {
+          "title": "No urgency on site",
+          "detail": "\"Only 3 units left on this floor\" is a pressure tactic serious buyers see at once. If stock really is low, say it once, as a fact."
+        }
+      ],
+      "short": "The visit is the client's chance to check. Guide, don't sell.",
+      "photo": {
+        "src": "img/learn-26-1.jpg",
+        "alt": "What to do, and what never to say"
+      }
+    },
+    {
+      "label": "After the visit",
+      "heading": "The debrief is where deals are won",
+      "body": "The 15 minutes after a visit, in the lobby, a caf\u00e9 or on the phone, are the most valuable advisory time in the whole process. Use them on purpose.",
+      "rules": [
+        {
+          "title": "Ask three questions straight away",
+          "detail": "\"What did you like most?\" \"What concerned you?\" \"Does this feel like the right kind of property for what you told me?\" Their answers show you the next step."
+        },
+        {
+          "title": "Confirm or change your recommendation",
+          "detail": "\"Given what you said about space, the 2-bedroom in the same building may fit better. Can I show you that one next?\""
+        },
+        {
+          "title": "Propose one next step",
+          "detail": "\"The natural next step is to review the contract together. Shall I arrange it with our legal team this week?\" One step. Never push to close."
+        },
+        {
+          "title": "Send a written summary within 24 hours",
+          "detail": "The unit you saw, what you noticed, open questions and the agreed next step. Standard after every visit."
+        }
+      ],
+      "short": "The 15 minutes after the visit are the most valuable advisory time.",
+      "photo": {
+        "src": "img/learn-26-2.jpg",
+        "alt": "The debrief is where deals are won"
+      }
+    }
+  ],
+  "pics": [
+    {
+      "after": 1,
+      "prompt": "On a site visit, which one sounds like an advisor?",
+      "options": [
+        {
+          "svg": "site-wow",
+          "cap": "\"The views are amazing!\""
+        },
+        {
+          "svg": "site-fact",
+          "cap": "\"17th floor, facing south. Sun from 9 to 3.\""
+        }
+      ],
+      "answer": 1,
+      "why": "Specific facts sound like an expert. General praise sounds like a tour guide."
+    }
+  ],
+  "roleplay": {
+    "scenario": "The debrief after a site visit",
+    "instructions": "Ask all three questions before you suggest anything.",
+    "turns": [
+      {
+        "client": [],
+        "agent": "Thank you for coming *today*. \u2027\u2027\u2027 What did you like *most* about the unit?"
+      },
+      {
+        "client": [
+          "The view was better than I expected. And the building feels solid."
+        ],
+        "agent": "Good to *hear*. \u2027\u2027\u2027 And what *concerned* you? \u2027\u2027\u2027 Anything that gave you *pause*?"
+      },
+      {
+        "client": [
+          "The size. 53 square meters feels a bit small."
+        ],
+        "agent": "That's really *useful*. \u2027\u2027\u2027 Last question: \u2027\u2027\u2027 does this *kind* of project \u2027\u2027\u2027 feel right for what you *told* me?"
+      },
+      {
+        "client": [
+          "Yes, I think so. Just the size."
+        ],
+        "agent": "Then let me show you the *two*-bedroom \u2027\u2027\u2027 in the same *building*. \u2027\u2027\u2027 *Seventy-eight* square meters, \u2027\u2027\u2027 same management, \u2027\u2027\u2027 same *view*."
+      },
+      {
+        "client": [],
+        "agent": "It's forty thousand *more*, \u2027\u2027\u2027 but it rents for about *nine* hundred, \u2027\u2027\u2027 not eight. \u2027\u2027\u2027 Would that be worth *seeing*? \u2198"
+      }
+    ],
+    "note": "Did the agent ask all three questions before proposing anything? Did the change of unit feel natural?",
+    "debrief": "The three questions are not small talk. The client's answers tell you exactly what to do next. Listen before you speak."
+  },
+  "quiz": [
+    {
+      "q": "Before a site visit, the most important thing to confirm is:",
+      "opts": [
+        "The client's passport",
+        "The floor, view, size, payment plan and the foreign quota left",
+        "That the showroom looks good",
+        "That the unit is furnished"
+      ],
+      "correct": 1,
+      "explain": "Know the unit before you go, especially the foreign quota. If it's nearly full, say so before the visit."
+    },
+    {
+      "q": "On site, the client says \"the views are amazing.\" You say:",
+      "opts": [
+        "\"Yes, one of the best in Phnom Penh!\"",
+        "\"This is the 17th floor, facing south. Direct sun from 9 to 3, and a clear river view.\"",
+        "\"Wait until you see the pool.\"",
+        "\"Everyone says that about this floor.\""
+      ],
+      "correct": 1,
+      "explain": "Specifics sound like an Investment Advisor. Agreeing with \"amazing\" sounds like a tour guide."
+    },
+    {
+      "q": "Right after a visit, you ask:",
+      "opts": [
+        "\"Ready to book? What's your budget? When can you sign?\"",
+        "\"What did you like most? What concerned you? Does this fit your goals?\"",
+        "\"Did you love it? Shall I check availability?\"",
+        "\"Any questions? Want to see another?\""
+      ],
+      "correct": 1,
+      "explain": "These three show what they liked, what still worries them, and whether it fits."
+    },
+    {
+      "q": "After a strong first site visit, the right next step is:",
+      "opts": [
+        "Take a booking deposit while they're excited",
+        "A contract review with the legal team, or a visit to a better-matched unit",
+        "A call in two weeks",
+        "A meeting with your manager to commit"
+      ],
+      "correct": 1,
+      "explain": "One clear step. Pushing to close on the day of a first visit is pressure, not advice."
+    }
+  ],
+  "reflection": "Describe your ideal site visit, from the message you send before arrival to the written summary the next day."
+}

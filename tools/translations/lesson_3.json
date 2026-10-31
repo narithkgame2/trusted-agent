@@ -1,0 +1,188 @@
+{
+  "id": 5,
+  "week": 1,
+  "title": "Who our clients are",
+  "short": "Client Segments",
+  "objectives": [
+    "Know the 5 main client types in Cambodia: profile, goal and decision style",
+    "Tell which type a new client is within 5 minutes",
+    "Know which projects fit each type, and why"
+  ],
+  "sections": [
+    {
+      "label": "Why client types matter",
+      "heading": "One approach does not fit every client",
+      "body": "The biggest mistake a new agent makes is treating every client the same way. A safety-focused Japanese investor needs a very different conversation from a young Khmer professional buying a first home. Know the client's type before you talk about any project. That is the foundation of good advice.",
+      "box": {
+        "title": "The rule",
+        "lines": [
+          "Identify the client type first. Match the project second. Never the other way around."
+        ]
+      },
+      "before": {
+        "text": "Let me show you everything we have in BKK1, and you tell me what you like."
+      },
+      "now": {
+        "text": "Before I show you anything, can I ask three quick questions? Then I'll show you the two or three that fit."
+      },
+      "pairWhy": "Showing everything first is what a catalog does. Three questions first is what an advisor does, and the client feels it.",
+      "short": "Know the client type first, then match the project. Never the other way around.",
+      "photo": {
+        "src": "img/learn-3-0.jpg",
+        "alt": "One approach does not fit every client"
+      }
+    },
+    {
+      "label": "The 5 client types",
+      "heading": "Know each profile clearly",
+      "body": "These are the five types of condo client you will meet most. Each one has a different goal, decision style and best-fit property. Right now, 22% of condo buyers are Cambodian, and the fastest-growing foreign buyers are Russian and Polish (REAKH 2026).",
+      "grid": [
+        [
+          "Japanese investors",
+          "40 to 65, high earner, low risk tolerance. Wants: stable passive income, capital safety. Best fit: completed buildings by developers with a strong delivery record, often Japanese-built or Japanese-managed."
+        ],
+        [
+          "German and European",
+          "45 to 65, near retirement, analytical. Wants: monthly income to add to a pension. Best fit: completed, professionally managed condos with clear numbers."
+        ],
+        [
+          "Overseas Cambodians",
+          "30 to 55, live abroad, family-focused. Wants: a home for family, safe capital. Best fit: trusted developers with a clear remote buying process."
+        ],
+        [
+          "Local Khmer",
+          "25 to 50, live in Phnom Penh, lifestyle upgrade. Wants: a safe family home, community. Best fit: family-friendly districts like Toul Kork and BKK3, with flexible payment plans."
+        ],
+        [
+          "Other foreign investors",
+          "American, Russian, Polish, French and more: the fastest-growing groups. Hands-off rental. Wants: yield and management quality. Best fit: well-managed rental condos in BKK1 and Toul Tompoung."
+        ]
+      ],
+      "short": "Five types of condo client, each with a different goal and best-fit property.",
+      "photo": {
+        "src": "img/learn-3-1.jpg",
+        "alt": "Know each profile clearly"
+      }
+    },
+    {
+      "label": "The 5-minute test",
+      "heading": "Three questions, in order, tell you the type",
+      "body": "In the first 5 minutes of any first meeting, ask these three questions in this order. By the end, you'll know who you're talking to.",
+      "flow": [
+        {
+          "title": "Background",
+          "sub": "Nationality and past investing"
+        },
+        {
+          "title": "Their goal",
+          "sub": "Income, lifestyle, or both"
+        },
+        {
+          "title": "The power question",
+          "sub": "What would make this the wrong decision?"
+        }
+      ],
+      "rules": [
+        {
+          "title": "Question 1: background",
+          "detail": "\"Have you invested in property before, here or anywhere else?\" This tells you the client type fast.",
+          "action": "Ask this within the first minute of any new conversation."
+        },
+        {
+          "title": "Question 2: their goal",
+          "detail": "\"What do you hope this investment gives you?\" Rental income points to an investor. Living there points to a home buyer.",
+          "action": "Listen for the word \"income\" or the word \"live\". That one word tells you a lot."
+        },
+        {
+          "title": "Question 3: the power question",
+          "detail": "\"What would make this the wrong decision for you?\" It shows risk tolerance, decision criteria and hidden worries all at once.",
+          "action": "Ask it word for word. It is the most useful sentence in this lesson."
+        }
+      ],
+      "short": "Three questions in the first 5 minutes tell you who you're talking to.",
+      "photo": {
+        "src": "img/learn-3-2.jpg",
+        "alt": "Three questions, in order, tell you the type"
+      }
+    }
+  ],
+  "roleplay": {
+    "scenario": "Finding the client type in 5 minutes",
+    "instructions": "Make the three questions feel natural, not like an interview.",
+    "turns": [
+      {
+        "client": [
+          "I'm interested in property in BKK1. What do you have?"
+        ],
+        "agent": "Happy to. \u2027\u2027\u2027 Before I *do*, \u2027\u2027\u2027 can I ask two quick *questions*, \u2027\u2027\u2027 so I only show you what *fits*?"
+      },
+      {
+        "client": [
+          "Sure, go ahead."
+        ],
+        "agent": "What's *driving* this right now? \u2027\u2027\u2027 *Income*, \u2027\u2027\u2027 a place to *live*, \u2027\u2027\u2027 or a *mix*?"
+      },
+      {
+        "client": [
+          "Mostly a place to spend four or five months a year. Ideally it pays for itself when I'm away."
+        ],
+        "agent": "That's *helpful*. \u2027\u2027\u2027 And is this for *retirement*, \u2027\u2027\u2027 or are you still *working*?"
+      },
+      {
+        "client": [
+          "I retire in about 18 months. I live in Switzerland."
+        ],
+        "agent": "Then I'd like you to meet my *colleague*, \u2027\u2027\u2027 who works with *European* retirement buyers \u2027\u2027\u2027 every *day*. \u2198"
+      }
+    ],
+    "note": "Did the agent avoid showing anything before qualifying? Did the handoff to the specialist feel smooth?",
+    "debrief": "The agent showed nothing. In four questions they found: European, retiring soon, part-year use plus rental, so a specialist colleague. Client type first. Always."
+  },
+  "quiz": [
+    {
+      "q": "A 52-year-old German client says their main goal is \"reliable monthly income to add to my pension.\" Which client type is this?",
+      "opts": [
+        "Other foreign investors",
+        "German and European",
+        "Japanese investors",
+        "Overseas Cambodians"
+      ],
+      "correct": 1,
+      "explain": "German and European. Pension income, European nationality and a logical approach fit the profile. If your agency has a specialist for these clients, bring them in early."
+    },
+    {
+      "q": "A local Khmer buyer says \"I need to talk to my parents before deciding.\" What do you do?",
+      "opts": [
+        "Push for a faster decision. The parents aren't buying",
+        "Support it: give them documents to share and welcome the family in",
+        "Lower the price to make it easier",
+        "Follow up more often to keep momentum"
+      ],
+      "correct": 1,
+      "explain": "Family agreement is a normal part of buying for local Khmer clients. Support it, and prepare documents they can share."
+    },
+    {
+      "q": "Which of the three questions tells you the most?",
+      "opts": [
+        "\"What's your budget?\"",
+        "\"How did you hear about us?\"",
+        "\"What would make this the wrong decision for you?\"",
+        "\"Is this for you or an investment?\""
+      ],
+      "correct": 2,
+      "explain": "It shows risk tolerance, worries and decision criteria all at once. It is the most valuable question you can ask."
+    },
+    {
+      "q": "An overseas Cambodian contacts you about a home for their family in Phnom Penh. What matters most?",
+      "opts": [
+        "Investment yield, like any foreign buyer",
+        "Clear comparisons, fast replies and video-call support",
+        "The same approach as a local buyer",
+        "Passing them to a Khmer-only agent"
+      ],
+      "correct": 1,
+      "explain": "Overseas Cambodians often decide faster, but they need clear comparisons and remote support. Fast replies matter."
+    }
+  ],
+  "reflection": "You meet a new client. In the first 5 minutes, what 3 things do you want to know, and why those 3?"
+}

@@ -1,0 +1,184 @@
+{
+  "id": 7,
+  "week": 2,
+  "title": "Qualifying clients correctly",
+  "short": "Client Qualification",
+  "objectives": [
+    "Know the 4 things you must find out about every client",
+    "Qualify a client in under 10 minutes without it feeling like an interview",
+    "Know which questions reveal the most, and why"
+  ],
+  "sections": [
+    {
+      "label": "Why qualifying matters",
+      "heading": "Showing the wrong project is worse than showing nothing",
+      "body": "Recommending the wrong project is a failure, even if the client buys it. It creates an unhappy client, a bad review and no referrals. Qualifying protects the client and your reputation. Find out four things.",
+      "grid": [
+        [
+          "1. Goal",
+          "What do they want this investment to give them?"
+        ],
+        [
+          "2. Timeline",
+          "When do they need to act, and when do they expect results?"
+        ],
+        [
+          "3. Budget",
+          "A real range, not a guess"
+        ],
+        [
+          "4. Risk comfort",
+          "What worries them most?"
+        ]
+      ],
+      "short": "The wrong project is a failure, even if the client buys it. Find out four things first.",
+      "photo": {
+        "src": "img/learn-17-0.jpg",
+        "alt": "Showing the wrong project is worse than showing nothing"
+      }
+    },
+    {
+      "label": "The questions",
+      "heading": "Open questions, not closed ones",
+      "body": "Good qualifying questions sound like curiosity, not an interrogation. How you ask matters as much as what you ask.",
+      "before": {
+        "text": "What's your budget, and do you want one bedroom or two?"
+      },
+      "now": {
+        "text": "What would make this investment a mistake for you?"
+      },
+      "pairWhy": "A closed question gets a number. An open question gets the client's real worries, and that is what you need to match well.",
+      "rules": [
+        {
+          "title": "About their goal",
+          "detail": "\"What do you hope this investment gives you, over 3 years and over 10 years?\" The gap between the two answers tells you a lot.",
+          "action": "Ask about both time frames, not just one."
+        },
+        {
+          "title": "About timeline",
+          "detail": "\"If you found the right option today, what would need to happen before you could go ahead?\" This reveals hidden obstacles: a visa, money, family, other plans.",
+          "action": "Listen for anything that sounds like a real blocker, and deal with it early."
+        },
+        {
+          "title": "About budget",
+          "detail": "\"What range are you working with, and is there room if the right option comes up?\"",
+          "action": "Ask about flexibility. Don't assume the first number is final."
+        },
+        {
+          "title": "About risk",
+          "detail": "\"What would make this investment a mistake for you?\" It is the most honest question you can ask, and it shows real risk tolerance at once.",
+          "action": "Ask it word for word. Don't soften it."
+        }
+      ],
+      "short": "Ask open questions. They sound like curiosity, not an interrogation.",
+      "photo": {
+        "src": "img/learn-17-1.jpg",
+        "alt": "Open questions, not closed ones"
+      }
+    },
+    {
+      "label": "Warning signs",
+      "heading": "Know when to slow down, or step back",
+      "body": "Not every client is right for you. Seeing this quickly protects everyone's time.",
+      "rules": [
+        {
+          "title": "Unrealistic returns",
+          "detail": "\"I need a 15% net yield.\" If expectations don't match the market, realign them with data. If they won't adjust, they are not your client.",
+          "action": "Show real market data before you go any further."
+        },
+        {
+          "title": "Rushed urgency",
+          "detail": "\"I must buy this week.\" Urgency without information points to a poor decision, not a buying signal.",
+          "action": "Slow the pace down. Ask what is driving the rush."
+        },
+        {
+          "title": "Nominee requests",
+          "detail": "A client who wants to hold property in a Cambodian national's name must be stopped. It is a legal risk no professional agent supports.",
+          "action": "Explain the risk clearly, then the legal routes: a licensed trust, or a company at least 51% Cambodian-owned, set up with an independent lawyer."
+        }
+      ],
+      "short": "Not every client is right for you. Spot these signs early.",
+      "photo": {
+        "src": "img/learn-17-2.jpg",
+        "alt": "Know when to slow down, or step back"
+      }
+    }
+  ],
+  "roleplay": {
+    "scenario": "A full qualifying conversation in under 10 minutes",
+    "instructions": "Cover all four areas in a natural order, not as a checklist.",
+    "turns": [
+      {
+        "client": [],
+        "agent": "Thanks for coming in. \u2027\u2027\u2027 Before I show you *anything*, \u2027\u2027\u2027 what's *driving* your interest in Cambodia right now?"
+      },
+      {
+        "client": [
+          "I heard the yields here are good. A friend made money on a place he bought."
+        ],
+        "agent": "What yield was he *getting*? \u2027\u2027\u2027 Do you know if that was *gross*, \u2027\u2027\u2027 or *net*?"
+      },
+      {
+        "client": [
+          "Not sure. He said 8%."
+        ],
+        "agent": "That's probably *gross*. \u2027\u2027\u2027 *After* costs, \u2027\u2027\u2027 net is usually *five* to *seven* percent. \u2027\u2027\u2027 Is that still in your *range*?"
+      },
+      {
+        "client": [
+          "Yes, that's still good."
+        ],
+        "agent": "*Good*. \u2027\u2027\u2027 And your *timeline*? \u2027\u2027\u2027 Deciding in the next few *months*, \u2027\u2027\u2027 or still *exploring*?"
+      }
+    ],
+    "note": "Did the agent correct the yield mix-up calmly, without embarrassing the client? Did it feel like a conversation?",
+    "debrief": "Correct a wrong number at once, gently, with data. Never let a wrong number pass."
+  },
+  "quiz": [
+    {
+      "q": "A client says \"I need a 15% net yield.\" What do you do?",
+      "opts": [
+        "Show the projects with the highest advertised yield",
+        "Realign the expectation with real market data before going further",
+        "Agree, and hope you find something",
+        "Tell them Cambodia is wrong for them"
+      ],
+      "correct": 1,
+      "explain": "Realign calmly, with data: 15% net is not realistic in Phnom Penh today. If they won't adjust, they are not a fit."
+    },
+    {
+      "q": "Which question shows a client's real risk tolerance best?",
+      "opts": [
+        "\"What's your budget?\"",
+        "\"What would make this investment a mistake for you?\"",
+        "\"Are you comfortable with off-plan risk?\"",
+        "\"How much experience do you have?\""
+      ],
+      "correct": 1,
+      "explain": "It is open and personal. It brings out fears and deal-breakers that no closed question can."
+    },
+    {
+      "q": "A client asks you to set up a Cambodian nominee to hold a villa for them. What do you do?",
+      "opts": [
+        "Refer them to a lawyer who arranges nominees",
+        "Help them. It's common",
+        "Explain that you don't support nominee structures because of the legal risk, and offer a legal alternative",
+        "Say nothing until you ask your manager"
+      ],
+      "correct": 2,
+      "explain": "A professional never supports nominee structures. Explain the risk, then the legal routes: a licensed trust or a majority-Cambodian company, with a lawyer."
+    },
+    {
+      "q": "What does asking about a 3-year and a 10-year goal show you?",
+      "opts": [
+        "Nothing. One time frame is enough",
+        "The gap between the answers shows the client's real priorities",
+        "It slows down eager clients",
+        "It only matters for retirees"
+      ],
+      "correct": 1,
+      "explain": "Income now or security later: the gap shows what the client really cares about."
+    }
+  ],
+  "reflection": "Think of a conversation where you didn't understand what the client really wanted. Which questions would you ask differently now?"
+}

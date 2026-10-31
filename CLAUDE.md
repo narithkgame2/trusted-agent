@@ -9,6 +9,12 @@ text, one idea per card, natural voices, a journey home screen (a tower: each le
   the people an agent should ask; projects are described ("a completed, managed BKK1 condo").
 - English first, then Khmer (reviewed by a native speaker before shipping).
 
+## How we work
+- Every change is made on a branch.
+- The owner sees a preview (local or a preview link) and approves it before it is merged into main and goes live.
+- Before anything is published, the neutrality check in `CLAUDE.local.md` (private, not in git) must find nothing.
+  Never write the names it checks for in any file that is in git.
+
 ## What's here
 - `index.html`: the whole app (HTML + CSS + JS). Content in `const TRAINING = {...}` (JSON): `weeks` (level names) and
   `lessons`. Lesson shape, cards, decisions, pictures: .

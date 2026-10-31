@@ -1,0 +1,116 @@
+{
+  "id": "p2",
+  "week": "1.5",
+  "title": "Introduce yourself",
+  "short": "Introduce yourself",
+  "objectives": [
+    "Introduce yourself in one clear line",
+    "Say your title: Investment Advisor",
+    "Give the client a line they can repeat"
+  ],
+  "sections": [
+    {
+      "label": "Your title",
+      "heading": "Your name, your title, one clear line",
+      "body": "\u201cI'm Dara, from the agency\u201d is forgettable. A strong introduction has your name, what you do, and one line about how you help clients. Present yourself as a <strong>property advisor</strong>, not a salesperson.",
+      "before": {
+        "label": "Most agents",
+        "text": "Hi, I'm from the agency, we have many projects, I can show you everything we have."
+      },
+      "now": {
+        "label": "A professional agent",
+        "text": "Good to meet you. I'm Dara, a property advisor. I help foreign investors buy in Phnom Penh, with honest advice."
+      },
+      "rules": [
+        {
+          "title": "One line they can repeat",
+          "detail": "Who you help and what they get. A client should be able to repeat it to their partner at dinner.",
+          "action": "Write your own line, and say it until it sounds natural, not like a slogan."
+        }
+      ],
+      "short": "Your name, your title, one line about how you help. Advisor, not salesperson.",
+      "photo": {
+        "src": "img/learn-5-0.jpg",
+        "alt": "Your name, your title, one clear line"
+      }
+    },
+    {
+      "label": "The setting",
+      "heading": "Match the setting",
+      "body": "Across a table: your name first, then your line. With Japanese clients, follow the greeting ritual first: a slight bow, and your card offered with both hands. Then speak calmly.",
+      "rules": [
+        {
+          "title": "Business cards with both hands",
+          "detail": "With Japanese and many Asian clients, the card exchange is part of the respect. Offer yours facing them, with both hands.",
+          "action": "Keep cards in a case, not your pocket, and read their card before you put it away."
+        }
+      ],
+      "short": "At a table: name, then your line. With Japanese clients: a slight bow, card with both hands.",
+      "photo": {
+        "src": "img/learn-5-1.jpg",
+        "alt": "Match the setting"
+      }
+    }
+  ],
+  "roleplay": {
+    "scenario": "Meeting a client for the first time",
+    "instructions": "Practice with a colleague: one plays the client, then switch.",
+    "turns": [
+      {
+        "client": [
+          "Hello. And you are?"
+        ],
+        "agent": "Good to *meet* you. \u2027\u2027\u2027 I'm Dara, \u2027\u2027\u2027 a *property* advisor. \u2198"
+      },
+      {
+        "client": [
+          "What does that mean, exactly?"
+        ],
+        "agent": "I help foreign investors buy in Phnom *Penh*, \u2027\u2027\u2027 with *honest* advice. \u2027\u2027\u2027 Even when that advice is \u2027\u2027\u2027 *don't* buy. \u2198"
+      }
+    ],
+    "note": "Did you say your title clearly, and pause after your name?",
+    "debrief": "Use your own name. Say it until it sounds like you."
+  },
+  "quiz": [
+    {
+      "q": "Right after your name, you say\u2026",
+      "opts": [
+        "Your title and one line about how you help",
+        "A list of every project you sell",
+        "A joke to break the ice"
+      ],
+      "correct": 0,
+      "explain": "A title and a clear line get remembered and repeated."
+    },
+    {
+      "q": "A Japanese client offers their business card. You\u2026",
+      "opts": [
+        "Take it with one hand and put it in your pocket",
+        "Take it with both hands and read it",
+        "Wait until the end of the meeting"
+      ],
+      "correct": 1,
+      "explain": "Both hands, and read it. It shows respect before you say anything else."
+    }
+  ],
+  "reflection": "Write your own introduction: your name, your title, and one line about what you do for clients.",
+  "pics": [
+    {
+      "after": 1,
+      "prompt": "Meeting a Japanese client. Which is the professional way?",
+      "options": [
+        {
+          "svg": "sla:l5p2:a",
+          "cap": "\u201cHi!\u201d, hand thrust out"
+        },
+        {
+          "svg": "sla:l5p2:b",
+          "cap": "A slight bow, card with both hands"
+        }
+      ],
+      "answer": 1,
+      "why": "Here the ritual is the respect. Stand out through calm and precision, not by breaking the form."
+    }
+  ]
+}

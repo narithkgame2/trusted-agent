@@ -1,0 +1,169 @@
+{
+  "id": 19,
+  "week": 4,
+  "title": "Performance standards & self-evaluation",
+  "short": "Performance Standards",
+  "objectives": [
+    "Know professional performance standards and what they measure",
+    "Judge your own performance with data, not feelings",
+    "Choose one improvement to work on for the next 4 weeks"
+  ],
+  "sections": [
+    {
+      "label": "What to measure",
+      "heading": "The numbers that define performance",
+      "body": "Performance is not hours worked, enthusiasm or messages sent. It is results and the quality of your process. Good managers review these weekly. Review yours daily.",
+      "grid": [
+        [
+          "Leads",
+          "New first contacts this week, with the source"
+        ],
+        [
+          "Viewings",
+          "Qualified leads who completed a site visit"
+        ],
+        [
+          "Closings",
+          "Deposits paid or contracts signed"
+        ],
+        [
+          "Revenue",
+          "Commission confirmed this week"
+        ],
+        [
+          "Pipeline value",
+          "The total value of active qualified leads"
+        ],
+        [
+          "Conversion rate",
+          "Closings divided by qualified leads, over the last 4 weeks"
+        ]
+      ],
+      "short": "Performance is results and the quality of your process, not hours worked.",
+      "photo": {
+        "src": "img/learn-29-0.jpg",
+        "alt": "The numbers that define performance"
+      }
+    },
+    {
+      "label": "Quality standards",
+      "heading": "The standard is not the average",
+      "body": "Volume without quality is not professional. An agent who closes 2 deals from 6 well-handled leads performs better than one who closes 2 from 40 unmanaged contacts. Measure results and process.",
+      "rules": [
+        {
+          "title": "Proposal quality",
+          "detail": "Every qualified lead gets a written proposal within 48 hours, with the situation, recommendation, net yield, risks and one next step. No exceptions."
+        },
+        {
+          "title": "Follow-up",
+          "detail": "Every qualified lead gets a useful follow-up within 7 days of the last contact. No lead sits in silence for more than 7 days."
+        },
+        {
+          "title": "Yield accuracy",
+          "detail": "Every yield a client hears is net. Management, vacancy and rental tax come off first. Any gross figure is called gross."
+        },
+        {
+          "title": "Risk disclosure",
+          "detail": "Every investor hears the risks before any recommendation: how fast they could sell, realistic yield, the developer's record and Capital Gains Tax. Named, not hinted."
+        }
+      ],
+      "short": "2 deals from 6 well-handled leads beats 2 from 40 unmanaged ones.",
+      "photo": {
+        "src": "img/learn-29-1.jpg",
+        "alt": "The standard is not the average"
+      }
+    },
+    {
+      "label": "Self-review",
+      "heading": "Honest review, not self-criticism",
+      "body": "Self-review is not about feeling bad. It is about finding the one change that will make the most difference in the next 4 weeks.",
+      "rules": [
+        {
+          "title": "Four questions every Friday",
+          "detail": "How many qualified leads did I move forward? Did every proposal have all five parts? Did any client hear a gross yield without being told it was gross? Did I skip or soften any risk?"
+        },
+        {
+          "title": "One improvement at a time",
+          "detail": "Find the single biggest gap this week. Write it down. Build one habit to fix it. An agent who fixes one real thing a month beats one who tries to fix ten and fixes none."
+        },
+        {
+          "title": "When to ask for help",
+          "detail": "Ask at once about: an unclear strata title, a foreign quota near its limit, an off-plan project from an unverified developer, a nominee request, or any legal question. Don't guess."
+        }
+      ],
+      "short": "Find the one change that will make the biggest difference in the next 4 weeks.",
+      "photo": {
+        "src": "img/learn-29-2.jpg",
+        "alt": "Honest review, not self-criticism"
+      }
+    }
+  ],
+  "roleplay": {
+    "scenario": "Your own review at the end of the week",
+    "instructions": "Take turns reviewing your weeks.",
+    "turns": [
+      {
+        "client": [],
+        "agent": "This week: \u2027\u2027\u2027 *four* qualified leads, \u2027\u2027\u2027 *two* site visits, \u2027\u2027\u2027 *one* proposal, \u2027\u2027\u2027 no closings yet. \u2027\u2027\u2027 The proposal had all *five* parts. \u2027\u2027\u2027 *Good*."
+      },
+      {
+        "client": [],
+        "agent": "At the first site visit, \u2027\u2027\u2027 I didn't check the *quota* beforehand. \u2027\u2027\u2027 I had to look it up on my *phone*. \u2027\u2027\u2027 Next week, \u2027\u2027\u2027 I check the quota the *day* before every visit. \u2198"
+      },
+      {
+        "client": [],
+        "agent": "*One* lead went *nine* days without hearing from me. \u2027\u2027\u2027 That breaks the *seven*-day standard. \u2027\u2027\u2027 I'll set a reminder for every lead \u2027\u2027\u2027 at day *five*. \u2198"
+      }
+    ],
+    "note": "Was the review specific? Did it end with one concrete change?",
+    "debrief": "A review that produces one specific habit is worth ten pep talks. The goal is not to feel better. It is to perform better next week.",
+    "context": "It's Friday. Review your own week out loud, honestly. The goal is one change for next week."
+  },
+  "quiz": [
+    {
+      "q": "Professional performance is judged mainly on:",
+      "opts": [
+        "Hours and messages sent",
+        "Enthusiasm",
+        "Results (closings, revenue) and process quality (proposals, yield accuracy, risks)",
+        "Client scores only"
+      ],
+      "correct": 2,
+      "explain": "High volume with a poor process is not the professional standard."
+    },
+    {
+      "q": "\"Did any client hear a gross yield without being told it was gross?\" is:",
+      "opts": [
+        "Optional",
+        "Only for Japanese and European clients",
+        "A weekly check for every client",
+        "Only for formal reviews"
+      ],
+      "correct": 2,
+      "explain": "An unlabelled gross yield is a misrepresentation. Catch the habit early."
+    },
+    {
+      "q": "The one-improvement rule means:",
+      "opts": [
+        "Fix every gap at once",
+        "Pick the biggest gap and build one habit to fix it",
+        "Only work on what your manager picks",
+        "Stop improving once you close deals"
+      ],
+      "correct": 1,
+      "explain": "One real improvement a month adds up. Ten at once fixes nothing."
+    },
+    {
+      "q": "When do you ask your manager or a lawyer instead of answering yourself?",
+      "opts": [
+        "Price negotiation",
+        "Yield maths",
+        "Strata title doubts, a nearly full quota, nominee requests, unverified off-plan developers, any legal question",
+        "Only before closing"
+      ],
+      "correct": 2,
+      "explain": "Guessing on these puts the client and your reputation at risk."
+    }
+  ],
+  "reflection": "What is the biggest gap in your work this week, and what one habit will you build next week to close it?"
+}

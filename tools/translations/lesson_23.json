@@ -1,0 +1,200 @@
+{
+  "id": 13,
+  "week": 3,
+  "title": "The European & German investor protocol",
+  "short": "European Protocol",
+  "objectives": [
+    "Understand how German and European investors decide",
+    "Present yield, legal structure and risk the way this client wants",
+    "Avoid the mistakes that break trust with European clients"
+  ],
+  "sections": [
+    {
+      "label": "Understanding the client",
+      "heading": "Logic and precision, not lifestyle words",
+      "body": "European investors in Cambodia are usually analytical, good with numbers and very skeptical of promotional language. They respond to structure, numbers and an honest downside.",
+      "grid": [
+        [
+          "Age and profile",
+          "Usually 45 to 65, near retirement, often wealthy"
+        ],
+        [
+          "Main goal",
+          "Reliable monthly income to add to a pension or savings"
+        ],
+        [
+          "Decision style",
+          "Logical, wants documents, compares carefully"
+        ],
+        [
+          "Key support",
+          "A colleague who specializes in these clients, if your agency has one"
+        ]
+      ],
+      "short": "Analytical and skeptical of promotional words. They want structure, numbers and an honest downside.",
+      "photo": {
+        "src": "img/learn-23-0.jpg",
+        "alt": "Logic and precision, not lifestyle words"
+      }
+    },
+    {
+      "label": "Their 3 real questions",
+      "heading": "Answer these before they ask",
+      "body": "European clients rarely ask these out loud, but they are always thinking them.",
+      "bars": {
+        "title": "A $150K unit renting for $800 a month",
+        "bars": [
+          {
+            "label": "Gross monthly rent",
+            "valueLabel": "$800",
+            "pct": 100
+          },
+          {
+            "label": "Net after management and rental tax",
+            "valueLabel": "about $593",
+            "pct": 74,
+            "dim": true
+          }
+        ]
+      },
+      "rules": [
+        {
+          "title": "\"What's my real monthly income?\"",
+          "detail": "Rent after costs, not the advertised gross. Example: $800 rent, minus $95 management, minus $112 rental tax (14% for an owner living abroad), leaves about $593 a month, about 4.7% of the price.",
+          "action": "Always show the calculation, not just the result."
+        },
+        {
+          "title": "\"What's my downside?\"",
+          "detail": "Selling can be slow. Cambodia is improving but is not as fast as Germany or France. A sale within 2 or 3 years may be hard at the price they want.",
+          "action": "Name this risk clearly. Vague reassurance is worse than no answer."
+        },
+        {
+          "title": "\"What protects me legally?\"",
+          "detail": "A strata title, registered with the government. The 70% foreign quota keeps Cambodian owners in the majority of every building. An independent contract review is standard.",
+          "action": "Always present an independent legal review as a normal step, not an extra."
+        }
+      ],
+      "short": "They rarely ask these out loud, but they are always thinking them.",
+      "photo": {
+        "src": "img/learn-23-1.jpg",
+        "alt": "Answer these before they ask"
+      }
+    },
+    {
+      "label": "Common mistakes",
+      "heading": "What breaks trust with this client fastest",
+      "body": "These habits end a European client's confidence quickly.",
+      "rules": [
+        {
+          "title": "Lifestyle words instead of numbers",
+          "detail": "\"Beautiful lifestyle\" or \"vibrant community\" tells this client you don't understand them. They want returns, not adjectives.",
+          "action": "If a sentence has no number or fact, consider cutting it."
+        },
+        {
+          "title": "Upside without the downside",
+          "detail": "Talking about price growth without CGT, vacancy or how hard it is to sell is a red flag to an analytical investor. They notice what's missing.",
+          "action": "Name at least one real risk before the client asks."
+        },
+        {
+          "title": "Going it alone",
+          "detail": "European clients expect depth on numbers and law. If your agency has a specialist, bring them in from the second conversation.",
+          "action": "Offer a specialist or a lawyer by the second meeting."
+        }
+      ],
+      "short": "These habits end a European client's confidence fast.",
+      "photo": {
+        "src": "img/learn-23-2.jpg",
+        "alt": "What breaks trust with this client fastest"
+      }
+    }
+  ],
+  "pics": [
+    {
+      "after": 2,
+      "prompt": "Which sounds right to a German investor?",
+      "options": [
+        {
+          "svg": "eu-life",
+          "cap": "\"A beautiful, vibrant lifestyle!\""
+        },
+        {
+          "svg": "eu-math",
+          "cap": "\"$593 a month net. Here's the math.\""
+        }
+      ],
+      "answer": 1,
+      "why": "European investors trust numbers they can check. Lifestyle words tell them you don't understand what they came for."
+    }
+  ],
+  "roleplay": {
+    "scenario": "Presenting net yield to a German investor",
+    "instructions": "Lead with the calculation, not the headline number.",
+    "turns": [
+      {
+        "client": [
+          "I want the real numbers. What's my net yield after all costs?"
+        ],
+        "agent": "Good *question*. \u2027\u2027\u2027 Let me walk you *through* it. \u2027\u2027\u2027 Eight hundred a month in *rent*, \u2027\u2027\u2027 minus *ninety-five* for management, \u2027\u2027\u2027 minus a hundred and *twelve* in rental tax."
+      },
+      {
+        "client": [],
+        "agent": "That leaves about *five ninety-three* a month, \u2027\u2027\u2027 roughly *four point seven* percent \u2027\u2027\u2027 of the price. \u2198"
+      },
+      {
+        "client": [
+          "So that's lower than the 8% I saw advertised."
+        ],
+        "agent": "*Correct*. \u2027\u2027\u2027 That eight percent is *gross*. \u2027\u2027\u2027 I'll also send you a *verified* sale on a comparable unit, \u2027\u2027\u2027 so you can check the *long-term* numbers *yourself*. \u2198"
+      }
+    ],
+    "note": "Did the agent lead with the calculation? Was any lifestyle language used?",
+    "debrief": "German and European clients trust a number they can check more than any adjective. Show your math every time."
+  },
+  "quiz": [
+    {
+      "q": "A German investor asks for their real monthly income on a $150K unit. You:",
+      "opts": [
+        "\"$800, minus a small fee\"",
+        "Show the full calculation: rent, minus management, minus rental tax",
+        "\"Around 8%, as advertised\"",
+        "\"Hard to say\""
+      ],
+      "correct": 1,
+      "explain": "This client wants to check the math. Show every step."
+    },
+    {
+      "q": "Which risk do you raise first with a European investor?",
+      "opts": [
+        "Furniture cost",
+        "Selling can be slow: Cambodia's resale market is slower than Europe's",
+        "Time zones",
+        "Language barriers"
+      ],
+      "correct": 1,
+      "explain": "How fast they could sell is the most relevant downside. Name it clearly, before they ask."
+    },
+    {
+      "q": "When do you bring a specialist colleague in for a German or European client?",
+      "opts": [
+        "Only if they ask",
+        "From the second conversation, if your agency has one",
+        "Only above $300K",
+        "Never. Do it all yourself"
+      ],
+      "correct": 1,
+      "explain": "These clients want depth. Bringing a specialist in early is an advantage, not a weakness."
+    },
+    {
+      "q": "Which phrase damages trust with a European investor fastest?",
+      "opts": [
+        "\"Here is the net yield calculation\"",
+        "\"This community has a vibrant, beautiful lifestyle\"",
+        "\"Selling can be slow here\"",
+        "\"An independent lawyer should review the contract\""
+      ],
+      "correct": 1,
+      "explain": "Lifestyle words tell this client you don't understand them."
+    }
+  ],
+  "reflection": "Write a short follow-up summary for a German client after a first meeting, who is interested in a completed, managed BKK1 condo."
+}

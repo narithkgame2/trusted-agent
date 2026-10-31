@@ -1,0 +1,196 @@
+{
+  "id": 17,
+  "week": 4,
+  "title": "Writing proposals & follow-ups",
+  "short": "Proposals & Follow-Ups",
+  "objectives": [
+    "Write a professional proposal after every client meeting",
+    "Write follow-ups that add value instead of pressure",
+    "Know the difference between a check-in and a chase"
+  ],
+  "sections": [
+    {
+      "label": "Why writing matters",
+      "heading": "The document is the professional",
+      "body": "Conversations are forgotten. A written summary is what the client goes back to when deciding, often days later and often shared with family or advisors abroad. A good proposal can close a deal without another meeting. A poor one can undo a great meeting.",
+      "box": {
+        "title": "The professional writing standard",
+        "lines": [
+          "Every client meeting: a same-day written summary",
+          "Every site visit: a written summary within 24 hours",
+          "Every qualified investor: a written proposal within 48 hours of the first meeting",
+          "Clear, structured, data-led. No marketing language, no pressure"
+        ]
+      },
+      "short": "Conversations are forgotten. The written summary is what the client decides with.",
+      "photo": {
+        "src": "img/learn-27-0.jpg",
+        "alt": "The document is the professional"
+      }
+    },
+    {
+      "label": "The proposal",
+      "heading": "What a professional proposal must contain",
+      "body": "A proposal is not a brochure. It is an advisory document, and every section has a job.",
+      "flow": [
+        {
+          "title": "Situation",
+          "sub": "What the client told you"
+        },
+        {
+          "title": "Recommendation",
+          "sub": "1 or 2 projects, and why"
+        },
+        {
+          "title": "The numbers",
+          "sub": "Net yield, full cost, CGT"
+        },
+        {
+          "title": "Risks",
+          "sub": "Stated clearly, not hidden"
+        },
+        {
+          "title": "Next step",
+          "sub": "One clear action"
+        }
+      ],
+      "rules": [
+        {
+          "title": "The client's situation",
+          "detail": "Two or three sentences on what the client told you: goal, timeline, budget and risk comfort. It shows you listened."
+        },
+        {
+          "title": "Your recommendation, and why",
+          "detail": "The 1 or 2 projects you recommend, and why each one fits what this client said, not why it's a good project in general."
+        },
+        {
+          "title": "The numbers",
+          "detail": "Net yield, the total cost including transfer tax, the monthly income estimate, and Capital Gains Tax (CGT) on an example sale. Show your working."
+        },
+        {
+          "title": "The risks, stated clearly",
+          "detail": "The 2 or 3 risks that matter most for this client: how fast they could sell, CGT, vacancy, construction risk if it's off-plan. This section builds the most trust."
+        },
+        {
+          "title": "One next step",
+          "detail": "One action: \"I suggest a contract review with our legal team this week.\" Not a list of options."
+        }
+      ],
+      "short": "A proposal is an advisory document, not a brochure. Every section has a job.",
+      "photo": {
+        "src": "img/learn-27-1.jpg",
+        "alt": "What a professional proposal must contain"
+      }
+    },
+    {
+      "label": "Follow-up principles",
+      "heading": "Add value or stay silent",
+      "body": "The most common mistake is a message that adds nothing and just says \"checking in.\" That is pressure dressed up as care. Professional follow-ups always add something: a market update, a useful number, or the answer to an open question.",
+      "rules": [
+        {
+          "title": "The check-in with a reason",
+          "detail": "\"The foreign quota in the building you liked is now 64% this week, which matters for your timeline. Happy to discuss.\""
+        },
+        {
+          "title": "The answer to an open question",
+          "detail": "If you couldn't answer something in the meeting, the follow-up is the answer: \"You asked about the management fee. I confirmed it's $1.8 per sqm a month.\""
+        },
+        {
+          "title": "After silence",
+          "detail": "After 7 to 10 days with no reply: \"I wanted to reach out, not to push, but to check if anything has changed in your timeline. I'm happy to send anything new that helps.\" \"Are you still interested?\" is not professional."
+        }
+      ],
+      "short": "Every follow-up adds something: an update, a useful number, an answer. Never just \u201cchecking in.\u201d",
+      "photo": {
+        "src": "img/learn-27-2.jpg",
+        "alt": "Add value or stay silent"
+      }
+    }
+  ],
+  "pics": [
+    {
+      "after": 2,
+      "prompt": "Eight days without a reply. Which message do you send?",
+      "options": [
+        {
+          "svg": "msg-chase",
+          "cap": "\"Hi! Just checking in. Still interested?\""
+        },
+        {
+          "svg": "msg-value",
+          "cap": "\"The building's foreign quota is now 64%. Relevant to your timeline.\""
+        }
+      ],
+      "answer": 1,
+      "why": "A follow-up must add something new. \"Just checking in\" is pressure dressed up as care."
+    }
+  ],
+  "roleplay": {
+    "scenario": "A follow-up after a first meeting with a German investor",
+    "instructions": "Read your message aloud to a colleague, then swap.",
+    "turns": [
+      {
+        "client": [],
+        "agent": "Dear Mr. Schmidt, \u2027\u2027\u2027 thank you for visiting us *today*. \u2027\u2027\u2027 As promised, \u2027\u2027\u2027 here is a summary of the *two* projects I recommended, \u2027\u2027\u2027 with the full *costs*, \u2027\u2027\u2027 and the *risks* we discussed."
+      },
+      {
+        "client": [],
+        "agent": "The BKK1 condo, \u2027\u2027\u2027 one bedroom, \u2027\u2027\u2027 *completed*. \u2027\u2027\u2027 Total cost about a hundred and *sixty-four* thousand, \u2027\u2027\u2027 with transfer tax. \u2027\u2027\u2027 Estimated net yield, \u2027\u2027\u2027 about *five point two* percent."
+      },
+      {
+        "client": [],
+        "agent": "As a next *step*, \u2027\u2027\u2027 I suggest a call with an *independent* lawyer, \u2027\u2027\u2027 to go through the *legal* structure. \u2027\u2027\u2027 Are you free *this* week? \u2198"
+      }
+    ],
+    "note": "Any pressure language? Were the risks visible? Was there exactly one next step?",
+    "debrief": "The best follow-up reads like a memo from a trusted advisor. If any agent could have sent it, it isn't good enough. Make it specific to what this client told you.",
+    "context": "He is 52, interested in a completed, managed BKK1 condo, with a budget of $200K and 3 to 6 months. His main worry is selling later. You're writing his follow-up."
+  },
+  "quiz": [
+    {
+      "q": "A professional proposal must always include:",
+      "opts": [
+        "A brochure and price list",
+        "The client's situation, your recommendation and why, net numbers, risks, and one next step",
+        "At least 5 projects",
+        "Testimonials"
+      ],
+      "correct": 1,
+      "explain": "Situation shows you listened. Recommendation shows you matched. Numbers show precision. Risks show honesty. One step shows clarity."
+    },
+    {
+      "q": "A client hasn't replied for 8 days. You send:",
+      "opts": [
+        "\"Just checking in. Still interested?\"",
+        "\"Prices may be moving. Heads up!\"",
+        "\"Not to push, but has anything changed in your timeline? Happy to send anything new that helps.\"",
+        "\"Do you want to go ahead or not?\""
+      ],
+      "correct": 2,
+      "explain": "It opens the door without pushing through it."
+    },
+    {
+      "q": "The risks section of a proposal is:",
+      "opts": [
+        "Optional",
+        "A short disclaimer at the bottom",
+        "A clear list of the 2 or 3 risks that matter most for this client",
+        "Only for off-plan projects"
+      ],
+      "correct": 2,
+      "explain": "It is the most trust-building part of the proposal. Make it clear and specific, not a legal footnote."
+    },
+    {
+      "q": "Which is a professional follow-up?",
+      "opts": [
+        "\"Any decision yet?\"",
+        "\"I confirmed the management fee you asked about: $1.8 per sqm a month. Happy to walk through the full cost model.\"",
+        "\"Great meeting! Let me know.\"",
+        "\"The market is moving fast. Decide soon.\""
+      ],
+      "correct": 1,
+      "explain": "It answers an open question with new information, and adds no pressure."
+    }
+  ],
+  "reflection": "Write a professional proposal for a Japanese investor with a budget of $200K, whose main concern is whether the developer is reliable."
+}

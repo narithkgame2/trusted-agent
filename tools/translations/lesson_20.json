@@ -1,0 +1,154 @@
+{
+  "id": 10,
+  "week": 2,
+  "title": "Reading client signals",
+  "short": "Reading Signals",
+  "objectives": [
+    "Tell a buying signal from a stall signal",
+    "Respond to hesitation without pressure",
+    "Know when to re-qualify a client who has gone quiet"
+  ],
+  "sections": [
+    {
+      "label": "Buying or stalling",
+      "heading": "Read what a client is really saying",
+      "body": "Clients rarely say \"I'm ready to buy.\" They show it. Reading these signals correctly is one of the most valuable advisory skills.",
+      "grid": [
+        [
+          "Buying signals",
+          "Asks about payment timing or the deposit. Asks about a specific floor or unit. Brings a partner or family to the next meeting. Asks about handover or furniture. Asks for the contract or legal documents."
+        ],
+        [
+          "Stall signals",
+          "\"I need to think about it\" with no concern named. Vague answers to direct questions. Delays the next meeting. Asks the same question in different ways. Goes quiet after a strong first meeting."
+        ]
+      ],
+      "short": "Clients rarely say \u201cI'm ready.\u201d They show it. Learn to read the signals.",
+      "photo": {
+        "src": "img/learn-20-0.jpg",
+        "alt": "Read what a client is really saying"
+      }
+    },
+    {
+      "label": "Responding to hesitation",
+      "heading": "Curiosity beats pressure, every time",
+      "body": "A client who is unsure is not a lost client. Pushing past the hesitation will lose them.",
+      "rules": [
+        {
+          "title": "\"I need to think about it\"",
+          "detail": "This is information, not failure. Ask: \"Of course. Is there a part you'd like to think through more? I want you to have everything you need.\"",
+          "action": "Ask what exactly needs more thought. Don't accept the vague answer."
+        },
+        {
+          "title": "\"I'm looking at other options too\"",
+          "detail": "Normal. Ask: \"What are you comparing us with? It helps me give you an honest comparison.\"",
+          "action": "Never speak badly about another agency or project."
+        },
+        {
+          "title": "\"My accountant needs to review it\"",
+          "detail": "A strong buying signal from a careful investor. Send the legal documents right away and make the review easy.",
+          "action": "Send the documents the same day. Don't make them ask twice."
+        },
+        {
+          "title": "Silence for more than 7 days",
+          "detail": "Re-qualify gently with a message that brings new information, not pressure: \"I wanted to share an update on the project. Let me know if it's still relevant for you.\"",
+          "action": "Always add something new. Never just \"following up.\""
+        }
+      ],
+      "short": "An unsure client is not a lost client. Pushing will lose them; curiosity won't.",
+      "photo": {
+        "src": "img/learn-20-1.jpg",
+        "alt": "Curiosity beats pressure, every time"
+      }
+    }
+  ],
+  "pics": [
+    {
+      "after": 0,
+      "prompt": "Which client is showing a buying signal?",
+      "options": [
+        {
+          "svg": "sig-think",
+          "cap": "\"I'll think about it\u2026\""
+        },
+        {
+          "svg": "sig-floor",
+          "cap": "\"Which floor gets the morning sun?\""
+        },
+        {
+          "svg": "sig-vague",
+          "cap": "\"Maybe. Hard to say.\""
+        }
+      ],
+      "answer": 1,
+      "why": "A question about a specific floor means the client is picturing owning it. Give it real attention."
+    }
+  ],
+  "roleplay": {
+    "scenario": "A client hesitates after a strong first meeting",
+    "instructions": "Respond with curiosity, not pressure.",
+    "turns": [
+      {
+        "client": [
+          "I liked what I saw. I just need some time to think."
+        ],
+        "agent": "Of *course*. \u2027\u2027\u2027 Is there a *part* you'd like to think through more? \u2027\u2027\u2027 I want you to have *everything* you need. \u2198"
+      },
+      {
+        "client": [
+          "Mostly the developer. I hadn't heard of them before."
+        ],
+        "agent": "That's the right *instinct*. \u2027\u2027\u2027 I'll send you their *delivery* record: \u2027\u2027\u2027 *seven* buildings finished. \u2027\u2027\u2027 Would it help to speak with a current *owner*?"
+      }
+    ],
+    "note": "Did the agent answer the hesitation with curiosity, not a defense or a push?",
+    "debrief": "Every hesitation carries information. Find it, and answer the real concern, not the surface words."
+  },
+  "quiz": [
+    {
+      "q": "A client asks \"which floor do you recommend?\" This is:",
+      "opts": [
+        "A neutral question",
+        "A buying signal: they're picturing ownership",
+        "A stalling tactic",
+        "A price comparison"
+      ],
+      "correct": 1,
+      "explain": "Questions about a specific floor or unit are among the clearest buying signals."
+    },
+    {
+      "q": "A client has been silent for 10 days after a strong meeting. You send:",
+      "opts": [
+        "\"Just checking in\"",
+        "A message with a real piece of new, relevant information",
+        "Nothing. They're not interested",
+        "A call every day until they answer"
+      ],
+      "correct": 1,
+      "explain": "New information, like a market update or project milestone, reopens the conversation naturally. \"Just checking in\" feels like pressure."
+    },
+    {
+      "q": "\"My accountant needs to review this first\" means:",
+      "opts": [
+        "The deal has stalled",
+        "A strong signal from a careful investor",
+        "They don't trust you",
+        "Nothing. No action needed"
+      ],
+      "correct": 1,
+      "explain": "Send the legal documents at once and make the review easy."
+    },
+    {
+      "q": "\"I'm also looking at other options.\" You:",
+      "opts": [
+        "Point out the other agencies' flaws",
+        "Ask what they're comparing, so you can compare honestly",
+        "Offer a discount",
+        "Ignore it"
+      ],
+      "correct": 1,
+      "explain": "Never criticize a competitor. It hurts your credibility more than theirs."
+    }
+  ],
+  "reflection": "Think of a client who went cold. What signal were they giving, and what could you have done differently?"
+}

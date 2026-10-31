@@ -1,0 +1,133 @@
+{
+  "id": "p1",
+  "week": "1.5",
+  "title": "Calm your nerves",
+  "short": "Calm your nerves",
+  "objectives": [
+    "Keep your voice steady before and during a client meeting",
+    "Use one breathing routine before every meeting",
+    "Never announce your nerves"
+  ],
+  "sections": [
+    {
+      "label": "The routine",
+      "heading": "Breathe out longer than you breathe in",
+      "body": "Before a client meeting, adrenaline speeds up your breathing and your voice. Clients hear that as nerves. A long, slow exhale is the quickest way to calm your body: <strong>in for 4, out for 6</strong>. Do it three times before you walk in, and once, quietly, before any hard question.",
+      "before": {
+        "label": "Most agents",
+        "text": "Sorry, I'm a bit nervous today\u2026 so, um, let me show you the project."
+      },
+      "now": {
+        "label": "A professional agent",
+        "text": "[breathe out slowly] Thank you for your time. Let's begin."
+      },
+      "rules": [
+        {
+          "title": "Never announce your nerves",
+          "detail": "Saying you're nervous makes the client notice it. Say nothing, breathe, pause, then begin.",
+          "action": "Before every meeting: three slow breaths, in for 4, out for 6."
+        }
+      ],
+      "short": "In for 4, out for 6. Three times before you walk in, once before a hard question.",
+      "photo": {
+        "src": "img/learn-4-0.jpg",
+        "alt": "Breathe out longer than you breathe in"
+      },
+      "breathe": true
+    },
+    {
+      "label": "Sitting down",
+      "heading": "Take three seconds to settle",
+      "body": "Don't start talking while you're still arranging papers or your phone. Settle, breathe out, look up, then speak. Three seconds of calm looks like control, not delay.",
+      "rules": [
+        {
+          "title": "Settle before you speak",
+          "detail": "Folder and phone first. Then look at the client and begin.",
+          "action": "At your next meeting: sit, arrange, breathe out, look up, then say good morning."
+        }
+      ],
+      "short": "Settle, breathe out, look up, then speak. Three calm seconds look like control.",
+      "photo": {
+        "src": "img/learn-4-1.jpg",
+        "alt": "Take three seconds to settle"
+      }
+    }
+  ],
+  "roleplay": {
+    "scenario": "The first minute with a new client",
+    "instructions": "Practice with a colleague: one plays the client, then switch.",
+    "turns": [
+      {
+        "client": [
+          "Hello, you must be the agent?"
+        ],
+        "agent": "[breathe out] \u2027\u2027\u2027\u2027\u2027 Yes. \u2027\u2027\u2027 Good *morning*. \u2027\u2027\u2027 Thank you for your *time*. \u2198"
+      },
+      {
+        "client": [
+          "So, where do we start?"
+        ],
+        "agent": "Let's start with *you*. \u2027\u2027\u2027 What would make this investment a *success* for you?"
+      }
+    ],
+    "note": "Did your voice sound lower and steadier than when you start cold?",
+    "debrief": "Use the routine in the car or outside the door, before every meeting."
+  },
+  "quiz": [
+    {
+      "q": "A client asks a hard question. What do you do first?",
+      "opts": [
+        "Answer quickly to show confidence",
+        "Say \u201cGreat question\u201d to buy time",
+        "Breathe out, pause, then answer"
+      ],
+      "correct": 2,
+      "explain": "A slow exhale steadies your voice, and the pause looks thoughtful, not lost."
+    },
+    {
+      "q": "You feel nervous at the start of a meeting. You\u2026",
+      "opts": [
+        "Tell the client, so they understand",
+        "Say nothing, breathe out, and begin slowly",
+        "Talk faster to get through it"
+      ],
+      "correct": 1,
+      "explain": "Nobody sees your nerves unless you show them through speed, or say them out loud."
+    }
+  ],
+  "reflection": "When do you feel most nervous with clients? Write the moment, and what you'll do in the three seconds before you speak.",
+  "pics": [
+    {
+      "after": 1,
+      "prompt": "You sit down with a client. Which looks calmer?",
+      "options": [
+        {
+          "svg": "sla:l0p1:a",
+          "cap": "Talks while still arranging papers"
+        },
+        {
+          "svg": "sla:l0p1:b",
+          "cap": "Settles, then looks up"
+        }
+      ],
+      "answer": 1,
+      "why": "Three seconds to settle looks like control, not delay."
+    },
+    {
+      "after": 1,
+      "prompt": "While you speak, which looks more confident?",
+      "options": [
+        {
+          "svg": "sla:l4p0:a",
+          "cap": "Rocking, clicking a pen, looking down"
+        },
+        {
+          "svg": "sla:l4p0:b",
+          "cap": "Still, hands on the table"
+        }
+      ],
+      "answer": 1,
+      "why": "Movement leaks nerves. Stillness looks like confidence, even when you don't feel it."
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "Understanding the client": [
+    "L22.s[0].label",
+    "L23.s[0].label"
+  ],
+  "Understand how German and European investors decide": [
+    "L23.obj[0]"
+  ],
+  "Present yield, legal structure and risk the way this client wants": [
+    "L23.obj[1]"
+  ],
+  "Avoid the mistakes that break trust with European clients": [
+    "L23.obj[2]"
+  ],
+  "Logic and precision, not lifestyle words": [
+    "L23.s[0].heading"
+  ],
+  "Analytical and skeptical of promotional words. They want structure, numbers and an honest downside.": [
+    "L23.s[0].short"
+  ],
+  "European investors in Cambodia are usually analytical, good with numbers and very skeptical of promotional language. They respond to structure, numbers and an honest downside.": [
+    "L23.s[0].body"
+  ],
+  "Their 3 real questions": [
+    "L23.s[1].label"
+  ],
+  "Answer these before they ask": [
+    "L23.s[1].heading"
+  ],
+  "They rarely ask these out loud, but they are always thinking them.": [
+    "L23.s[1].short"
+  ],
+  "European clients rarely ask these out loud, but they are always thinking them.": [
+    "L23.s[1].body"
+  ],
+  "\"What's my real monthly income?\"": [
+    "L23.s[1].r[0].title"
+  ],
+  "Rent after costs, not the advertised gross. Example: $800 rent, minus $95 management, minus $112 rental tax (14% for an owner living abroad), leaves about $593 a month, about 4.7% of the price.": [
+    "L23.s[1].r[0].detail"
+  ],
+  "Always show the calculation, not just the result.": [
+    "L23.s[1].r[0].action"
+  ],
+  "\"What's my downside?\"": [
+    "L23.s[1].r[1].title"
+  ],
+  "Selling can be slow. Cambodia is improving but is not as fast as Germany or France. A sale within 2 or 3 years may be hard at the price they want.": [
+    "L23.s[1].r[1].detail"
+  ],
+  "Name this risk clearly. Vague reassurance is worse than no answer.": [
+    "L23.s[1].r[1].action"
+  ],
+  "\"What protects me legally?\"": [
+    "L23.s[1].r[2].title"
+  ],
+  "A strata title, registered with the government. The 70% foreign quota keeps Cambodian owners in the majority of every building. An independent contract review is standard.": [
+    "L23.s[1].r[2].detail"
+  ],
+  "Always present an independent legal review as a normal step, not an extra.": [
+    "L23.s[1].r[2].action"
+  ],
+  "Common mistakes": [
+    "L23.s[2].label"
+  ],
+  "What breaks trust with this client fastest": [
+    "L23.s[2].heading"
+  ],
+  "These habits end a European client's confidence fast.": [
+    "L23.s[2].short"
+  ],
+  "These habits end a European client's confidence quickly.": [
+    "L23.s[2].body"
+  ],
+  "Lifestyle words instead of numbers": [
+    "L23.s[2].r[0].title"
+  ],
+  "\"Beautiful lifestyle\" or \"vibrant community\" tells this client you don't understand them. They want returns, not adjectives.": [
+    "L23.s[2].r[0].detail"
+  ],
+  "If a sentence has no number or fact, consider cutting it.": [
+    "L23.s[2].r[0].action"
+  ],
+  "Upside without the downside": [
+    "L23.s[2].r[1].title"
+  ],
+  "Talking about price growth without CGT, vacancy or how hard it is to sell is a red flag to an analytical investor. They notice what's missing.": [
+    "L23.s[2].r[1].detail"
+  ],
+  "Name at least one real risk before the client asks.": [
+    "L23.s[2].r[1].action"
+  ],
+  "Going it alone": [
+    "L23.s[2].r[2].title"
+  ],
+  "European clients expect depth on numbers and law. If your agency has a specialist, bring them in from the second conversation.": [
+    "L23.s[2].r[2].detail"
+  ],
+  "Offer a specialist or a lawyer by the second meeting.": [
+    "L23.s[2].r[2].action"
+  ],
+  "A German investor asks for their real monthly income on a $150K unit. You:": [
+    "L23.quiz[0].prompt"
+  ],
+  "This client wants to check the math. Show every step.": [
+    "L23.quiz[0].why"
+  ],
+  "Which risk do you raise first with a European investor?": [
+    "L23.quiz[1].prompt"
+  ],
+  "How fast they could sell is the most relevant downside. Name it clearly, before they ask.": [
+    "L23.quiz[1].why"
+  ],
+  "When do you bring a specialist colleague in for a German or European client?": [
+    "L23.quiz[2].prompt"
+  ],
+  "These clients want depth. Bringing a specialist in early is an advantage, not a weakness.": [
+    "L23.quiz[2].why"
+  ],
+  "Which phrase damages trust with a European investor fastest?": [
+    "L23.quiz[3].prompt"
+  ],
+  "Lifestyle words tell this client you don't understand them.": [
+    "L23.quiz[3].why"
+  ],
+  "Write a short follow-up summary for a German client after a first meeting, who is interested in a completed, managed BKK1 condo.": [
+    "L23.reflection"
+  ],
+  "Presenting net yield to a German investor": [
+    "L23.rp.scenario"
+  ],
+  "Lead with the calculation, not the headline number.": [
+    "L23.rp.instructions"
+  ],
+  "Did the agent lead with the calculation? Was any lifestyle language used?": [
+    "L23.rp.note"
+  ],
+  "German and European clients trust a number they can check more than any adjective. Show your math every time.": [
+    "L23.rp.debrief"
+  ]
+}

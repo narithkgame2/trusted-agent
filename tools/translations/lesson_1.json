@@ -1,0 +1,303 @@
+{
+  "id": 2,
+  "week": 1,
+  "title": "The Phnom Penh property market",
+  "short": "Phnom Penh Market",
+  "objectives": [
+    "Know the current state of the Phnom Penh condo market using Realestate.com.kh (REAKH) data",
+    "Know average prices and rents for the main districts",
+    "Calculate a simple Capital Gains Tax (CGT) example correctly"
+  ],
+  "sections": [
+    {
+      "label": "Where these numbers come from",
+      "heading": "Realestate.com.kh (REAKH): where the numbers come from",
+      "body": "Every number in this lesson comes from Realestate.com.kh (REAKH), the leading property platform in Cambodia. When you say a number to a client, you can say where it came from. That is what makes the number trustworthy instead of a guess.",
+      "dataTitle": "Cambodia condo market: REAKH 2026 report",
+      "data": [
+        "Average price across Phnom Penh: $1,800/sqm (gross floor area)",
+        "BKK1, the city's benchmark: $2,300/sqm gross, and 36% of buyer interest",
+        "A typical 1-bedroom: 56 sqm, about $105,000. 1-bedrooms are 61% of sales and 72% of rentals",
+        "Buyers: 22% Cambodian, up from 19% a year before. The largest foreign groups: American 12%, Russian 9.6%, Polish 9.1%, French 7.4%",
+        "Supply: 64,000 condo units across Cambodia in 2025. Four major projects launched in early 2026",
+        "The trend: a flight to quality. Buyers choose trusted developers, good locations and fair prices"
+      ],
+      "short": "Every number here comes from the Realestate.com.kh 2026 report. Say where a number comes from, and it becomes trustworthy.",
+      "photo": {
+        "src": "img/learn-1-0.jpg",
+        "alt": "Realestate.com.kh (REAKH): where the numbers come from"
+      }
+    },
+    {
+      "label": "Prices and rent by district",
+      "heading": "Learn these numbers. Clients will test you.",
+      "body": "Buy prices are gross floor area, per square meter, from the REAKH 2026 report. Rents are for a condo with normal shared facilities (pool, gym, lobby), the standard for newer buildings.",
+      "table": {
+        "headers": [
+          "District",
+          "Buy $/sqm",
+          "1BR rent",
+          "2BR rent",
+          "3BR rent"
+        ],
+        "rows": [
+          [
+            "BKK1",
+            "$2,300",
+            "$800",
+            "$1,450",
+            "$2,550"
+          ],
+          [
+            "Tonle Bassac",
+            "$2,500",
+            "$600",
+            "$1,000",
+            "$1,550"
+          ],
+          [
+            "Daun Penh",
+            "$2,000",
+            "$500",
+            "$900",
+            "$1,500"
+          ],
+          [
+            "Chroy Changvar",
+            "$1,600",
+            "$450",
+            "$900",
+            "$1,800"
+          ],
+          [
+            "Toul Kork",
+            "$1,450",
+            "$500",
+            "$900",
+            "$1,500"
+          ],
+          [
+            "Toul Tompoung",
+            "$1,800",
+            "$450",
+            "$800",
+            "$1,300"
+          ],
+          [
+            "BKK3",
+            "$1,800",
+            "$550",
+            "$900",
+            "$1,200"
+          ],
+          [
+            "Sen Sok",
+            "$1,400",
+            "$400",
+            "$650",
+            "$950"
+          ]
+        ]
+      },
+      "short": "Buy prices are per square meter of gross floor area. Rents are for newer buildings with a pool and gym.",
+      "photo": {
+        "src": "img/learn-1-1.jpg",
+        "alt": "Learn these numbers. Clients will test you."
+      }
+    },
+    {
+      "label": "Capital Gains Tax (CGT)",
+      "heading": "The tax a client pays when they sell: a worked example",
+      "body": "Capital Gains Tax (CGT) is a tax on profit, not on the full sale price. Many clients confuse the two, and this mistake makes them think the tax is much bigger than it really is. Clear this up early, with real numbers. Sellers can deduct either a flat allowance or their actual documented costs. This example uses documented costs.",
+      "analogy": "Think of Capital Gains Tax like paying tax on your salary, not on the whole company's revenue. You are only taxed on what you actually gained: the sale price, minus what you originally paid and your documented costs.",
+      "calc": {
+        "title": "Example: bought for $100,000, sold for $200,000, $40,000 in documented costs",
+        "rows": [
+          {
+            "label": "Sale price",
+            "value": "$200,000"
+          },
+          {
+            "label": "Minus: original purchase price",
+            "value": "\u2212$100,000"
+          },
+          {
+            "label": "Minus: documented costs",
+            "value": "\u2212$40,000"
+          },
+          {
+            "label": "Taxable gain",
+            "value": "$60,000"
+          },
+          {
+            "label": "CGT owed (20% of taxable gain)",
+            "value": "$12,000",
+            "total": true
+          }
+        ]
+      },
+      "rules": [
+        {
+          "title": "Always show the taxable gain, not the full sale price",
+          "detail": "A client who thinks CGT applies to the full $200,000 will panic. Once they see it only applies to the $60,000 gain, the number feels manageable.",
+          "action": "Walk through the calculation out loud with the client's own numbers, every time CGT comes up."
+        }
+      ],
+      "short": "Capital Gains Tax is on the profit, not the full sale price. Show it with real numbers.",
+      "photo": {
+        "src": "img/learn-1-2.jpg",
+        "alt": "The tax a client pays when they sell: a worked example"
+      }
+    },
+    {
+      "label": "A real, verified result",
+      "heading": "A BKK1 2-bedroom: a real transaction, not a projection",
+      "body": "This case is documented in Realestate.com.kh's market report (2026 edition): a 2-bedroom condo in BKK1. The 5 years were 3 years of construction, then 2 years rented. Use it as evidence in conversation, never as a promise of what will happen to a new buyer.",
+      "calc": {
+        "title": "BKK1 2-bedroom, bought 2019, sold 2024 (REAKH case study)",
+        "rows": [
+          {
+            "label": "Purchase price + furniture (2019)",
+            "value": "$147,755"
+          },
+          {
+            "label": "Net rent, 2 years after handover (90% occupied)",
+            "value": "$23,392"
+          },
+          {
+            "label": "Resale price (2024)",
+            "value": "$175,000"
+          },
+          {
+            "label": "Capital gain",
+            "value": "$27,245"
+          },
+          {
+            "label": "Total 5-year return",
+            "value": "$50,637 (34.3%, ~6.85%/yr)",
+            "total": true
+          }
+        ]
+      },
+      "warning": "This is one real, past result on one specific unit. Past results do not guarantee future ones. Always say \"this is what happened,\" never \"this is what will happen.\"",
+      "photo": {
+        "src": "img/plan-2br.jpg",
+        "alt": "A furnished two-bedroom floor plan"
+      },
+      "short": "A real BKK1 result from the 2026 report. Use it as evidence, never as a promise."
+    }
+  ],
+  "reflection": "Explain Capital Gains Tax (CGT) to a first-time investor, in your own words, using this example: bought for $100,000, sold for $200,000, $40,000 in documented costs.",
+  "quiz": [
+    {
+      "q": "According to Realestate.com.kh (REAKH) data, what is the average price per sqm in BKK1?",
+      "opts": [
+        "$1,200",
+        "$1,800 (Phnom Penh's citywide average)",
+        "$2,300",
+        "$2,800"
+      ],
+      "correct": 2,
+      "explain": "BKK1 averages $2,300 per sqm gross in the REAKH 2026 report. It is the city's premium benchmark."
+    },
+    {
+      "q": "What share of condo buyers were Cambodian in the REAKH 2026 report?",
+      "opts": [
+        "About 5%",
+        "About 22%",
+        "About 50%",
+        "About 75%"
+      ],
+      "correct": 1,
+      "explain": "22%, up from 19% a year before. Foreign buyers are still about 78%, but Cambodian demand is growing."
+    },
+    {
+      "q": "Capital Gains Tax (CGT) is a tax on:",
+      "opts": [
+        "The full sale price",
+        "The seller's total profit (gain), after subtracting the purchase price and documented costs",
+        "A flat $10,000 fee",
+        "Only foreign sellers"
+      ],
+      "correct": 1,
+      "explain": "Capital Gains Tax applies to the gain only: sale price minus original price minus documented costs. Never let a client think it applies to the full sale amount."
+    },
+    {
+      "q": "A unit was bought for $100K and sold for $200K with $40K in documented costs. What is the Capital Gains Tax (CGT) owed?",
+      "opts": [
+        "$40,000",
+        "$20,000",
+        "$12,000",
+        "$8,000"
+      ],
+      "correct": 2,
+      "explain": "Taxable gain = $200K \u2212 $100K \u2212 $40K = $60K. CGT = 20% of $60K = $12,000."
+    }
+  ],
+  "roleplay": {
+    "scenario": "Explaining CGT to a first-time investor",
+    "instructions": "Practice being calm and specific with numbers, not vague reassurance.",
+    "turns": [
+      {
+        "client": [
+          "I heard there's a new tax on property in Cambodia. Is that true?"
+        ],
+        "agent": "There *is* one coming. \u2027\u2027\u2027 Capital Gains Tax is postponed until the *end* of 2026, \u2027\u2027\u2027 so it's not payable *yet*."
+      },
+      {
+        "client": [],
+        "agent": "It will apply to the *profit* you make when you sell, \u2027\u2027\u2027 not the full sale *price*, \u2027\u2027\u2027 at *twenty* percent of that profit. \u2198"
+      },
+      {
+        "client": [
+          "So buying now is a bad idea?"
+        ],
+        "agent": "Not at *all*. \u2027\u2027\u2027 It just means the strategy *shifts* once it takes effect. \u2027\u2027\u2027 Buy at a *hundred* thousand, \u2027\u2027\u2027 sell at *two* hundred thousand, \u2027\u2027\u2027 with *forty* thousand in documented costs."
+      },
+      {
+        "client": [],
+        "agent": "Your taxable gain is *sixty* thousand, \u2027\u2027\u2027 so the tax is *twelve* thousand dollars. \u2027\u2027\u2027 Your profit is still *forty-eight* thousand. \u2027\u2027\u2027 Capital Gains Tax discourages *short-term* flipping, \u2027\u2027\u2027 not *long-term* holding for rental income. \u2198"
+      }
+    ],
+    "note": "Did the agent use real numbers instead of vague reassurance? Did they distinguish long-term holding from quick flipping?",
+    "debrief": "Never say \"don't worry about the tax.\" Always say \"here's the calculation.\" Numbers build trust; reassurance without numbers does not."
+  },
+  "pics": [
+    {
+      "after": 1,
+      "prompt": "In BKK1, which unit rents for about $800 a month?",
+      "options": [
+        {
+          "svg": "u1",
+          "cap": "1 bedroom"
+        },
+        {
+          "svg": "u2",
+          "cap": "2 bedrooms"
+        },
+        {
+          "svg": "u3",
+          "cap": "3 bedrooms"
+        }
+      ],
+      "answer": 0,
+      "why": "BKK1: about $800 for a 1BR, $1,450 for a 2BR, $2,550 for a 3BR."
+    },
+    {
+      "after": 2,
+      "prompt": "Bought for $100K, sold for $200K, $40K in costs. What does Capital Gains Tax (CGT) apply to?",
+      "options": [
+        {
+          "svg": "cgtfull",
+          "cap": "The full $200,000"
+        },
+        {
+          "svg": "cgtgain",
+          "cap": "Only the $60,000 gain"
+        }
+      ],
+      "answer": 1,
+      "why": "CGT taxes the gain only: $200K minus $100K minus $40K = $60K. At 20%, that's $12,000."
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "id": 1,
+  "week": 1,
+  "title": "The professional agent",
+  "short": "Professional agent",
+  "objectives": [
+    "Know why professionalism matters so much in Cambodian property",
+    "Understand the difference between an advisor and a salesperson",
+    "Know the 3 rules every professional agent follows, with no exceptions"
+  ],
+  "sections": [
+    {
+      "label": "Why it matters",
+      "heading": "Clients can't easily check what you tell them",
+      "body": "Many buyers in Cambodia are foreigners or first-time buyers. They can't easily check titles, prices or a developer's record, so they rely on what their agent says. Most agents are paid only when a sale happens, which pushes them to sell.<br><br>Here is the most important idea in this lesson: <strong>a professional agent is an advisor first.</strong> A salesperson's job is to close. An advisor's job is to give honest advice, even when that advice is \"don't buy this one.\" That is what clients remember, and who they recommend.",
+      "dataTitle": "What clients want most from an agent",
+      "data": [
+        "Honest answers, even when the answer is no",
+        "Clear numbers: net, not gross",
+        "Legal safety: the right title, a real contract",
+        "Fast, reliable replies",
+        "No pressure to decide"
+      ],
+      "short": "Clients can't check titles, prices or developers, so they rely on you. Be an advisor first: honest, even when the answer is \u201cdon't buy this one.\u201d",
+      "photo": {
+        "src": "img/learn-0-0.jpg",
+        "alt": "Clients can't easily check what you tell them"
+      }
+    },
+    {
+      "label": "Your job title",
+      "heading": "You are an advisor, not a salesperson",
+      "body": "These two jobs sound similar. They are not the same job. Read the difference below before you meet your first client.",
+      "before": {
+        "label": "A salesperson's job",
+        "text": "Make the sale happen. If the client is unsure, convince them. Every conversation moves toward \"yes.\""
+      },
+      "now": {
+        "label": "A professional agent's job",
+        "text": "Find out if this property is right for the client. If it is not right, say so, even if that means no sale today."
+      },
+      "rules": [
+        {
+          "title": "You will lose some sales. That is correct.",
+          "detail": "When a client's goals do not match a property, tell them clearly. A client who trusts you today will come back later, or send you a friend.",
+          "action": "If a property does not fit the client's stated goal (income, family home, etc.), say so out loud before showing them anything else."
+        }
+      ],
+      "short": "A salesperson closes. An advisor gives honest advice. Same title, different job.",
+      "photo": {
+        "src": "img/learn-0-1.jpg",
+        "alt": "You are an advisor, not a salesperson"
+      }
+    },
+    {
+      "label": "The 3 rules",
+      "heading": "3 rules every professional agent follows, always",
+      "body": "These 3 rules apply in every conversation, with every client, every time. There are no exceptions.",
+      "rules": [
+        {
+          "title": "Be clear, not persuasive",
+          "detail": "If you cannot explain something in a simple, honest sentence, do not say it at all. Go find the correct answer first.",
+          "action": "If you don't know an answer, say \"let me confirm that for you.\" Never guess."
+        },
+        {
+          "title": "Trust is the real product",
+          "detail": "Your most valuable asset is not any single listing. It is your reputation. One client who feels pressured will tell other people not to trust you.",
+          "action": "If you feel tempted to rush a client toward a decision, stop and slow down instead."
+        },
+        {
+          "title": "Follow the system, every time",
+          "detail": "A good process exists for a reason. Skipping steps because you are in a hurry causes mistakes.",
+          "action": "Before you close a conversation, check: did I follow every step for today's stage?"
+        }
+      ],
+      "short": "Three rules, every conversation, every client. No exceptions.",
+      "photo": {
+        "src": "img/learn-0-2.jpg",
+        "alt": "3 rules every professional agent follows, always"
+      }
+    }
+  ],
+  "reflection": "What do you think is the hardest part about being an advisor instead of a salesperson? Write 2-3 sentences.",
+  "quiz": [
+    {
+      "q": "How should a professional agent see their role?",
+      "opts": [
+        "Closing as many sales as possible",
+        "Showing every listing quickly",
+        "Advising the client, even if it means no sale today",
+        "Getting the highest price for the developer"
+      ],
+      "correct": 2,
+      "explain": "An advisor first. This changes how you talk to every client. You are there to advise, not to sell."
+    },
+    {
+      "q": "What are the 3 rules of a professional agent?",
+      "opts": [
+        "Speed, Volume, Commission",
+        "Be clear not persuasive \u00b7 Trust is the product \u00b7 Follow the system",
+        "Price, Location, Yield",
+        "Marketing, Sales, Closing"
+      ],
+      "correct": 1,
+      "explain": "Be clear, not persuasive. Trust is the product. Follow the system, every time. These 3 rules guide every conversation a professional agent has."
+    },
+    {
+      "q": "A client asks you to guarantee a specific return on their investment. What do you do?",
+      "opts": [
+        "Give a careful estimate to make them feel good",
+        "Explain that no advisor can honestly guarantee a return, and why",
+        "Check with the developer and repeat their number",
+        "Quote the highest gross yield you have heard"
+      ],
+      "correct": 1,
+      "explain": "Never use the word \"guarantee\" for investment returns. Explaining why builds trust. Guessing destroys it."
+    },
+    {
+      "q": "What does a professional agent compete on?",
+      "opts": [
+        "The lowest commission in Phnom Penh",
+        "Trust, clarity, and advisory depth",
+        "The most property listings",
+        "The fastest closing time"
+      ],
+      "correct": 1,
+      "explain": "Not volume, not the lowest commission. Trust, clarity and depth of advice: that is what clients remember and recommend."
+    }
+  ],
+  "roleplay": {
+    "scenario": "A client tests you in the first minute",
+    "instructions": "One person plays AGENT. One person plays CLIENT. Try it once, then switch roles.",
+    "turns": [
+      {
+        "client": [
+          "So you're a real estate agent. You're here to sell me a property, right?"
+        ],
+        "agent": "Not *exactly*. \u2027\u2027\u2027 My job is to *advise* you, \u2027\u2027\u2027 not to *sell* to you. \u2198"
+      },
+      {
+        "client": [
+          "What's the difference?"
+        ],
+        "agent": "A salesperson wants the *sale* to happen. \u2027\u2027\u2027 My job is to make sure the sale is *right* for you, \u2027\u2027\u2027 even if that means telling you *not* to buy. \u2198"
+      },
+      {
+        "client": [
+          "What if you tell me not to buy?"
+        ],
+        "agent": "Then I *will*. \u2027\u2027\u2027 If this investment is *wrong* for your situation, \u2027\u2027\u2027 I'll *say* so, \u2027\u2027\u2027 even if it costs me the *sale*."
+      },
+      {
+        "client": [],
+        "agent": "That's the only way \u2027\u2027\u2027 you can *trust* what I tell you. \u2198"
+      }
+    ],
+    "note": "Did the agent sound confident, or like they were reading a script? Did the client feel like the difference was real?",
+    "debrief": "The goal is not to memorize these exact words. The goal is to mean them. If the client does not feel the difference, practice again."
+  },
+  "pics": [
+    {
+      "after": 1,
+      "prompt": "Which one is working like a professional?",
+      "options": [
+        {
+          "svg": "push",
+          "cap": "Pushes the brochure: \u201cSign today!\u201d"
+        },
+        {
+          "svg": "listen",
+          "cap": "Listens and takes notes"
+        }
+      ],
+      "answer": 1,
+      "why": "An advisor listens first. The client's goal decides what you show, not your list of projects."
+    },
+    {
+      "after": 2,
+      "prompt": "A client asks a question you can't answer. Which is the professional way?",
+      "options": [
+        {
+          "svg": "guess",
+          "cap": "\u201cProbably around 8%\u2026\u201d"
+        },
+        {
+          "svg": "confirm",
+          "cap": "\u201cLet me confirm that for you.\u201d"
+        }
+      ],
+      "answer": 1,
+      "why": "Rule 1: be clear, not persuasive. Never guess. Find the correct answer first."
+    }
+  ],
+  "door": true
+}

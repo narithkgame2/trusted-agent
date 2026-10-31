@@ -1,0 +1,181 @@
+{
+  "Risks": [
+    "L18.s[0].f[2].title",
+    "L18.s[1].r[2].title",
+    "L27.s[1].f[3].title"
+  ],
+  "Next step": [
+    "L18.s[0].f[4].title",
+    "L18.s[1].r[4].title",
+    "L27.s[1].f[4].title"
+  ],
+  "Write a professional proposal after every client meeting": [
+    "L27.obj[0]"
+  ],
+  "Write follow-ups that add value instead of pressure": [
+    "L27.obj[1]"
+  ],
+  "Know the difference between a check-in and a chase": [
+    "L27.obj[2]"
+  ],
+  "Why writing matters": [
+    "L27.s[0].label"
+  ],
+  "The document is the professional": [
+    "L27.s[0].heading"
+  ],
+  "Conversations are forgotten. The written summary is what the client decides with.": [
+    "L27.s[0].short"
+  ],
+  "Conversations are forgotten. A written summary is what the client goes back to when deciding, often days later and often shared with family or advisors abroad. A good proposal can close a deal without another meeting. A poor one can undo a great meeting.": [
+    "L27.s[0].body"
+  ],
+  "Every client meeting: a same-day written summary": [
+    "L27.s[0].box[0]"
+  ],
+  "Every site visit: a written summary within 24 hours": [
+    "L27.s[0].box[1]"
+  ],
+  "Every qualified investor: a written proposal within 48 hours of the first meeting": [
+    "L27.s[0].box[2]"
+  ],
+  "Clear, structured, data-led. No marketing language, no pressure": [
+    "L27.s[0].box[3]"
+  ],
+  "The proposal": [
+    "L27.s[1].label"
+  ],
+  "What a professional proposal must contain": [
+    "L27.s[1].heading"
+  ],
+  "A proposal is an advisory document, not a brochure. Every section has a job.": [
+    "L27.s[1].short"
+  ],
+  "A proposal is not a brochure. It is an advisory document, and every section has a job.": [
+    "L27.s[1].body"
+  ],
+  "The client's situation": [
+    "L27.s[1].r[0].title"
+  ],
+  "Two or three sentences on what the client told you: goal, timeline, budget and risk comfort. It shows you listened.": [
+    "L27.s[1].r[0].detail"
+  ],
+  "Your recommendation, and why": [
+    "L27.s[1].r[1].title"
+  ],
+  "The 1 or 2 projects you recommend, and why each one fits what this client said, not why it's a good project in general.": [
+    "L27.s[1].r[1].detail"
+  ],
+  "The numbers": [
+    "L27.s[1].r[2].title",
+    "L27.s[1].f[2].title"
+  ],
+  "Net yield, the total cost including transfer tax, the monthly income estimate, and Capital Gains Tax (CGT) on an example sale. Show your working.": [
+    "L27.s[1].r[2].detail"
+  ],
+  "The risks, stated clearly": [
+    "L27.s[1].r[3].title"
+  ],
+  "The 2 or 3 risks that matter most for this client: how fast they could sell, CGT, vacancy, construction risk if it's off-plan. This section builds the most trust.": [
+    "L27.s[1].r[3].detail"
+  ],
+  "One next step": [
+    "L27.s[1].r[4].title"
+  ],
+  "One action: \"I suggest a contract review with our legal team this week.\" Not a list of options.": [
+    "L27.s[1].r[4].detail"
+  ],
+  "Situation": [
+    "L27.s[1].f[0].title"
+  ],
+  "What the client told you": [
+    "L27.s[1].f[0].sub"
+  ],
+  "Recommendation": [
+    "L27.s[1].f[1].title"
+  ],
+  "1 or 2 projects, and why": [
+    "L27.s[1].f[1].sub"
+  ],
+  "Net yield, full cost, CGT": [
+    "L27.s[1].f[2].sub"
+  ],
+  "Stated clearly, not hidden": [
+    "L27.s[1].f[3].sub"
+  ],
+  "One clear action": [
+    "L27.s[1].f[4].sub"
+  ],
+  "Follow-up principles": [
+    "L27.s[2].label"
+  ],
+  "Add value or stay silent": [
+    "L27.s[2].heading"
+  ],
+  "Every follow-up adds something: an update, a useful number, an answer. Never just \u201cchecking in.\u201d": [
+    "L27.s[2].short"
+  ],
+  "The most common mistake is a message that adds nothing and just says \"checking in.\" That is pressure dressed up as care. Professional follow-ups always add something: a market update, a useful number, or the answer to an open question.": [
+    "L27.s[2].body"
+  ],
+  "The check-in with a reason": [
+    "L27.s[2].r[0].title"
+  ],
+  "\"The foreign quota in the building you liked is now 64% this week, which matters for your timeline. Happy to discuss.\"": [
+    "L27.s[2].r[0].detail"
+  ],
+  "The answer to an open question": [
+    "L27.s[2].r[1].title"
+  ],
+  "If you couldn't answer something in the meeting, the follow-up is the answer: \"You asked about the management fee. I confirmed it's $1.8 per sqm a month.\"": [
+    "L27.s[2].r[1].detail"
+  ],
+  "After silence": [
+    "L27.s[2].r[2].title"
+  ],
+  "After 7 to 10 days with no reply: \"I wanted to reach out, not to push, but to check if anything has changed in your timeline. I'm happy to send anything new that helps.\" \"Are you still interested?\" is not professional.": [
+    "L27.s[2].r[2].detail"
+  ],
+  "A professional proposal must always include:": [
+    "L27.quiz[0].prompt"
+  ],
+  "Situation shows you listened. Recommendation shows you matched. Numbers show precision. Risks show honesty. One step shows clarity.": [
+    "L27.quiz[0].why"
+  ],
+  "A client hasn't replied for 8 days. You send:": [
+    "L27.quiz[1].prompt"
+  ],
+  "It opens the door without pushing through it.": [
+    "L27.quiz[1].why"
+  ],
+  "The risks section of a proposal is:": [
+    "L27.quiz[2].prompt"
+  ],
+  "It is the most trust-building part of the proposal. Make it clear and specific, not a legal footnote.": [
+    "L27.quiz[2].why"
+  ],
+  "Which is a professional follow-up?": [
+    "L27.quiz[3].prompt"
+  ],
+  "It answers an open question with new information, and adds no pressure.": [
+    "L27.quiz[3].why"
+  ],
+  "Write a professional proposal for a Japanese investor with a budget of $200K, whose main concern is whether the developer is reliable.": [
+    "L27.reflection"
+  ],
+  "A follow-up after a first meeting with a German investor": [
+    "L27.rp.scenario"
+  ],
+  "He is 52, interested in a completed, managed BKK1 condo, with a budget of $200K and 3 to 6 months. His main worry is selling later. You're writing his follow-up.": [
+    "L27.rp.context"
+  ],
+  "Read your message aloud to a colleague, then swap.": [
+    "L27.rp.instructions"
+  ],
+  "Any pressure language? Were the risks visible? Was there exactly one next step?": [
+    "L27.rp.note"
+  ],
+  "The best follow-up reads like a memo from a trusted advisor. If any agent could have sent it, it isn't good enough. Make it specific to what this client told you.": [
+    "L27.rp.debrief"
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "id": 23,
+  "week": "3.5",
+  "title": "Rentals & landlords",
+  "short": "Rentals & Landlords",
+  "objectives": [
+    "Set up a rental clearly: lease, deposit and inventory",
+    "Screen tenants fairly and carefully",
+    "Give landlords the real numbers"
+  ],
+  "sections": [
+    {
+      "label": "The lease",
+      "heading": "A clear lease prevents most problems",
+      "body": "Most rental problems come from things nobody wrote down. A good lease states the rent, the deposit, the length, who pays for what, and how either side can end it.",
+      "short": "Rent, deposit, length, who pays what, and how to end it. All written down.",
+      "box": {
+        "title": "Every lease should state",
+        "lines": [
+          "Monthly rent, the due date, and how it is paid",
+          "The deposit (often one or two months' rent), and when it is returned",
+          "The length (often 6 or 12 months), and the notice to end it",
+          "Who pays utilities, internet, repairs and building fees"
+        ]
+      },
+      "photo": {
+        "src": "img/learn-33-0.jpg",
+        "alt": "A clear lease prevents most problems"
+      }
+    },
+    {
+      "label": "The inventory",
+      "heading": "Photos on day one, photos on the last day",
+      "body": "Walk through the unit with the tenant before they move in. Photograph every room, list the furniture and any damage, and both sign. At the end, the same walk-through settles the deposit fairly.",
+      "short": "Walk through, photograph every room, list furniture and damage, and both sign.",
+      "flow": [
+        {
+          "title": "Walk through together",
+          "sub": "Tenant, and the landlord or you"
+        },
+        {
+          "title": "Photograph every room",
+          "sub": "With the date"
+        },
+        {
+          "title": "List furniture and damage",
+          "sub": "Room by room"
+        },
+        {
+          "title": "Both sign",
+          "sub": "A copy for each side"
+        }
+      ],
+      "rules": [
+        {
+          "title": "The same check at move-out",
+          "detail": "Compare with the day-one photos. Normal wear is not damage.",
+          "action": "Return the deposit on the agreed date, with a written list of any deductions."
+        }
+      ],
+      "photo": {
+        "src": "img/learn-33-1.jpg",
+        "alt": "Photos on day one, photos on the last day"
+      }
+    },
+    {
+      "label": "Landlords and tenants",
+      "heading": "Real numbers for landlords, fair checks for tenants",
+      "body": "Landlords care about rent, vacancy and tax. Rental income tax is 10% for residents and 14% for owners living abroad. Many agencies charge one month's rent for a 12-month lease: confirm your agency's rate in writing before you start.",
+      "short": "Show landlords rent after tax and vacancy. Confirm your fee in writing.",
+      "rules": [
+        {
+          "title": "Screen every tenant the same way",
+          "detail": "Check ID, work or income, and a reference from a past landlord. The same checks for everyone.",
+          "action": "Never refuse a tenant because of nationality, religion or gender."
+        }
+      ],
+      "photo": {
+        "src": "img/learn-33-2.jpg",
+        "alt": "Real numbers for landlords, fair checks for tenants"
+      }
+    }
+  ],
+  "roleplay": {
+    "scenario": "A landlord asks what their unit will rent for",
+    "turns": [
+      {
+        "client": [
+          "How much can I get for my 1-bedroom in BKK1?"
+        ],
+        "agent": "Similar 1-bedrooms in *BKK1* \u2027\u2027\u2027 rent for about *800* dollars a month, \u2027\u2027\u2027 in buildings with a *pool* and *gym*."
+      },
+      {
+        "client": [
+          "And what do I actually keep?"
+        ],
+        "agent": "Less, \u2027\u2027\u2027 after *management*, \u2027\u2027\u2027 *vacancy*, \u2027\u2027\u2027 and *rental* tax. \u2027\u2027\u2027 I'll write the *full* numbers for you \u2027\u2027\u2027 *today*."
+      },
+      {
+        "client": [
+          "What do you charge?"
+        ],
+        "agent": "*One* month's rent \u2027\u2027\u2027 for a *twelve*-month lease. \u2027\u2027\u2027 It's all in the *agreement*, \u2027\u2027\u2027 before we start."
+      }
+    ],
+    "note": "Did the agent give a real number, then the costs, then the fee in writing?",
+    "debrief": "Landlords trust the agent who shows what they keep, not just what the tenant pays."
+  },
+  "quiz": [
+    {
+      "q": "What prevents most rental disputes?",
+      "opts": [
+        "A friendly tenant",
+        "A clear written lease and an inventory",
+        "A low rent",
+        "A verbal agreement"
+      ],
+      "correct": 1,
+      "explain": "What is written and photographed can't be argued about later."
+    },
+    {
+      "q": "At move-out, a sofa shows normal wear. What do you do?",
+      "opts": [
+        "Deduct it from the deposit",
+        "Treat it as normal wear, not damage",
+        "Charge for a new sofa",
+        "Keep the whole deposit"
+      ],
+      "correct": 1,
+      "explain": "Normal wear is expected. Only damage beyond it can be deducted."
+    },
+    {
+      "q": "Rental income tax for an owner living abroad is:",
+      "opts": [
+        "10%",
+        "14%",
+        "0%",
+        "20%"
+      ],
+      "correct": 1,
+      "explain": "14% for owners living abroad, 10% for residents."
+    },
+    {
+      "q": "How should you screen tenants?",
+      "opts": [
+        "By nationality",
+        "The same checks for everyone: ID, income, references",
+        "No checks, it's faster",
+        "By how they look"
+      ],
+      "correct": 1,
+      "explain": "Fair, equal checks protect the landlord and treat every tenant with respect."
+    }
+  ],
+  "reflection": "What would you put in the inventory for a furnished 1-bedroom?"
+}

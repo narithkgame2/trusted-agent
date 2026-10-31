@@ -1,0 +1,137 @@
+{
+  "Set up a rental clearly: lease, deposit and inventory": [
+    "L33.obj[0]"
+  ],
+  "Screen tenants fairly and carefully": [
+    "L33.obj[1]"
+  ],
+  "Give landlords the real numbers": [
+    "L33.obj[2]"
+  ],
+  "The lease": [
+    "L33.s[0].label"
+  ],
+  "A clear lease prevents most problems": [
+    "L33.s[0].heading"
+  ],
+  "Rent, deposit, length, who pays what, and how to end it. All written down.": [
+    "L33.s[0].short"
+  ],
+  "Most rental problems come from things nobody wrote down. A good lease states the rent, the deposit, the length, who pays for what, and how either side can end it.": [
+    "L33.s[0].body"
+  ],
+  "Monthly rent, the due date, and how it is paid": [
+    "L33.s[0].box[0]"
+  ],
+  "The deposit (often one or two months' rent), and when it is returned": [
+    "L33.s[0].box[1]"
+  ],
+  "The length (often 6 or 12 months), and the notice to end it": [
+    "L33.s[0].box[2]"
+  ],
+  "Who pays utilities, internet, repairs and building fees": [
+    "L33.s[0].box[3]"
+  ],
+  "The inventory": [
+    "L33.s[1].label"
+  ],
+  "Photos on day one, photos on the last day": [
+    "L33.s[1].heading"
+  ],
+  "Walk through, photograph every room, list furniture and damage, and both sign.": [
+    "L33.s[1].short"
+  ],
+  "Walk through the unit with the tenant before they move in. Photograph every room, list the furniture and any damage, and both sign. At the end, the same walk-through settles the deposit fairly.": [
+    "L33.s[1].body"
+  ],
+  "The same check at move-out": [
+    "L33.s[1].r[0].title"
+  ],
+  "Compare with the day-one photos. Normal wear is not damage.": [
+    "L33.s[1].r[0].detail"
+  ],
+  "Return the deposit on the agreed date, with a written list of any deductions.": [
+    "L33.s[1].r[0].action"
+  ],
+  "Walk through together": [
+    "L33.s[1].f[0].title"
+  ],
+  "Tenant, and the landlord or you": [
+    "L33.s[1].f[0].sub"
+  ],
+  "Photograph every room": [
+    "L33.s[1].f[1].title"
+  ],
+  "With the date": [
+    "L33.s[1].f[1].sub"
+  ],
+  "List furniture and damage": [
+    "L33.s[1].f[2].title"
+  ],
+  "Room by room": [
+    "L33.s[1].f[2].sub"
+  ],
+  "Both sign": [
+    "L33.s[1].f[3].title"
+  ],
+  "A copy for each side": [
+    "L33.s[1].f[3].sub"
+  ],
+  "Landlords and tenants": [
+    "L33.s[2].label"
+  ],
+  "Real numbers for landlords, fair checks for tenants": [
+    "L33.s[2].heading"
+  ],
+  "Show landlords rent after tax and vacancy. Confirm your fee in writing.": [
+    "L33.s[2].short"
+  ],
+  "Landlords care about rent, vacancy and tax. Rental income tax is 10% for residents and 14% for owners living abroad. Many agencies charge one month's rent for a 12-month lease: confirm your agency's rate in writing before you start.": [
+    "L33.s[2].body"
+  ],
+  "Screen every tenant the same way": [
+    "L33.s[2].r[0].title"
+  ],
+  "Check ID, work or income, and a reference from a past landlord. The same checks for everyone.": [
+    "L33.s[2].r[0].detail"
+  ],
+  "Never refuse a tenant because of nationality, religion or gender.": [
+    "L33.s[2].r[0].action"
+  ],
+  "What prevents most rental disputes?": [
+    "L33.quiz[0].prompt"
+  ],
+  "What is written and photographed can't be argued about later.": [
+    "L33.quiz[0].why"
+  ],
+  "At move-out, a sofa shows normal wear. What do you do?": [
+    "L33.quiz[1].prompt"
+  ],
+  "Normal wear is expected. Only damage beyond it can be deducted.": [
+    "L33.quiz[1].why"
+  ],
+  "Rental income tax for an owner living abroad is:": [
+    "L33.quiz[2].prompt"
+  ],
+  "14% for owners living abroad, 10% for residents.": [
+    "L33.quiz[2].why"
+  ],
+  "How should you screen tenants?": [
+    "L33.quiz[3].prompt"
+  ],
+  "Fair, equal checks protect the landlord and treat every tenant with respect.": [
+    "L33.quiz[3].why"
+  ],
+  "What would you put in the inventory for a furnished 1-bedroom?": [
+    "L33.reflection"
+  ],
+  "A landlord asks what their unit will rent for": [
+    "L33.rp.scenario"
+  ],
+  "Did the agent give a real number, then the costs, then the fee in writing?": [
+    "L33.rp.note"
+  ],
+  "Landlords trust the agent who shows what they keep, not just what the tenant pays.": [
+    "L33.rp.debrief"
+  ]
+}

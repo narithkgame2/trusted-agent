@@ -1,0 +1,101 @@
+{
+  "Build a name clients trust before they meet you": [
+    "L35.obj[0]"
+  ],
+  "Share useful content, not adverts": [
+    "L35.obj[1]"
+  ],
+  "Handle reviews honestly": [
+    "L35.obj[2]"
+  ],
+  "Reputation": [
+    "L35.s[0].label"
+  ],
+  "Your name arrives before you do": [
+    "L35.s[0].heading"
+  ],
+  "Clients look you up first. Keep one clear, honest, up-to-date profile.": [
+    "L35.s[0].short"
+  ],
+  "Clients search for you before they reply. What they find should match how you work: clear, honest and useful. One accurate profile beats five noisy ones.": [
+    "L35.s[0].body"
+  ],
+  "A clean profile": [
+    "L35.s[0].r[0].title"
+  ],
+  "Your real name, photo, agency, your license if you hold one, and one line on how you help.": [
+    "L35.s[0].r[0].detail"
+  ],
+  "Check every profile you have this week. Remove what is out of date.": [
+    "L35.s[0].r[0].action"
+  ],
+  "Useful content": [
+    "L35.s[1].label"
+  ],
+  "Teach, don't advertise": [
+    "L35.s[1].heading"
+  ],
+  "Explain what clients worry about. Skip the \"hot deal\" posts.": [
+    "L35.s[1].short"
+  ],
+  "Posts that only say \"hot deal, buy now\" are ignored. Posts that explain what clients worry about, like net yield or title types, build trust with people who aren't ready yet.": [
+    "L35.s[1].body"
+  ],
+  "Reviews": [
+    "L35.s[2].label"
+  ],
+  "Ask for honest reviews, and answer every one": [
+    "L35.s[2].heading"
+  ],
+  "Ask for honest reviews. Answer criticism calmly. Never fake or buy reviews.": [
+    "L35.s[2].short"
+  ],
+  "Ask happy clients for a short review. Answer criticism calmly in public, and fix the problem in private. Never write fake reviews, or pay for them.": [
+    "L35.s[2].body"
+  ],
+  "Answer criticism calmly": [
+    "L35.s[2].r[0].title"
+  ],
+  "Thank them, own what went wrong, and offer to talk.": [
+    "L35.s[2].r[0].detail"
+  ],
+  "Reply within one day, without arguing.": [
+    "L35.s[2].r[0].action"
+  ],
+  "Which post builds the most trust?": [
+    "L35.quiz[0].prompt"
+  ],
+  "Useful explanations build trust with clients who aren't ready yet.": [
+    "L35.quiz[0].why"
+  ],
+  "A client leaves a critical review. You:": [
+    "L35.quiz[1].prompt"
+  ],
+  "A calm public answer shows every future client how you handle problems.": [
+    "L35.quiz[1].why"
+  ],
+  "Is it acceptable to pay for reviews?": [
+    "L35.quiz[2].prompt"
+  ],
+  "Fake or paid reviews mislead clients and destroy trust when found.": [
+    "L35.quiz[2].why"
+  ],
+  "What belongs on your profile?": [
+    "L35.quiz[3].prompt"
+  ],
+  "Clear, true and current. That is what clients look for.": [
+    "L35.quiz[3].why"
+  ],
+  "What question do clients often ask you that you could explain in a short post?": [
+    "L35.reflection"
+  ],
+  "Someone asks about a \"guaranteed 10%\" post": [
+    "L35.rp.scenario"
+  ],
+  "Did the agent stay calm, avoid a promise, and offer evidence?": [
+    "L35.rp.note"
+  ],
+  "Your brand is how you answer the hard question, in public and in private.": [
+    "L35.rp.debrief"
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "id": 21,
+  "week": "3.5",
+  "title": "Finding leads & first contact",
+  "short": "Leads & First Contact",
+  "objectives": [
+    "Know where good leads come from",
+    "Reply to a new lead within the hour, the professional way",
+    "Turn a first message into a short qualifying call"
+  ],
+  "sections": [
+    {
+      "label": "Where leads come from",
+      "heading": "Good leads come from trust, not volume",
+      "body": "Portals like Realestate.com.kh, referrals from happy clients, your own content and walk-ins all bring leads. Referrals usually convert best, because trust arrives with them. Write down where every lead comes from, so you know where your time pays off.",
+      "short": "Portals, referrals, your content and walk-ins. Referrals convert best, because trust comes with them.",
+      "grid": [
+        [
+          "Portals",
+          "Fast volume. Many people are only browsing."
+        ],
+        [
+          "Referrals",
+          "Fewer, but trust comes with them. Your best leads."
+        ],
+        [
+          "Your content",
+          "People who already know how you think."
+        ],
+        [
+          "Walk-ins and events",
+          "Local, and ready to talk now."
+        ]
+      ],
+      "rules": [
+        {
+          "title": "Ask for referrals at the right moment",
+          "detail": "Ask once, after a good outcome, not before. A happy client at handover is the best moment.",
+          "action": "After a good result, ask: \"Who else do you know who should hear this?\""
+        }
+      ],
+      "photo": {
+        "src": "img/learn-31-0.jpg",
+        "alt": "Good leads come from trust, not volume"
+      }
+    },
+    {
+      "label": "The first reply",
+      "heading": "Reply within the hour, with one useful thing",
+      "body": "Speed matters more than polish. A lead that waits a day usually talks to another agent. Reply within the hour: thank them, answer what they asked, and ask one question that starts qualifying.",
+      "short": "Reply within the hour. Answer what they asked, then ask one question.",
+      "before": {
+        "text": "Hi! Many units available, very good price, when you want to see?"
+      },
+      "now": {
+        "text": "Thanks for your message. The 1-bedroom is 56 square meters, about $105,000. Is it to live in, or for rental income?"
+      },
+      "pairWhy": "A real answer and one open question show you listen. A generic pitch shows you don't.",
+      "rules": [
+        {
+          "title": "Answer the question they asked",
+          "detail": "Give the number or fact they asked for, clearly. Then ask one question.",
+          "action": "One answer, one question. Nothing else."
+        },
+        {
+          "title": "Move to a short call",
+          "detail": "Messages are slow for qualifying. A ten-minute call does what twenty messages cannot.",
+          "action": "Offer two call times."
+        }
+      ],
+      "photo": {
+        "src": "img/learn-31-1.jpg",
+        "alt": "Reply within the hour, with one useful thing"
+      }
+    },
+    {
+      "label": "Respect their data",
+      "heading": "Protect the client's details, and your name",
+      "body": "Clients trust you with their phone number, budget and plans. Never share or sell them, and never add anyone to a mass message list without asking first.",
+      "short": "Never share or sell a client's details. Ask before you add anyone to a list.",
+      "warning": "Buying contact lists or sending unrequested mass messages damages your name, and can break privacy and anti-spam rules. Ask your manager what your agency allows.",
+      "rules": [
+        {
+          "title": "Ask before sending updates",
+          "detail": "Updates are welcome only when the client agreed to receive them.",
+          "action": "Ask: \"May I send you a market update once a month?\""
+        }
+      ],
+      "photo": {
+        "src": "img/learn-31-2.jpg",
+        "alt": "Protect the client's details, and your name"
+      }
+    }
+  ],
+  "roleplay": {
+    "scenario": "A new lead asks about a listing",
+    "turns": [
+      {
+        "client": [
+          "Hi, I saw your listing. Is the 1-bedroom still available?"
+        ],
+        "agent": "*Yes*, \u2027\u2027\u2027 it's available. \u2027\u2027\u2027 It's *56* square meters, \u2027\u2027\u2027 about *105* thousand dollars. \u2027\u2027\u2027 Is it to *live* in, \u2027\u2027\u2027 or for *rental* income?"
+      },
+      {
+        "client": [
+          "For rental. What yield can I get?"
+        ],
+        "agent": "I'll send you the *net* numbers \u2027\u2027\u2027 for this exact *unit*. \u2027\u2027\u2027 Can we do a *ten*-minute call \u2027\u2027\u2027 to see if it *fits* you?"
+      },
+      {
+        "client": [
+          "Sure, tomorrow works."
+        ],
+        "agent": "*Great*. \u2027\u2027\u2027 *Ten* or *three* o'clock? \u2027\u2027\u2027 You'll have the *numbers* before we talk."
+      }
+    ],
+    "note": "Did the agent answer first, then ask one question, and move to a call without pressure?",
+    "debrief": "Fast, useful, and one question at a time. That is how a message becomes a client."
+  },
+  "quiz": [
+    {
+      "q": "Which lead source usually converts best?",
+      "opts": [
+        "Bought contact lists",
+        "Referrals from happy clients",
+        "Mass messages",
+        "Cold calls to random numbers"
+      ],
+      "correct": 1,
+      "explain": "Trust arrives with a referral. That is why it converts best."
+    },
+    {
+      "q": "A lead messages at 9 in the morning. When should you reply?",
+      "opts": [
+        "Within the hour",
+        "Tomorrow",
+        "When you have a project to push",
+        "After the weekend"
+      ],
+      "correct": 0,
+      "explain": "Speed wins. A lead that waits a day usually talks to another agent."
+    },
+    {
+      "q": "What should a first reply contain?",
+      "opts": [
+        "Every project you sell",
+        "The answer they asked for, and one question",
+        "A discount offer",
+        "Your full career story"
+      ],
+      "correct": 1,
+      "explain": "One useful answer and one question shows you listen."
+    },
+    {
+      "q": "A colleague offers you a list of 5,000 phone numbers. What do you do?",
+      "opts": [
+        "Send them all a promotion",
+        "Decline: you only contact people who asked",
+        "Sell it on",
+        "Use only the first 100"
+      ],
+      "correct": 1,
+      "explain": "Unrequested mass messages damage your name and can break privacy rules."
+    }
+  ],
+  "reflection": "Where did your last five leads come from, and which source deserves more of your time?"
+}

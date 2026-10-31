@@ -1,0 +1,34 @@
+{
+  "id": "d6",
+  "week": "1.7",
+  "title": "\u201cGuarantee me 8%\u201d",
+  "short": "\u201cGuarantee me 8%\u201d",
+  "review": true,
+  "decision": {
+    "situation": "A client with $300,000 says: \u201cI'll buy today if you guarantee me 8% a year.\u201d",
+    "svg": "d-guarantee",
+    "steps": [
+      {
+        "prompt": "What do you say?",
+        "options": [
+          {
+            "t": "\u201cYes, 8% is realistic here.\u201d",
+            "v": "wrong",
+            "result": "Never use the word guarantee for returns. A promise you can't keep costs you the client, and the next ten."
+          },
+          {
+            "t": "\u201cNo one can honestly guarantee a return. Here's a real past result, as data, not a promise.\u201d",
+            "v": "best",
+            "result": "Honest, then evidence: a verified BKK1 case returned about 6.85% a year, and that's what happened, not what will happen."
+          },
+          {
+            "t": "\u201cProbably around 8%, maybe more.\u201d",
+            "v": "risky",
+            "result": "A guess dressed as advice. If it's wrong, the trust is gone."
+          }
+        ]
+      }
+    ],
+    "principle": "Never guarantee returns. Show real past results as data, never as a promise."
+  }
+}

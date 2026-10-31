@@ -1,0 +1,149 @@
+{
+  "Recognize the most common objections in Cambodian property": [
+    "L25.obj[0]"
+  ],
+  "Answer each one with data and calm, never pressure": [
+    "L25.obj[1]"
+  ],
+  "Tell a buying signal from a real deal-breaker": [
+    "L25.obj[2]"
+  ],
+  "What an objection is": [
+    "L25.s[0].label"
+  ],
+  "Information, not rejection": [
+    "L25.s[0].heading"
+  ],
+  "An objection carries information. Listen for the real meaning, and answer that.": [
+    "L25.s[0].short"
+  ],
+  "Every objection carries information. \"It's too expensive\" means \"help me see the value.\" \"I need more time\" means \"I don't have enough to decide yet.\" Listen for the real meaning and answer that. Trying to overpower an objection loses the client.": [
+    "L25.s[0].body"
+  ],
+  "Acknowledge": [
+    "L25.s[0].f[0].title"
+  ],
+  "Show you heard them": [
+    "L25.s[0].f[0].sub"
+  ],
+  "Clarify": [
+    "L25.s[0].f[1].title"
+  ],
+  "One question to find the real concern": [
+    "L25.s[0].f[1].sub"
+  ],
+  "Answer with data": [
+    "L25.s[0].f[2].title"
+  ],
+  "Never with pressure": [
+    "L25.s[0].f[2].sub"
+  ],
+  "Confirm": [
+    "L25.s[0].f[3].title"
+  ],
+  "Check the concern is resolved": [
+    "L25.s[0].f[3].sub"
+  ],
+  "Move forward": [
+    "L25.s[0].f[4].title"
+  ],
+  "Suggest the next step": [
+    "L25.s[0].f[4].sub"
+  ],
+  "The common objections": [
+    "L25.s[1].label"
+  ],
+  "Know the answer before you hear the question": [
+    "L25.s[1].heading"
+  ],
+  "Prepare these answers with facts, not memorized scripts.": [
+    "L25.s[1].short"
+  ],
+  "Every agent hears these often. Prepare with facts, not memorized scripts.": [
+    "L25.s[1].body"
+  ],
+  "\"The market feels risky\"": [
+    "L25.s[1].r[0].title"
+  ],
+  "Acknowledge: \"That's a fair concern.\" Then data: REAKH's 2026 report shows a flight to quality. Buyers are choosing trusted developers, four major projects launched in early 2026, and Cambodian buyers grew to 22%. The risk is real, but the direction is clear for long-term owners.": [
+    "L25.s[1].r[0].detail"
+  ],
+  "Always ask: \"Which risk worries you most?\"": [
+    "L25.s[1].r[0].action"
+  ],
+  "\"The yield is lower than elsewhere\"": [
+    "L25.s[1].r[1].title"
+  ],
+  "Agree in part: \"Net yield here is 5 to 7%. Lower than some emerging markets, higher than most developed ones.\" It's in US dollars, with no currency risk, in a market recovering from its low.": [
+    "L25.s[1].r[1].detail"
+  ],
+  "Bring in a verified case, like REAKH's BKK1 study (about 6.85% a year), as real evidence.": [
+    "L25.s[1].r[1].action"
+  ],
+  "\"I don't know this developer\"": [
+    "L25.s[1].r[2].title"
+  ],
+  "\"That's the right instinct. The developer's record is the biggest risk here. This developer has finished 7 projects. Would their delivery record help?\"": [
+    "L25.s[1].r[2].detail"
+  ],
+  "Always offer proof, not just reassurance.": [
+    "L25.s[1].r[2].action"
+  ],
+  "\"Capital Gains Tax makes it less attractive\"": [
+    "L25.s[1].r[3].title"
+  ],
+  "\"The tax is on the profit, not the sale price. Sell for $200,000 after buying for $100,000 with $40,000 in costs, and the tax is $12,000: a small part of a 7 to 10 year return.\"": [
+    "L25.s[1].r[3].detail"
+  ],
+  "Always work out the real number. Never leave CGT as a vague worry.": [
+    "L25.s[1].r[3].action"
+  ],
+  "\"I want to think about it\"": [
+    "L25.s[1].r[4].title"
+  ],
+  "Ask: \"Of course. Is there a part you'd like to think through more?\" Then answer the real concern.": [
+    "L25.s[1].r[4].detail"
+  ],
+  "Never accept it as final without asking what's behind it.": [
+    "L25.s[1].r[4].action"
+  ],
+  "\"The yield seems lower than other markets.\" The professional answer is:": [
+    "L25.quiz[0].prompt"
+  ],
+  "Partial agreement, context and real evidence. Never argue with a fact, and never dodge.": [
+    "L25.quiz[0].why"
+  ],
+  "What is always your first step with an objection?": [
+    "L25.quiz[1].prompt"
+  ],
+  "Jumping to a counter-argument feels like you aren't listening, even if your facts are right.": [
+    "L25.quiz[1].why"
+  ],
+  "\"I want to think about it.\" Next you:": [
+    "L25.quiz[2].prompt"
+  ],
+  "It almost always hides a specific concern. Asking brings it out.": [
+    "L25.quiz[2].why"
+  ],
+  "The Capital Gains Tax (CGT) objection is best handled by:": [
+    "L25.quiz[3].prompt"
+  ],
+  "A vague worry becomes manageable once the client sees the real, modest number.": [
+    "L25.quiz[3].why"
+  ],
+  "Which objection would you find hardest to answer? Write how you would handle it: acknowledge, clarify, answer with data, confirm, move forward.": [
+    "L25.reflection"
+  ],
+  "Handling \"the market feels risky\"": [
+    "L25.rp.scenario"
+  ],
+  "Acknowledge, clarify, answer with data, confirm.": [
+    "L25.rp.instructions"
+  ],
+  "Did the agent acknowledge before answering? Did they ask what was behind the objection?": [
+    "L25.rp.note"
+  ],
+  "Acknowledge, clarify, answer with data. Skipping \"clarify\" is the most common mistake: you end up guessing at the concern instead of answering it.": [
+    "L25.rp.debrief"
+  ]
+}

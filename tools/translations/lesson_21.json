@@ -1,0 +1,228 @@
+{
+  "id": 11,
+  "week": 3,
+  "title": "Yield, ROI & cost of ownership",
+  "short": "Yield & ROI",
+  "objectives": [
+    "Work out gross and net yield correctly for any unit",
+    "Explain the full cost of owning: buying, holding and selling",
+    "Walk a client through a realistic return, step by step"
+  ],
+  "sections": [
+    {
+      "label": "Gross or net yield",
+      "heading": "The number that matters is net",
+      "body": "Most developers advertise gross yield. Gross is not what reaches the client's bank account. Net is. Here is the gap on one unit.",
+      "box": {
+        "title": "How to work out net yield",
+        "lines": [
+          "Net yield = yearly rent, minus management, vacancy and rental tax, divided by the price",
+          "Typical costs: management about $1.8 per sqm a month, about 10% vacancy, and rental tax: 14% for owners living abroad, 10% for residents",
+          "Gross and net are usually 1.5 to 2.5 points apart, more once vacancy is counted"
+        ]
+      },
+      "bars": {
+        "title": "A $150K unit renting for $800 a month",
+        "bars": [
+          {
+            "label": "Gross yield, before any costs",
+            "valueLabel": "6.4%",
+            "pct": 100
+          },
+          {
+            "label": "After management and rental tax",
+            "valueLabel": "4.7%",
+            "pct": 74,
+            "dim": true
+          },
+          {
+            "label": "After 10% vacancy too",
+            "valueLabel": "4.2%",
+            "pct": 66,
+            "dim": true
+          }
+        ]
+      },
+      "before": {
+        "text": "This unit yields 8%. That's your return."
+      },
+      "now": {
+        "text": "Let me show you costs first, then income, then what happens when you sell."
+      },
+      "pairWhy": "Leading with costs gives the client the honest number. They trust it more than an attractive one.",
+      "short": "Developers advertise gross yield. Net is what reaches the client's bank account.",
+      "photo": {
+        "src": "img/learn-21-0.jpg",
+        "alt": "The number that matters is net"
+      }
+    },
+    {
+      "label": "The full cost",
+      "heading": "What a client pays on top of the price",
+      "body": "The booking fee and the down payment are part of the price, not extra costs. On top of the price come the costs below. A serious investor will ask for the full picture. Know it before they ask.",
+      "table": {
+        "headers": [
+          "Cost",
+          "Rate",
+          "On a $150K unit"
+        ],
+        "rows": [
+          [
+            "Transfer tax (stamp duty)",
+            "4% of value",
+            "$6,000 (exemptions may apply)"
+          ],
+          [
+            "Legal and contract review",
+            "About $500 in Cambodia",
+            "More with a Japanese lawyer"
+          ],
+          [
+            "Furniture and fit-out",
+            "Optional, depends on the project",
+            "Some units come furnished"
+          ],
+          [
+            "Yearly property tax",
+            "0.1% of 80% of the value, above $25K",
+            "About $95 a year"
+          ],
+          [
+            "Building management",
+            "$1 to $2 per sqm a month",
+            "$53 to $106 a month (53 sqm)"
+          ],
+          [
+            "Rental income tax",
+            "14% abroad, 10% resident",
+            "Of the rent received"
+          ],
+          [
+            "Agent commission when selling",
+            "3 to 5% of the sale price",
+            "Paid by the seller"
+          ]
+        ]
+      },
+      "short": "The price is only part of the cost. Know the full picture before the client asks.",
+      "photo": {
+        "src": "img/learn-21-1.jpg",
+        "alt": "What a client pays on top of the price"
+      }
+    },
+    {
+      "label": "A full worked example",
+      "heading": "Walk through this example with any client",
+      "body": "This is how to take a client through seven years of owning a unit, from purchase to sale.",
+      "calc": {
+        "title": "$150,000 unit, 53 sqm, $800 a month rent, held 7 years",
+        "rows": [
+          {
+            "label": "Price plus transfer tax and legal fees",
+            "value": "about $156,500"
+          },
+          {
+            "label": "Net rent over 7 years (after management, vacancy, 14% tax)",
+            "value": "$44,040"
+          },
+          {
+            "label": "Estimated sale price after 7 years",
+            "value": "$185,000"
+          },
+          {
+            "label": "Minus Capital Gains Tax (CGT) on the gain (20%)",
+            "value": "minus $5,700"
+          },
+          {
+            "label": "Total 7-year return",
+            "value": "$66,840 (about 6% a year)",
+            "total": true
+          }
+        ]
+      },
+      "warning": "These are estimates for one example, not a promise. Say \"this is how the numbers work\", never \"this is what you will earn.\"",
+      "short": "Seven years of owning one unit, from purchase to sale.",
+      "photo": {
+        "src": "img/learn-21-2.jpg",
+        "alt": "Walk through this example with any client"
+      }
+    }
+  ],
+  "roleplay": {
+    "scenario": "Walking a client through the full cost picture",
+    "instructions": "Start with costs, not the exciting number.",
+    "turns": [
+      {
+        "client": [
+          "What would my real return be on a $150,000 unit?"
+        ],
+        "agent": "Let me give you the *full* picture: \u2027\u2027\u2027 *costs* first, \u2027\u2027\u2027 then *income*, \u2027\u2027\u2027 then what happens when you *sell*."
+      },
+      {
+        "client": [
+          "Okay, go ahead."
+        ],
+        "agent": "With transfer tax and legal fees, \u2027\u2027\u2027 you're at about a hundred and *fifty-six and a half* thousand. \u2027\u2027\u2027 After management, vacancy and tax, \u2027\u2027\u2027 rent nets about *five twenty-five* a month."
+      },
+      {
+        "client": [],
+        "agent": "Over *seven* years, \u2027\u2027\u2027 with a realistic *sale*, \u2027\u2027\u2027 that's about *six* percent a year, \u2027\u2027\u2027 *net*. \u2198"
+      },
+      {
+        "client": [
+          "That's lower than the 8% I saw advertised."
+        ],
+        "agent": "That eight percent is almost certainly *gross*. \u2027\u2027\u2027 I'd rather give you the *honest* number \u2027\u2027\u2027 than the *attractive* one. \u2198"
+      }
+    ],
+    "note": "Did the agent lead with costs? Did they explain the gross and net gap before being asked?",
+    "debrief": "Leading with costs, not yield, is what separates a professional agent from a sales pitch. The client trusts the honest, lower number."
+  },
+  "quiz": [
+    {
+      "q": "A developer advertises 9% yield. Before quoting it, you:",
+      "opts": [
+        "Use 9%. It's the developer's number",
+        "Convert it to net, give a range, and say it's the developer's estimate",
+        "Round down to 7%",
+        "Only mention it if asked"
+      ],
+      "correct": 1,
+      "explain": "The same standard as in the language lesson: net, a range, and the source."
+    },
+    {
+      "q": "On a $150,000 purchase, what is the transfer tax?",
+      "opts": [
+        "$1,500",
+        "$3,000",
+        "$6,000",
+        "$15,000"
+      ],
+      "correct": 2,
+      "explain": "Transfer tax is 4% of the value: $6,000 on $150,000."
+    },
+    {
+      "q": "What makes net yield lower than gross?",
+      "opts": [
+        "Only property tax",
+        "Management fees, vacancy and rental tax together",
+        "Only CGT when selling",
+        "Usually nothing"
+      ],
+      "correct": 1,
+      "explain": "Management, vacancy and rental tax together take a real share of the rent."
+    },
+    {
+      "q": "In the 7-year example, when is Capital Gains Tax (CGT) paid?",
+      "opts": [
+        "Every year, on rent",
+        "Once, when you sell, on the gain only",
+        "Twice: when buying and selling",
+        "Never after 5 years"
+      ],
+      "correct": 1,
+      "explain": "CGT is paid once, when you sell, and only on the gain."
+    }
+  ],
+  "reflection": "Walk through the full cost of owning a BKK1 unit priced at $150,000, from reservation to sale. What is the total paid, and what is the realistic net return over 7 years?"
+}

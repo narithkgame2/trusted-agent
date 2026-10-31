@@ -1,0 +1,211 @@
+{
+  "id": 20,
+  "week": 4,
+  "title": "Graduation: the professional standard",
+  "short": "Graduation",
+  "objectives": [
+    "Bring every lesson together in one client case",
+    "Know the professional standard in five lines",
+    "Know your responsibilities after training"
+  ],
+  "sections": [
+    {
+      "label": "What you've covered",
+      "heading": "Every level. One standard",
+      "body": "You've climbed every level of Trusted Agent. Before your certificate, this last lesson asks you to use everything together, not recall single facts.",
+      "grid": [
+        [
+          "Foundation",
+          "The professional agent, the market, property law, client types"
+        ],
+        [
+          "Professional presence",
+          "Calm, your introduction, pace, silence, certainty, saying less"
+        ],
+        [
+          "Tough calls",
+          "Hard decisions, the professional way"
+        ],
+        [
+          "Client and advisory skills",
+          "Mindset, qualifying, the conversation flow, language, signals"
+        ],
+        [
+          "Advanced advisory",
+          "Yield and costs, Japanese, European and Khmer clients, objections"
+        ],
+        [
+          "Operations and performance",
+          "Channels, site visits, proposals, pipeline, standards"
+        ]
+      ],
+      "short": "You've climbed every level. Now use everything together.",
+      "photo": {
+        "src": "img/learn-30-0.jpg",
+        "alt": "Every level. One standard"
+      }
+    },
+    {
+      "label": "The professional standard",
+      "heading": "Non-negotiable, every day",
+      "body": "These principles define a trusted agent. Not just in training. Always.",
+      "flow": [
+        {
+          "title": "Clarity",
+          "sub": "Net yield, risks named, no spin"
+        },
+        {
+          "title": "Trust",
+          "sub": "The product you're really selling"
+        },
+        {
+          "title": "Client first",
+          "sub": "The client's profile picks the project"
+        },
+        {
+          "title": "Written follow-up",
+          "sub": "Every meeting, every time"
+        },
+        {
+          "title": "Ask",
+          "sub": "When unsure, ask your manager or a lawyer"
+        }
+      ],
+      "rules": [
+        {
+          "title": "Clarity over persuasion",
+          "detail": "If it can't be explained simply and honestly, don't sell it. Yields are net, risks are named, Capital Gains Tax is disclosed. Always."
+        },
+        {
+          "title": "Trust is the product",
+          "detail": "One lost deal protects ten future relationships. Protect your reputation even when it costs a sale."
+        },
+        {
+          "title": "Client first, project second",
+          "detail": "The client's profile, goal and risk comfort decide the recommendation. Never the commission."
+        },
+        {
+          "title": "Written follow-up, every time",
+          "detail": "A same-day summary after every meeting. A proposal within 48 hours for every qualified client. Every lead followed up within 7 days."
+        },
+        {
+          "title": "Ask about what you don't know",
+          "detail": "Legal questions, strata titles, foreign quotas or a developer's credibility go to your manager or a lawyer at once. Confidence without knowledge is the most dangerous thing in advice."
+        }
+      ],
+      "short": "These principles define a trusted agent. Not just in training. Always.",
+      "photo": {
+        "src": "img/learn-30-1.jpg",
+        "alt": "Non-negotiable, every day"
+      }
+    },
+    {
+      "label": "After training",
+      "heading": "The training ends. The standard doesn't",
+      "body": "Graduating means you are ready to work with clients to a professional standard. The market changes, new projects launch and tax rules evolve. Staying current is now your job.",
+      "rules": [
+        {
+          "title": "Market updates",
+          "detail": "Read Realestate.com.kh (REAKH) news and reports. Know what launched, what finished and what sold. Your knowledge is your credibility."
+        },
+        {
+          "title": "Product knowledge",
+          "detail": "For every new project, know the developer's record, title type, foreign quota, price per sqm, rent estimate and management before you present it."
+        },
+        {
+          "title": "Cultural fluency",
+          "detail": "Cambodia's buyers are Khmer, American, Russian, Polish, French, Japanese and more. Keep improving how you communicate with each, not just the language."
+        },
+        {
+          "title": "Ask for help early",
+          "detail": "A hard objection, a legal question, an unusual request: if you're unsure, ask your manager or a lawyer. That is how professionals keep their standard high."
+        }
+      ],
+      "short": "The training ends. Staying current is now your job.",
+      "photo": {
+        "src": "img/learn-30-2.jpg",
+        "alt": "The training ends. The standard doesn't"
+      }
+    }
+  ],
+  "roleplay": {
+    "scenario": "Your graduation review: one full client case",
+    "instructions": "One person plays the manager, one plays the agent. Then swap.",
+    "turns": [
+      {
+        "client": [
+          "A 58-year-old Japanese investor contacts you. He has 25 million yen, about $165,000, and has never invested outside Japan. He wants guaranteed income. Take me from first contact to written proposal."
+        ],
+        "agent": "First, \u2027\u2027\u2027 I wouldn't accept the word *guaranteed*. \u2027\u2027\u2027 I'd acknowledge his *goal*: \u2027\u2027\u2027 *stable* income. \u2027\u2027\u2027 Then qualify: \u2027\u2027\u2027 *timeline*, \u2027\u2027\u2027 *risk* comfort, \u2027\u2027\u2027 *family*, \u2027\u2027\u2027 and how *long* he'll hold.",
+        "who": "Manager"
+      },
+      {
+        "client": [
+          "He says he wants 8%, and other agencies are offering that."
+        ],
+        "agent": "I'd say: \u2027\u2027\u2027 eight percent is usually *gross*. \u2027\u2027\u2027 *Net*, \u2027\u2027\u2027 after management, vacancy and tax, \u2027\u2027\u2027 it's about *five* to *seven* percent in BKK1. \u2027\u2027\u2027 I'd rather give you the *accurate* number \u2027\u2027\u2027 than the *attractive* one.",
+        "who": "Manager"
+      },
+      {
+        "client": [
+          "Good. Which project would you recommend, and why?"
+        ],
+        "agent": "A *completed* BKK1 condo \u2027\u2027\u2027 by a *Japanese* developer, \u2027\u2027\u2027 so the trust is *immediate*. \u2027\u2027\u2027 It has a *verified* sale record.",
+        "who": "Manager"
+      },
+      {
+        "client": [],
+        "agent": "If he'd like a *second* option, \u2027\u2027\u2027 a condo with Japanese *management*, \u2027\u2027\u2027 also in *BKK1*. \u2198"
+      }
+    ],
+    "note": "Did the agent refuse the guarantee, realign the yield with data, and match the project to the client's profile?",
+    "debrief": "This is the professional standard in action: no guarantees, honest yield, risks first, a recommendation matched to the client. Not because it's scripted, but because it's right."
+  },
+  "quiz": [
+    {
+      "q": "A client opens with \"I want a guaranteed 8% income.\" The professional response is:",
+      "opts": [
+        "Confirm 8% is possible in BKK1",
+        "Show projects advertising 8% gross",
+        "Acknowledge the goal, realign to net yield with data, and explain that responsible advisors don't guarantee returns",
+        "Ask your manager what to say"
+      ],
+      "correct": 2,
+      "explain": "Acknowledge the goal, correct the number, explain the principle, show the data."
+    },
+    {
+      "q": "What most separates a trusted agent from a typical one?",
+      "opts": [
+        "Better listings",
+        "Risks before returns, net yield, and projects matched to the client's profile",
+        "The lowest commission",
+        "Speaking many languages"
+      ],
+      "correct": 1,
+      "explain": "The advisory standard is the difference, not the features."
+    },
+    {
+      "q": "You're not sure a project's strata title is confirmed for a foreign buyer. You:",
+      "opts": [
+        "Present it with a small caveat",
+        "Ask the developer and trust their answer",
+        "Ask your manager or a lawyer at once. Never present it to a foreign buyer without a confirmed strata title",
+        "Wait and say nothing"
+      ],
+      "correct": 2,
+      "explain": "Don't guess, and don't rely on a developer's word without documents."
+    },
+    {
+      "q": "Finishing the training means:",
+      "opts": [
+        "You no longer need anyone's input",
+        "You know everything",
+        "You meet the professional standard, and staying current is now your job",
+        "You can use your own approach now"
+      ],
+      "correct": 2,
+      "explain": "The standard never stops. The market changes, and staying current is ongoing."
+    }
+  ],
+  "reflection": "Write one specific commitment, not a list. One thing you will do in every client conversation from now on. Be precise: not \"I will be more professional\" but \"I will always give net yield and name every cost before any return figure.\""
+}

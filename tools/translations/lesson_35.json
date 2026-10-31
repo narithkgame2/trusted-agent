@@ -1,0 +1,148 @@
+{
+  "id": 25,
+  "week": "3.5",
+  "title": "Your personal brand",
+  "short": "Personal Brand",
+  "objectives": [
+    "Build a name clients trust before they meet you",
+    "Share useful content, not adverts",
+    "Handle reviews honestly"
+  ],
+  "sections": [
+    {
+      "label": "Reputation",
+      "heading": "Your name arrives before you do",
+      "body": "Clients search for you before they reply. What they find should match how you work: clear, honest and useful. One accurate profile beats five noisy ones.",
+      "short": "Clients look you up first. Keep one clear, honest, up-to-date profile.",
+      "rules": [
+        {
+          "title": "A clean profile",
+          "detail": "Your real name, photo, agency, your license if you hold one, and one line on how you help.",
+          "action": "Check every profile you have this week. Remove what is out of date."
+        }
+      ],
+      "photo": {
+        "src": "img/learn-35-0.jpg",
+        "alt": "Your name arrives before you do"
+      }
+    },
+    {
+      "label": "Useful content",
+      "heading": "Teach, don't advertise",
+      "body": "Posts that only say \"hot deal, buy now\" are ignored. Posts that explain what clients worry about, like net yield or title types, build trust with people who aren't ready yet.",
+      "short": "Explain what clients worry about. Skip the \"hot deal\" posts.",
+      "before": {
+        "text": "HOT DEAL! Best price, guaranteed 10% return, buy now!"
+      },
+      "now": {
+        "text": "Gross or net yield? Three lines, and one real example."
+      },
+      "pairWhy": "Explaining builds trust. Promising returns breaks it, and can mislead.",
+      "grid": [
+        [
+          "Explain",
+          "Net yield, titles, full costs"
+        ],
+        [
+          "Show",
+          "A real handover, with the client's permission"
+        ],
+        [
+          "Update",
+          "Monthly market numbers, with a source"
+        ],
+        [
+          "Answer",
+          "The question clients asked you this week"
+        ]
+      ],
+      "photo": {
+        "src": "img/learn-35-1.jpg",
+        "alt": "Teach, don't advertise"
+      }
+    },
+    {
+      "label": "Reviews",
+      "heading": "Ask for honest reviews, and answer every one",
+      "body": "Ask happy clients for a short review. Answer criticism calmly in public, and fix the problem in private. Never write fake reviews, or pay for them.",
+      "short": "Ask for honest reviews. Answer criticism calmly. Never fake or buy reviews.",
+      "rules": [
+        {
+          "title": "Answer criticism calmly",
+          "detail": "Thank them, own what went wrong, and offer to talk.",
+          "action": "Reply within one day, without arguing."
+        }
+      ],
+      "photo": {
+        "src": "img/learn-35-2.jpg",
+        "alt": "Ask for honest reviews, and answer every one"
+      }
+    }
+  ],
+  "roleplay": {
+    "scenario": "Someone asks about a \"guaranteed 10%\" post",
+    "turns": [
+      {
+        "client": [
+          "I saw a post saying 10% guaranteed. Is that true?"
+        ],
+        "agent": "I can't *promise* a return. \u2027\u2027\u2027 Nobody honestly *can*. \u2027\u2027\u2027 I'll show you the *real* numbers \u2027\u2027\u2027 for any unit you like."
+      },
+      {
+        "client": [
+          "Then why do people post that?"
+        ],
+        "agent": "Some quote *gross* yield, \u2027\u2027\u2027 or a developer's *guarantee*, \u2027\u2027\u2027 which has *conditions*. \u2027\u2027\u2027 I'll show you the *terms*, \u2027\u2027\u2027 so you can *judge*."
+      }
+    ],
+    "note": "Did the agent stay calm, avoid a promise, and offer evidence?",
+    "debrief": "Your brand is how you answer the hard question, in public and in private."
+  },
+  "quiz": [
+    {
+      "q": "Which post builds the most trust?",
+      "opts": [
+        "HOT DEAL, buy now",
+        "A short explanation of gross and net yield",
+        "A guaranteed 10% return",
+        "Ten photos with no text"
+      ],
+      "correct": 1,
+      "explain": "Useful explanations build trust with clients who aren't ready yet."
+    },
+    {
+      "q": "A client leaves a critical review. You:",
+      "opts": [
+        "Argue in public",
+        "Reply calmly, own the issue, and offer to talk",
+        "Delete your profile",
+        "Ask friends for fake reviews"
+      ],
+      "correct": 1,
+      "explain": "A calm public answer shows every future client how you handle problems."
+    },
+    {
+      "q": "Is it acceptable to pay for reviews?",
+      "opts": [
+        "Yes, everyone does",
+        "No, never",
+        "Only small amounts",
+        "Only for new agents"
+      ],
+      "correct": 1,
+      "explain": "Fake or paid reviews mislead clients and destroy trust when found."
+    },
+    {
+      "q": "What belongs on your profile?",
+      "opts": [
+        "Your real name, photo, agency and how you help",
+        "Guaranteed returns",
+        "Other agents' listings",
+        "Nothing at all"
+      ],
+      "correct": 0,
+      "explain": "Clear, true and current. That is what clients look for."
+    }
+  ],
+  "reflection": "What question do clients often ask you that you could explain in a short post?"
+}

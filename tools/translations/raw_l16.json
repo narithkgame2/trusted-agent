@@ -1,0 +1,152 @@
+{
+  "Understand what separates a trusted advisor from a salesperson": [
+    "L16.obj[0]"
+  ],
+  "Know the trust-building order for a first meeting": [
+    "L16.obj[1]"
+  ],
+  "Avoid the 5 most common mistakes new agents make": [
+    "L16.obj[2]"
+  ],
+  "The mindset shift": [
+    "L16.s[0].label"
+  ],
+  "Calm questions build more trust than talking": [
+    "L16.s[0].heading"
+  ],
+  "Ask more than you tell. Explain risk before return. That calm approach builds trust.": [
+    "L16.s[0].short"
+  ],
+  "Most agents try to impress a client by showing what they know. Professional agents do the opposite. They ask more than they tell. They explain risk before return. They say \"this project might not be right for you\" and mean it. That calm, patient approach is what builds trust.": [
+    "L16.s[0].body"
+  ],
+  "Listen first": [
+    "L16.s[0].f[0].title"
+  ],
+  "Understand the client before showing anything": [
+    "L16.s[0].f[0].sub"
+  ],
+  "Risk before return": [
+    "L16.s[0].f[1].title",
+    "L22.s[1].f[1].title"
+  ],
+  "Name the downside before the upside": [
+    "L16.s[0].f[1].sub"
+  ],
+  "Show 2 or 3 options": [
+    "L16.s[0].f[2].title"
+  ],
+  "With a reason for each one": [
+    "L16.s[0].f[2].sub"
+  ],
+  "No pressure": [
+    "L16.s[0].f[3].title",
+    "L22.s[1].f[3].title"
+  ],
+  "Never force a decision in the first meeting": [
+    "L16.s[0].f[3].sub"
+  ],
+  "Written follow-up": [
+    "L16.s[0].f[4].title",
+    "L30.s[1].f[3].title"
+  ],
+  "A same-day summary, always": [
+    "L16.s[0].f[4].sub"
+  ],
+  "The 5 mistakes": [
+    "L16.s[1].label"
+  ],
+  "What destroys trust instantly": [
+    "L16.s[1].heading"
+  ],
+  "Five common habits that damage your credibility. None is acceptable.": [
+    "L16.s[1].short"
+  ],
+  "These five habits damage your credibility with a client. Each one is common. None of them is acceptable for a professional.": [
+    "L16.s[1].body"
+  ],
+  "Calling gross yield net yield": [
+    "L16.s[1].r[0].title"
+  ],
+  "Always show the net figure. Gross yield leaves out the real costs the client will pay.": [
+    "L16.s[1].r[0].detail"
+  ],
+  "Say the word \"net\" every time you say a yield number.": [
+    "L16.s[1].r[0].action"
+  ],
+  "Promising future prices": [
+    "L16.s[1].r[1].title"
+  ],
+  "\"This will definitely go up\" or \"guaranteed rental income\" damage your credibility. No one can promise what a market will do.": [
+    "L16.s[1].r[1].detail"
+  ],
+  "Replace any guarantee with: \"Here is what the data shows.\"": [
+    "L16.s[1].r[1].action"
+  ],
+  "Creating false urgency": [
+    "L16.s[1].r[2].title"
+  ],
+  "\"Only 2 units left\" or \"the price goes up tomorrow\" works once, then destroys trust for good. Professionals never use these tactics.": [
+    "L16.s[1].r[2].detail"
+  ],
+  "If you feel the urge to create urgency, don't. Let the facts speak.": [
+    "L16.s[1].r[2].action"
+  ],
+  "Showing projects too early": [
+    "L16.s[1].r[3].title"
+  ],
+  "Leading with a project before you understand the client is what a volume salesperson does, not an advisor.": [
+    "L16.s[1].r[3].detail"
+  ],
+  "Ask at least 2 qualifying questions before you show any project.": [
+    "L16.s[1].r[3].action"
+  ],
+  "Skipping the written follow-up": [
+    "L16.s[1].r[4].title"
+  ],
+  "A conversation is forgotten. A written summary shows professionalism and gives the client something to check later.": [
+    "L16.s[1].r[4].detail"
+  ],
+  "Send it the same day. Every time.": [
+    "L16.s[1].r[4].action"
+  ],
+  "What is the professional approach to a first meeting?": [
+    "L16.quiz[0].prompt"
+  ],
+  "Listen, assess, match. This order never changes.": [
+    "L16.quiz[0].why"
+  ],
+  "A client asks you to guarantee an 8% return. What do you do?": [
+    "L16.quiz[1].prompt"
+  ],
+  "Never guarantee a return. Explaining why honestly builds trust, not resistance.": [
+    "L16.quiz[1].why"
+  ],
+  "Why is a same-day written follow-up required?": [
+    "L16.quiz[2].prompt"
+  ],
+  "It confirms what you discussed and the risks you disclosed, and gives the client something to check later.": [
+    "L16.quiz[2].why"
+  ],
+  "Which mistake is most likely to lose a serious investor for good?": [
+    "L16.quiz[3].prompt"
+  ],
+  "False urgency works once, then destroys trust. A serious investor sees the tactic immediately.": [
+    "L16.quiz[3].why"
+  ],
+  "Think of a time you felt respected and not sold to. What did that person do differently, and how can you do the same?": [
+    "L16.reflection"
+  ],
+  "Starting a first meeting with a new client": [
+    "L16.rp.scenario"
+  ],
+  "Build trust with questions, not by talking.": [
+    "L16.rp.instructions"
+  ],
+  "The agent asked four questions before naming a single project. Did it feel natural, or slow?": [
+    "L16.rp.note"
+  ],
+  "A good advisor asks more questions than a salesperson would think of. Every question delays the pitch, and that delay is what builds trust.": [
+    "L16.rp.debrief"
+  ]
+}

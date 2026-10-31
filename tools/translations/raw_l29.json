@@ -1,0 +1,131 @@
+{
+  "Know professional performance standards and what they measure": [
+    "L29.obj[0]"
+  ],
+  "Judge your own performance with data, not feelings": [
+    "L29.obj[1]"
+  ],
+  "Choose one improvement to work on for the next 4 weeks": [
+    "L29.obj[2]"
+  ],
+  "What to measure": [
+    "L29.s[0].label"
+  ],
+  "The numbers that define performance": [
+    "L29.s[0].heading"
+  ],
+  "Performance is results and the quality of your process, not hours worked.": [
+    "L29.s[0].short"
+  ],
+  "Performance is not hours worked, enthusiasm or messages sent. It is results and the quality of your process. Good managers review these weekly. Review yours daily.": [
+    "L29.s[0].body"
+  ],
+  "Quality standards": [
+    "L29.s[1].label"
+  ],
+  "The standard is not the average": [
+    "L29.s[1].heading"
+  ],
+  "2 deals from 6 well-handled leads beats 2 from 40 unmanaged ones.": [
+    "L29.s[1].short"
+  ],
+  "Volume without quality is not professional. An agent who closes 2 deals from 6 well-handled leads performs better than one who closes 2 from 40 unmanaged contacts. Measure results and process.": [
+    "L29.s[1].body"
+  ],
+  "Proposal quality": [
+    "L29.s[1].r[0].title"
+  ],
+  "Every qualified lead gets a written proposal within 48 hours, with the situation, recommendation, net yield, risks and one next step. No exceptions.": [
+    "L29.s[1].r[0].detail"
+  ],
+  "Follow-up": [
+    "L29.s[1].r[1].title"
+  ],
+  "Every qualified lead gets a useful follow-up within 7 days of the last contact. No lead sits in silence for more than 7 days.": [
+    "L29.s[1].r[1].detail"
+  ],
+  "Yield accuracy": [
+    "L29.s[1].r[2].title"
+  ],
+  "Every yield a client hears is net. Management, vacancy and rental tax come off first. Any gross figure is called gross.": [
+    "L29.s[1].r[2].detail"
+  ],
+  "Risk disclosure": [
+    "L29.s[1].r[3].title"
+  ],
+  "Every investor hears the risks before any recommendation: how fast they could sell, realistic yield, the developer's record and Capital Gains Tax. Named, not hinted.": [
+    "L29.s[1].r[3].detail"
+  ],
+  "Self-review": [
+    "L29.s[2].label"
+  ],
+  "Honest review, not self-criticism": [
+    "L29.s[2].heading"
+  ],
+  "Find the one change that will make the biggest difference in the next 4 weeks.": [
+    "L29.s[2].short"
+  ],
+  "Self-review is not about feeling bad. It is about finding the one change that will make the most difference in the next 4 weeks.": [
+    "L29.s[2].body"
+  ],
+  "Four questions every Friday": [
+    "L29.s[2].r[0].title"
+  ],
+  "How many qualified leads did I move forward? Did every proposal have all five parts? Did any client hear a gross yield without being told it was gross? Did I skip or soften any risk?": [
+    "L29.s[2].r[0].detail"
+  ],
+  "One improvement at a time": [
+    "L29.s[2].r[1].title"
+  ],
+  "Find the single biggest gap this week. Write it down. Build one habit to fix it. An agent who fixes one real thing a month beats one who tries to fix ten and fixes none.": [
+    "L29.s[2].r[1].detail"
+  ],
+  "When to ask for help": [
+    "L29.s[2].r[2].title"
+  ],
+  "Ask at once about: an unclear strata title, a foreign quota near its limit, an off-plan project from an unverified developer, a nominee request, or any legal question. Don't guess.": [
+    "L29.s[2].r[2].detail"
+  ],
+  "Professional performance is judged mainly on:": [
+    "L29.quiz[0].prompt"
+  ],
+  "High volume with a poor process is not the professional standard.": [
+    "L29.quiz[0].why"
+  ],
+  "\"Did any client hear a gross yield without being told it was gross?\" is:": [
+    "L29.quiz[1].prompt"
+  ],
+  "An unlabelled gross yield is a misrepresentation. Catch the habit early.": [
+    "L29.quiz[1].why"
+  ],
+  "The one-improvement rule means:": [
+    "L29.quiz[2].prompt"
+  ],
+  "One real improvement a month adds up. Ten at once fixes nothing.": [
+    "L29.quiz[2].why"
+  ],
+  "When do you ask your manager or a lawyer instead of answering yourself?": [
+    "L29.quiz[3].prompt"
+  ],
+  "Guessing on these puts the client and your reputation at risk.": [
+    "L29.quiz[3].why"
+  ],
+  "What is the biggest gap in your work this week, and what one habit will you build next week to close it?": [
+    "L29.reflection"
+  ],
+  "Your own review at the end of the week": [
+    "L29.rp.scenario"
+  ],
+  "It's Friday. Review your own week out loud, honestly. The goal is one change for next week.": [
+    "L29.rp.context"
+  ],
+  "Take turns reviewing your weeks.": [
+    "L29.rp.instructions"
+  ],
+  "Was the review specific? Did it end with one concrete change?": [
+    "L29.rp.note"
+  ],
+  "A review that produces one specific habit is worth ten pep talks. The goal is not to feel better. It is to perform better next week.": [
+    "L29.rp.debrief"
+  ]
+}

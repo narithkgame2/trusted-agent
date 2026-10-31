@@ -1,0 +1,152 @@
+{
+  "id": 24,
+  "week": "3.5",
+  "title": "Closing & after-sales",
+  "short": "Closing & After-sales",
+  "objectives": [
+    "Take a client from yes to signed, step by step",
+    "Keep the client's money safe",
+    "Keep the client after the sale"
+  ],
+  "sections": [
+    {
+      "label": "From yes to signed",
+      "heading": "A clear plan after the client says yes",
+      "body": "When a client says yes, slow down, don't speed up. Write the next steps, who does each one, and by when. Clients feel safe when they can see the whole path.",
+      "short": "After a yes, write the steps: what happens, who does it, and by when.",
+      "flow": [
+        {
+          "title": "Confirm unit and price",
+          "sub": "In writing"
+        },
+        {
+          "title": "Booking",
+          "sub": "With an official receipt"
+        },
+        {
+          "title": "Contract review",
+          "sub": "By the client's lawyer, if they want one"
+        },
+        {
+          "title": "Sign and pay",
+          "sub": "Only to the company account"
+        },
+        {
+          "title": "Title transfer",
+          "sub": "Follow it to the end"
+        }
+      ],
+      "photo": {
+        "src": "img/learn-34-0.jpg",
+        "alt": "A clear plan after the client says yes"
+      }
+    },
+    {
+      "label": "Money safety",
+      "heading": "Money goes to the company, never to a person",
+      "body": "Deposits and payments go only to the developer's or seller's official company account, with an official receipt. Never take cash yourself, and never ask a client to pay a personal account.",
+      "short": "Payments go only to the official company account, with a receipt. Never to a person.",
+      "warning": "If anyone asks for payment to a personal account, stop and check with your manager. This is how much property fraud starts.",
+      "rules": [
+        {
+          "title": "Check the account name",
+          "detail": "The account name must match the company or the title holder.",
+          "action": "Read the account name with the client before they transfer."
+        }
+      ],
+      "photo": {
+        "src": "img/learn-34-1.jpg",
+        "alt": "Money goes to the company, never to a person"
+      }
+    },
+    {
+      "label": "After the sale",
+      "heading": "The sale is the start of the relationship",
+      "body": "Clients remember how you treated them after they paid. Follow the handover, help with the first tenant, and check in on the anniversary. Happy clients are your best source of referrals.",
+      "short": "Follow the handover, help with the first tenant, and check in on the anniversary.",
+      "rules": [
+        {
+          "title": "Three after-sales touches",
+          "detail": "At handover, after the first month, and on the anniversary.",
+          "action": "Put all three dates in your calendar the day they sign."
+        }
+      ],
+      "photo": {
+        "src": "img/learn-34-2.jpg",
+        "alt": "The sale is the start of the relationship"
+      }
+    }
+  ],
+  "roleplay": {
+    "scenario": "The client says yes",
+    "turns": [
+      {
+        "client": [
+          "OK, let's do it. I'll take the unit."
+        ],
+        "agent": "*Thank* you. \u2027\u2027\u2027 Let's go *step* by step. \u2027\u2027\u2027 First, \u2027\u2027\u2027 I'll confirm the unit and price \u2027\u2027\u2027 in *writing*, \u2027\u2027\u2027 *today*."
+      },
+      {
+        "client": [
+          "Can I just send the deposit to you?"
+        ],
+        "agent": "Please *never* pay a person. \u2027\u2027\u2027 Pay only the *company* account, \u2027\u2027\u2027 and we'll check the *name* together."
+      },
+      {
+        "client": [
+          "Good. What happens after that?"
+        ],
+        "agent": "I'll send a *one*-page plan: \u2027\u2027\u2027 every *step*, \u2027\u2027\u2027 who does it, \u2027\u2027\u2027 and by *when*."
+      }
+    ],
+    "note": "Did the agent slow down after the yes, and protect the client's money?",
+    "debrief": "A calm, written plan after the yes is what makes a client feel safe."
+  },
+  "quiz": [
+    {
+      "q": "A client says yes. What's next?",
+      "opts": [
+        "Push for payment today",
+        "Write the next steps, who does each, and by when",
+        "Celebrate and wait",
+        "Ask for a referral first"
+      ],
+      "correct": 1,
+      "explain": "A written plan keeps the client calm and the deal on track."
+    },
+    {
+      "q": "Where should a client send a deposit?",
+      "opts": [
+        "Your personal account",
+        "The developer's or seller's official company account",
+        "Cash in an envelope",
+        "Any account the seller names"
+      ],
+      "correct": 1,
+      "explain": "Only the official company account, with an official receipt."
+    },
+    {
+      "q": "When are the three after-sales touches?",
+      "opts": [
+        "Never",
+        "At handover, after the first month, and on the anniversary",
+        "Only if they complain",
+        "Every day"
+      ],
+      "correct": 1,
+      "explain": "Three planned touches keep the relationship, and bring referrals."
+    },
+    {
+      "q": "Someone asks the client to pay a personal account \"to save fees\". You:",
+      "opts": [
+        "Agree",
+        "Stop, and check with your manager",
+        "Split the payment",
+        "Ignore it"
+      ],
+      "correct": 1,
+      "explain": "Payment to a personal account is a classic fraud sign. Stop and check."
+    }
+  ],
+  "reflection": "What would your one-page closing plan look like for your next client?"
+}

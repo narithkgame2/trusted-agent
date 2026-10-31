@@ -1,0 +1,153 @@
+{
+  "Know the exact language rules for yield, guarantees and risk": [
+    "L19.obj[0]"
+  ],
+  "Understand how your tone changes by client type": [
+    "L19.obj[1]"
+  ],
+  "Adjust your style without changing your standards": [
+    "L19.obj[2]"
+  ],
+  "Yield language": [
+    "L19.s[0].label"
+  ],
+  "Gross or net: say it clearly, every time": [
+    "L19.s[0].heading"
+  ],
+  "Yield is the number most often used to mislead. Always say net yield.": [
+    "L19.s[0].short"
+  ],
+  "Yield is the number clients care about most, and the number most often used to mislead. The professional rule is absolute: always say net yield.": [
+    "L19.s[0].body"
+  ],
+  "Always say: \"net yield, after management fees and vacancy\"": [
+    "L19.s[0].box[0]"
+  ],
+  "Never promise a return yourself. A developer's \"guaranteed rental return\" is their contract, with conditions: show the terms, and who stands behind them": [
+    "L19.s[0].box[1]"
+  ],
+  "Always give a range, like \"5.5 to 6.5% net on current data\", never one exact number": [
+    "L19.s[0].box[2]"
+  ],
+  "Always mention: management fees, vacancy, and Capital Gains Tax (CGT) when selling": [
+    "L19.s[0].box[3]"
+  ],
+  "Tone by client type": [
+    "L19.s[1].label"
+  ],
+  "Same standards, different tone": [
+    "L19.s[1].heading"
+  ],
+  "Your standards never change. Your tone fits the person in front of you.": [
+    "L19.s[1].short"
+  ],
+  "Your standards never change. How you deliver them should fit the person in front of you.": [
+    "L19.s[1].body"
+  ],
+  "Client type": [
+    "L19.s[1].table.h"
+  ],
+  "Tone": [
+    "L19.s[1].table.h"
+  ],
+  "What to emphasize": [
+    "L19.s[1].table.h"
+  ],
+  "Japanese investors": [
+    "L19.s[1].table.cell"
+  ],
+  "Formal, structured, unhurried": [
+    "L19.s[1].table.cell"
+  ],
+  "Risk first, verified data, always a written follow-up": [
+    "L19.s[1].table.cell"
+  ],
+  "German and European": [
+    "L19.s[1].table.cell"
+  ],
+  "Logical, precise, no emotional words": [
+    "L19.s[1].table.cell"
+  ],
+  "Return on investment, the downside, legal clarity": [
+    "L19.s[1].table.cell"
+  ],
+  "Overseas Cambodians": [
+    "L19.s[1].table.cell",
+    "L24.s[2].label"
+  ],
+  "Warm, clear, family framing": [
+    "L19.s[1].table.cell"
+  ],
+  "Safety, community, developer reputation": [
+    "L19.s[1].table.cell"
+  ],
+  "Local Khmer": [
+    "L19.s[1].table.cell"
+  ],
+  "Warm, respectful, community-focused": [
+    "L19.s[1].table.cell"
+  ],
+  "Comfort, status, flexible payment": [
+    "L19.s[1].table.cell"
+  ],
+  "Russian and Eastern European investors": [
+    "L19.s[1].table.cell"
+  ],
+  "Direct, data first, efficient": [
+    "L19.s[1].table.cell"
+  ],
+  "Yield data, management quality, how to sell later": [
+    "L19.s[1].table.cell"
+  ],
+  "The absolute rule": [
+    "L19.s[2].label"
+  ],
+  "Never pass on a gross yield as if it were net": [
+    "L19.s[2].heading"
+  ],
+  "Short, because it must be remembered exactly.": [
+    "L19.s[2].short"
+  ],
+  "This is short because it must be remembered exactly.": [
+    "L19.s[2].body"
+  ],
+  "A developer says a project yields 9.5%. Before telling a client, you:": [
+    "L19.quiz[0].prompt"
+  ],
+  "Convert to net, give a range, and name the source. That is the professional standard for any yield claim.": [
+    "L19.quiz[0].why"
+  ],
+  "A Japanese investor asks about yield. You:": [
+    "L19.quiz[1].prompt"
+  ],
+  "Japanese clients need to feel safe before they hear numbers. Risk first, then evidence.": [
+    "L19.quiz[1].why"
+  ],
+  "\"This will definitely go up in value\" is:": [
+    "L19.quiz[2].prompt"
+  ],
+  "Future prices are never guaranteed. This applies to every client.": [
+    "L19.quiz[2].why"
+  ],
+  "With a German or European client, you emphasize:": [
+    "L19.quiz[3].prompt"
+  ],
+  "They respond to logic and precision, not lifestyle words.": [
+    "L19.quiz[3].why"
+  ],
+  "Write the exact words you would use to explain net yield to a Japanese investor who has never owned property outside Japan.": [
+    "L19.reflection"
+  ],
+  "The same facts in two tones": [
+    "L19.rp.scenario"
+  ],
+  "Say the same facts to a Japanese investor, then to a German investor. The tone changes. The facts don't.": [
+    "L19.rp.instructions"
+  ],
+  "Same standard, different tone. What changed, and what stayed exactly the same?": [
+    "L19.rp.note"
+  ],
+  "The Japanese client needed safety first. The German client wanted the complete numbers at once. Neither got a sales pitch. Both got the same honest standard, delivered differently.": [
+    "L19.rp.debrief"
+  ]
+}

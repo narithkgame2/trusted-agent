@@ -1,0 +1,112 @@
+{
+  "id": "p4",
+  "week": "1.5",
+  "title": "Use silence",
+  "short": "Use silence",
+  "objectives": [
+    "Stop talking after a price",
+    "Use a pause instead of um",
+    "Let the client think"
+  ],
+  "sections": [
+    {
+      "label": "After a number",
+      "heading": "Say the price. Then stop.",
+      "body": "After a price, most agents keep talking: discounts, maybes, extra details. Whoever fills the silence usually gives something away. State the number, then wait. Two seconds feels long to you and normal to the client.",
+      "before": {
+        "label": "Most agents",
+        "text": "It's one hundred and fifty thousand, but maybe the developer can be flexible, we can discuss\u2026"
+      },
+      "now": {
+        "label": "A professional agent",
+        "text": "One hundred and fifty thousand. [stay silent and wait]"
+      },
+      "rules": [
+        {
+          "title": "A pause instead of um",
+          "detail": "A two-second pause looks thoughtful. Fillers like um and so look lost.",
+          "action": "Before you answer a hard question, breathe out and pause instead of saying um."
+        }
+      ],
+      "short": "State the price, then wait. Two seconds feels long to you, and normal to the client.",
+      "photo": {
+        "src": "img/learn-7-0.jpg",
+        "alt": "Say the price. Then stop."
+      }
+    }
+  ],
+  "roleplay": {
+    "scenario": "The price conversation",
+    "instructions": "Practice with a colleague: one plays the client, then switch.",
+    "turns": [
+      {
+        "client": [
+          "How much is this unit?"
+        ],
+        "agent": "One hundred and *fifty* thousand. \u2198 \u2027\u2027\u2027\u2027\u2027 [wait]"
+      },
+      {
+        "client": [
+          "Hmm\u2026 that's more than I expected."
+        ],
+        "agent": "\u2027\u2027\u2027 Which part of the price \u2027\u2027\u2027 *concerns* you?"
+      }
+    ],
+    "note": "Did you hold the silence after the price?",
+    "debrief": "The pause feels long to you. It isn't. Hold it."
+  },
+  "quiz": [
+    {
+      "type": "pause",
+      "prompt": "Where do you stay silent?",
+      "text": "The price is one hundred and fifty thousand.",
+      "answer": 7,
+      "why": "After a number, stop and wait. Whoever talks first usually gives something away."
+    },
+    {
+      "q": "The client goes quiet after you state the price. You\u2026",
+      "opts": [
+        "Offer a discount to break the silence",
+        "Wait calmly for them to speak",
+        "Start talking about other projects"
+      ],
+      "correct": 1,
+      "explain": "Let the silence work. Whoever talks first usually gives something away."
+    }
+  ],
+  "reflection": "Where do you usually fill silence with extra words? Write one moment when you'll hold the pause instead.",
+  "pics": [
+    {
+      "after": 0,
+      "prompt": "The client pauses to think. Which is the professional way?",
+      "options": [
+        {
+          "svg": "sla:l15p1:a",
+          "cap": "Finish their sentence for them"
+        },
+        {
+          "svg": "sla:l15p1:b",
+          "cap": "Stay quiet and let them think"
+        }
+      ],
+      "answer": 1,
+      "why": "A pause is not your turn. The important part often comes after it."
+    },
+    {
+      "after": 0,
+      "prompt": "The client is speaking. Which is the professional way?",
+      "options": [
+        {
+          "svg": "sla:l4p1:a",
+          "cap": "On your phone, nodding fast"
+        },
+        {
+          "svg": "sla:l4p1:b",
+          "cap": "Still, a slow nod"
+        }
+      ],
+      "answer": 1,
+      "why": "How you listen is part of your presence. Fast nodding looks eager, slow nodding looks thoughtful."
+    }
+  ]
+}

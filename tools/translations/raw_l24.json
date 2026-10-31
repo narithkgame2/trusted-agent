@@ -1,0 +1,141 @@
+{
+  "Overseas Cambodians": [
+    "L19.s[1].table.cell",
+    "L24.s[2].label"
+  ],
+  "Understand what local Khmer and overseas Cambodian clients value most": [
+    "L24.obj[0]"
+  ],
+  "Adapt your approach, projects and support for each": [
+    "L24.obj[1]"
+  ],
+  "Avoid the assumptions that damage trust with these clients": [
+    "L24.obj[2]"
+  ],
+  "Two different clients": [
+    "L24.s[0].label"
+  ],
+  "\"Khmer client\" is not one profile. It's two": [
+    "L24.s[0].heading"
+  ],
+  "Local Khmer buyers and overseas Cambodians are two different clients.": [
+    "L24.s[0].short"
+  ],
+  "Local Khmer buyers and overseas Cambodians have different goals, decision speeds and feelings about buying. Treating them the same is the first mistake most agents make.": [
+    "L24.s[0].body"
+  ],
+  "Local Khmer clients": [
+    "L24.s[1].label"
+  ],
+  "Community and family come before yield": [
+    "L24.s[1].heading"
+  ],
+  "For local Khmer buyers, family and community come before yield.": [
+    "L24.s[1].short"
+  ],
+  "Local Khmer buyers are rarely driven by investment numbers first. Lead with what matters to them.": [
+    "L24.s[1].body"
+  ],
+  "Lead with safety and community": [
+    "L24.s[1].r[0].title"
+  ],
+  "\"This developer has finished 7 buildings on schedule. It has 24-hour security and good schools nearby.\" This lands. Net yield does not.": [
+    "L24.s[1].r[0].detail"
+  ],
+  "Mention the developer's record and the neighborhood before any numbers.": [
+    "L24.s[1].r[0].action"
+  ],
+  "Support the family decision": [
+    "L24.s[1].r[1].title"
+  ],
+  "Parents, siblings or a spouse are often part of the decision. That is normal, not a delay to overcome.": [
+    "L24.s[1].r[1].detail"
+  ],
+  "Prepare a simple document the client can take home to the family.": [
+    "L24.s[1].r[1].action"
+  ],
+  "Flexible payment matters": [
+    "L24.s[1].r[2].title"
+  ],
+  "Know the payment plan for every project. Some let buyers pay up to 50% at handover, which lowers their risk during construction.": [
+    "L24.s[1].r[2].detail"
+  ],
+  "Lead with a flexible payment plan whenever a project has one.": [
+    "L24.s[1].r[2].action"
+  ],
+  "Remote buyers need more support, not lower standards": [
+    "L24.s[2].heading"
+  ],
+  "Overseas buyers decide faster, but worry about what they can't see.": [
+    "L24.s[2].short"
+  ],
+  "Overseas Cambodians often decide faster, but they worry about buying something they can't see in person.": [
+    "L24.s[2].body"
+  ],
+  "Lead with the developer's record": [
+    "L24.s[2].r[0].title"
+  ],
+  "\"This developer has delivered 7 projects. Here are the handover photos from their last building, and a sample strata title.\" Proof of past deliveries replaces the visit they can't make.": [
+    "L24.s[2].r[0].detail"
+  ],
+  "Send proof of past deliveries before they ask.": [
+    "L24.s[2].r[0].action"
+  ],
+  "A flawless remote process": [
+    "L24.s[2].r[1].title"
+  ],
+  "Give them a written payment schedule, an online contract review, the title transfer documents and a property management option.": [
+    "L24.s[2].r[1].detail"
+  ],
+  "\"You don't need to be here\" only works if every step is in writing.": [
+    "L24.s[2].r[1].action"
+  ],
+  "Reply fast, across time zones": [
+    "L24.s[2].r[2].title"
+  ],
+  "These clients often message outside Phnom Penh office hours. A slow reply loses them to a competitor.": [
+    "L24.s[2].r[2].detail"
+  ],
+  "Reply as fast as you can, even outside normal hours.": [
+    "L24.s[2].r[2].action"
+  ],
+  "A local Khmer buyer says \"my parents want to see the building first.\" You:": [
+    "L24.quiz[0].prompt"
+  ],
+  "A family that has seen the building is far more likely to support the decision.": [
+    "L24.quiz[0].why"
+  ],
+  "An overseas Cambodian messages you at 10 p.m. from Los Angeles. You:": [
+    "L24.quiz[1].prompt"
+  ],
+  "Remote clients have small windows. Fast replies are a real advantage.": [
+    "L24.quiz[1].why"
+  ],
+  "For local Khmer buyers, what matters most when choosing a project?": [
+    "L24.quiz[2].prompt"
+  ],
+  "Buyers who will live in the unit care about community, safety, the developer and payment flexibility.": [
+    "L24.quiz[2].why"
+  ],
+  "What do you send an overseas Cambodian before they ask?": [
+    "L24.quiz[3].prompt"
+  ],
+  "Proof of past deliveries replaces the visit they can't easily make.": [
+    "L24.quiz[3].why"
+  ],
+  "How would you open a conversation with a 35-year-old Khmer professional buying a first home, compared with a 45-year-old Cambodian-American investing remotely? What changes, and what stays the same?": [
+    "L24.reflection"
+  ],
+  "Supporting a family decision for a local Khmer buyer": [
+    "L24.rp.scenario"
+  ],
+  "Support the family process. Don't rush it.": [
+    "L24.rp.instructions"
+  ],
+  "Did the agent create urgency, or truly support the family process?": [
+    "L24.rp.note"
+  ],
+  "For Khmer clients, family is part of the process. An agent who helps the family conversation closes more deals than one who tries to go around it.": [
+    "L24.rp.debrief"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "d5",
+  "week": "1.7",
+  "title": "The quota is almost full",
+  "short": "The quota is almost full",
+  "review": true,
+  "decision": {
+    "situation": "A building is 68% foreign-owned. Your client wants to sign today, before \u201csomeone else takes it\u201d.",
+    "svg": "d-quota",
+    "steps": [
+      {
+        "prompt": "What do you do?",
+        "options": [
+          {
+            "t": "Sign today, before the quota fills.",
+            "v": "wrong",
+            "result": "Rushing is how mistakes happen. If the quota fills before handover, the title may not register."
+          },
+          {
+            "t": "Tell the client only 2% is left, and confirm the quota with the developer in writing first.",
+            "v": "best",
+            "result": "Say it clearly, then check. Under 5% left must always be said out loud."
+          },
+          {
+            "t": "Quietly steer them to another building.",
+            "v": "risky",
+            "result": "A good alternative, but explain why. Hidden reasons break trust."
+          }
+        ]
+      }
+    ],
+    "principle": "Say how much quota is left, clearly. Check it in writing before the client commits."
+  }
+}

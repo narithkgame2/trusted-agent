@@ -1,0 +1,166 @@
+{
+  "id": 15,
+  "week": 3,
+  "title": "Handling objections",
+  "short": "Objections",
+  "objectives": [
+    "Recognize the most common objections in Cambodian property",
+    "Answer each one with data and calm, never pressure",
+    "Tell a buying signal from a real deal-breaker"
+  ],
+  "sections": [
+    {
+      "label": "What an objection is",
+      "heading": "Information, not rejection",
+      "body": "Every objection carries information. \"It's too expensive\" means \"help me see the value.\" \"I need more time\" means \"I don't have enough to decide yet.\" Listen for the real meaning and answer that. Trying to overpower an objection loses the client.",
+      "flow": [
+        {
+          "title": "Acknowledge",
+          "sub": "Show you heard them"
+        },
+        {
+          "title": "Clarify",
+          "sub": "One question to find the real concern"
+        },
+        {
+          "title": "Answer with data",
+          "sub": "Never with pressure"
+        },
+        {
+          "title": "Confirm",
+          "sub": "Check the concern is resolved"
+        },
+        {
+          "title": "Move forward",
+          "sub": "Suggest the next step"
+        }
+      ],
+      "before": {
+        "text": "Cambodia isn't risky at all. Everyone is buying here now."
+      },
+      "now": {
+        "text": "That's a fair concern. Which risk worries you most: the market, the developer, or something else?"
+      },
+      "pairWhy": "Arguing tells the client you aren't listening. Acknowledge, then ask. The answer shows you the real concern.",
+      "short": "An objection carries information. Listen for the real meaning, and answer that.",
+      "photo": {
+        "src": "img/learn-25-0.jpg",
+        "alt": "Information, not rejection"
+      }
+    },
+    {
+      "label": "The common objections",
+      "heading": "Know the answer before you hear the question",
+      "body": "Every agent hears these often. Prepare with facts, not memorized scripts.",
+      "rules": [
+        {
+          "title": "\"The market feels risky\"",
+          "detail": "Acknowledge: \"That's a fair concern.\" Then data: REAKH's 2026 report shows a flight to quality. Buyers are choosing trusted developers, four major projects launched in early 2026, and Cambodian buyers grew to 22%. The risk is real, but the direction is clear for long-term owners.",
+          "action": "Always ask: \"Which risk worries you most?\""
+        },
+        {
+          "title": "\"The yield is lower than elsewhere\"",
+          "detail": "Agree in part: \"Net yield here is 5 to 7%. Lower than some emerging markets, higher than most developed ones.\" It's in US dollars, with no currency risk, in a market recovering from its low.",
+          "action": "Bring in a verified case, like REAKH's BKK1 study (about 6.85% a year), as real evidence."
+        },
+        {
+          "title": "\"I don't know this developer\"",
+          "detail": "\"That's the right instinct. The developer's record is the biggest risk here. This developer has finished 7 projects. Would their delivery record help?\"",
+          "action": "Always offer proof, not just reassurance."
+        },
+        {
+          "title": "\"Capital Gains Tax makes it less attractive\"",
+          "detail": "\"The tax is on the profit, not the sale price. Sell for $200,000 after buying for $100,000 with $40,000 in costs, and the tax is $12,000: a small part of a 7 to 10 year return.\"",
+          "action": "Always work out the real number. Never leave CGT as a vague worry."
+        },
+        {
+          "title": "\"I want to think about it\"",
+          "detail": "Ask: \"Of course. Is there a part you'd like to think through more?\" Then answer the real concern.",
+          "action": "Never accept it as final without asking what's behind it."
+        }
+      ],
+      "short": "Prepare these answers with facts, not memorized scripts.",
+      "photo": {
+        "src": "img/learn-25-1.jpg",
+        "alt": "Know the answer before you hear the question"
+      }
+    }
+  ],
+  "roleplay": {
+    "scenario": "Handling \"the market feels risky\"",
+    "instructions": "Acknowledge, clarify, answer with data, confirm.",
+    "turns": [
+      {
+        "client": [
+          "Honestly, I'm not sure. Cambodia still feels risky to me."
+        ],
+        "agent": "That's a completely *fair* concern, \u2027\u2027\u2027 and I don't want to *brush* past it. \u2027\u2027\u2027 What *exactly* feels risky? \u2027\u2027\u2027 The *market*, \u2027\u2027\u2027 the *developer*, \u2027\u2027\u2027 or something *else*?"
+      },
+      {
+        "client": [
+          "Mostly that I've heard of developers not finishing projects."
+        ],
+        "agent": "That *did* happen with some projects, \u2027\u2027\u2027 between *2015* and *2019*. \u2027\u2027\u2027 It's *exactly* why I only recommend developers \u2027\u2027\u2027 with a *verified* delivery record."
+      },
+      {
+        "client": [],
+        "agent": "This developer has finished *seven* projects, \u2027\u2027\u2027 all *on time*. \u2027\u2027\u2027 Would it help to see their *delivery* documents?"
+      },
+      {
+        "client": [
+          "Yes, that would help."
+        ],
+        "agent": "I'll send them *today*. \u2027\u2027\u2027 Then let's talk again \u2027\u2027\u2027 once you've *read* them. \u2198"
+      }
+    ],
+    "note": "Did the agent acknowledge before answering? Did they ask what was behind the objection?",
+    "debrief": "Acknowledge, clarify, answer with data. Skipping \"clarify\" is the most common mistake: you end up guessing at the concern instead of answering it."
+  },
+  "quiz": [
+    {
+      "q": "\"The yield seems lower than other markets.\" The professional answer is:",
+      "opts": [
+        "Disagree: Cambodia has the best yields in Asia",
+        "Agree in part, then add context: US dollars, market recovery and a verified case study",
+        "Change the subject to price growth",
+        "Apologize and offer a discount"
+      ],
+      "correct": 1,
+      "explain": "Partial agreement, context and real evidence. Never argue with a fact, and never dodge."
+    },
+    {
+      "q": "What is always your first step with an objection?",
+      "opts": [
+        "Your strongest counter-argument",
+        "Acknowledge the concern",
+        "Ask for the budget",
+        "Offer a discount"
+      ],
+      "correct": 1,
+      "explain": "Jumping to a counter-argument feels like you aren't listening, even if your facts are right."
+    },
+    {
+      "q": "\"I want to think about it.\" Next you:",
+      "opts": [
+        "End the meeting",
+        "Ask which part they'd like to think through more",
+        "Offer a time-limited discount",
+        "Wait exactly 2 weeks"
+      ],
+      "correct": 1,
+      "explain": "It almost always hides a specific concern. Asking brings it out."
+    },
+    {
+      "q": "The Capital Gains Tax (CGT) objection is best handled by:",
+      "opts": [
+        "Telling them not to worry",
+        "Working out the real tax for their case",
+        "Avoiding the topic",
+        "Comparing with a country with no CGT"
+      ],
+      "correct": 1,
+      "explain": "A vague worry becomes manageable once the client sees the real, modest number."
+    }
+  ],
+  "reflection": "Which objection would you find hardest to answer? Write how you would handle it: acknowledge, clarify, answer with data, confirm, move forward."
+}

@@ -1,0 +1,167 @@
+{
+  "id": 14,
+  "week": 3,
+  "title": "Serving Khmer & overseas Cambodian clients",
+  "short": "Khmer Clients",
+  "objectives": [
+    "Understand what local Khmer and overseas Cambodian clients value most",
+    "Adapt your approach, projects and support for each",
+    "Avoid the assumptions that damage trust with these clients"
+  ],
+  "sections": [
+    {
+      "label": "Two different clients",
+      "heading": "\"Khmer client\" is not one profile. It's two",
+      "body": "Local Khmer buyers and overseas Cambodians have different goals, decision speeds and feelings about buying. Treating them the same is the first mistake most agents make.",
+      "grid": [
+        [
+          "Local Khmer home buyer",
+          "25 to 50, lives in Phnom Penh, upgrading or buying a family home. Values community, nearby schools, developer reputation and flexible payment. Decides slowly, usually with the family."
+        ],
+        [
+          "Overseas Cambodian",
+          "30 to 55, lives abroad (USA, France, Australia, Canada). Wants an investment, a family connection and safe capital. Often decides faster. Needs a clear remote process, video calls and documents they can trust without seeing the unit."
+        ]
+      ],
+      "short": "Local Khmer buyers and overseas Cambodians are two different clients.",
+      "photo": {
+        "src": "img/learn-24-0.jpg",
+        "alt": "\"Khmer client\" is not one profile. It's two"
+      }
+    },
+    {
+      "label": "Local Khmer clients",
+      "heading": "Community and family come before yield",
+      "body": "Local Khmer buyers are rarely driven by investment numbers first. Lead with what matters to them.",
+      "rules": [
+        {
+          "title": "Lead with safety and community",
+          "detail": "\"This developer has finished 7 buildings on schedule. It has 24-hour security and good schools nearby.\" This lands. Net yield does not.",
+          "action": "Mention the developer's record and the neighborhood before any numbers."
+        },
+        {
+          "title": "Support the family decision",
+          "detail": "Parents, siblings or a spouse are often part of the decision. That is normal, not a delay to overcome.",
+          "action": "Prepare a simple document the client can take home to the family."
+        },
+        {
+          "title": "Flexible payment matters",
+          "detail": "Know the payment plan for every project. Some let buyers pay up to 50% at handover, which lowers their risk during construction.",
+          "action": "Lead with a flexible payment plan whenever a project has one."
+        }
+      ],
+      "before": {
+        "text": "Can we reserve today, before your parents see it? Units are going fast."
+      },
+      "now": {
+        "text": "Of course. I'll prepare a simple summary your family can read, and I'm happy to meet them too."
+      },
+      "pairWhy": "For Khmer buyers, the family is part of the decision. Helping that conversation wins more deals than trying to go around it.",
+      "short": "For local Khmer buyers, family and community come before yield.",
+      "photo": {
+        "src": "img/learn-24-1.jpg",
+        "alt": "Community and family come before yield"
+      }
+    },
+    {
+      "label": "Overseas Cambodians",
+      "heading": "Remote buyers need more support, not lower standards",
+      "body": "Overseas Cambodians often decide faster, but they worry about buying something they can't see in person.",
+      "rules": [
+        {
+          "title": "Lead with the developer's record",
+          "detail": "\"This developer has delivered 7 projects. Here are the handover photos from their last building, and a sample strata title.\" Proof of past deliveries replaces the visit they can't make.",
+          "action": "Send proof of past deliveries before they ask."
+        },
+        {
+          "title": "A flawless remote process",
+          "detail": "Give them a written payment schedule, an online contract review, the title transfer documents and a property management option.",
+          "action": "\"You don't need to be here\" only works if every step is in writing."
+        },
+        {
+          "title": "Reply fast, across time zones",
+          "detail": "These clients often message outside Phnom Penh office hours. A slow reply loses them to a competitor.",
+          "action": "Reply as fast as you can, even outside normal hours."
+        }
+      ],
+      "short": "Overseas buyers decide faster, but worry about what they can't see.",
+      "photo": {
+        "src": "img/learn-24-2.jpg",
+        "alt": "Remote buyers need more support, not lower standards"
+      }
+    }
+  ],
+  "roleplay": {
+    "scenario": "Supporting a family decision for a local Khmer buyer",
+    "instructions": "Support the family process. Don't rush it.",
+    "turns": [
+      {
+        "client": [
+          "I like the unit in BKK3. But I need to talk to my parents first."
+        ],
+        "agent": "Of *course*. \u2027\u2027\u2027 That's completely *normal*. \u2027\u2027\u2027 I'd like to make that conversation *easier* for you."
+      },
+      {
+        "client": [
+          "How would you do that?"
+        ],
+        "agent": "I'll prepare a *simple* summary: \u2027\u2027\u2027 the *developer's* record, \u2027\u2027\u2027 the *payment* plan, \u2027\u2027\u2027 and the *monthly* costs. \u2027\u2027\u2027 Something *clear*, \u2027\u2027\u2027 they can read on their *own*."
+      },
+      {
+        "client": [
+          "Yes, that would help a lot."
+        ],
+        "agent": "I'll send it *today*. \u2027\u2027\u2027 And if it helps, \u2027\u2027\u2027 I'm happy to *meet* your family \u2027\u2027\u2027 and answer their questions *directly*. \u2198"
+      }
+    ],
+    "note": "Did the agent create urgency, or truly support the family process?",
+    "debrief": "For Khmer clients, family is part of the process. An agent who helps the family conversation closes more deals than one who tries to go around it."
+  },
+  "quiz": [
+    {
+      "q": "A local Khmer buyer says \"my parents want to see the building first.\" You:",
+      "opts": [
+        "Say it can happen after they reserve",
+        "Make a family site visit a priority",
+        "Say the building isn't ready for visits",
+        "Send a video instead"
+      ],
+      "correct": 1,
+      "explain": "A family that has seen the building is far more likely to support the decision."
+    },
+    {
+      "q": "An overseas Cambodian messages you at 10 p.m. from Los Angeles. You:",
+      "opts": [
+        "Reply tomorrow morning",
+        "Reply as quickly as you can: speed builds trust with remote buyers",
+        "Ask them to call in office hours",
+        "Send a brochure and follow up later"
+      ],
+      "correct": 1,
+      "explain": "Remote clients have small windows. Fast replies are a real advantage."
+    },
+    {
+      "q": "For local Khmer buyers, what matters most when choosing a project?",
+      "opts": [
+        "Net yield projections",
+        "Developer reputation, flexible payment and community",
+        "Price per sqm",
+        "Foreign ownership rules"
+      ],
+      "correct": 1,
+      "explain": "Buyers who will live in the unit care about community, safety, the developer and payment flexibility."
+    },
+    {
+      "q": "What do you send an overseas Cambodian before they ask?",
+      "opts": [
+        "A full yield analysis",
+        "Proof of the developer's past deliveries",
+        "A discount",
+        "A comparison with competitors"
+      ],
+      "correct": 1,
+      "explain": "Proof of past deliveries replaces the visit they can't easily make."
+    }
+  ],
+  "reflection": "How would you open a conversation with a 35-year-old Khmer professional buying a first home, compared with a 45-year-old Cambodian-American investing remotely? What changes, and what stays the same?"
+}

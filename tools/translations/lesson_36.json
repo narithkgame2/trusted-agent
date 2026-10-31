@@ -1,0 +1,151 @@
+{
+  "id": 26,
+  "week": "3.5",
+  "title": "Fraud & money-laundering red flags",
+  "short": "Fraud & AML Red Flags",
+  "objectives": [
+    "Spot the most common property fraud before money moves",
+    "Recognize money-laundering red flags",
+    "Know who to tell: your manager, never the client"
+  ],
+  "sections": [
+    {
+      "label": "Property fraud",
+      "heading": "Most fraud is visible before the money moves",
+      "body": "Fake or copied titles, a \"seller\" who isn't the owner, a unit sold twice, and payment to a personal account are the most common traps. Each one can be caught by checking documents before any money moves.",
+      "short": "Fake titles, fake sellers, units sold twice, personal accounts. Check before money moves.",
+      "grid": [
+        [
+          "Fake title",
+          "See the original, and have it verified"
+        ],
+        [
+          "Not the owner",
+          "The seller's ID must match the title"
+        ],
+        [
+          "Sold twice",
+          "Ask the developer to confirm in writing that the unit is free"
+        ],
+        [
+          "Personal account",
+          "Payments go only to the company account"
+        ]
+      ],
+      "photo": {
+        "src": "img/learn-36-0.jpg",
+        "alt": "Most fraud is visible before the money moves"
+      }
+    },
+    {
+      "label": "Money-laundering red flags",
+      "heading": "Some money should make you stop and ask",
+      "body": "Cambodia's anti-money-laundering law covers real estate. Watch for money that doesn't fit the client's story. Unusual is not proof of a crime, but it is a reason to ask, write it down, and tell your manager.",
+      "short": "Money that doesn't fit the client's story is a reason to ask, write it down, and tell your manager.",
+      "box": {
+        "title": "Red flags",
+        "lines": [
+          "Large cash payments, or one payment split into many small ones",
+          "A third party pays for the buyer, with no clear reason",
+          "The buyer doesn't care about price, location or yield",
+          "The buyer refuses to show ID or explain where the money comes from",
+          "Rushed deals, with the buyer's name changing"
+        ]
+      },
+      "photo": {
+        "src": "img/learn-36-1.jpg",
+        "alt": "Some money should make you stop and ask"
+      }
+    },
+    {
+      "label": "Tell your manager",
+      "heading": "Report inside your agency. Never warn the client",
+      "body": "If something feels wrong, write down what you saw and tell your manager or your agency's compliance person the same day. They decide whether to report it to the authorities. Never tell the client: warning them can break the law.",
+      "short": "Write down what you saw. Tell your manager the same day. Never warn the client.",
+      "warning": "Never help anyone hide where money comes from, or split payments to avoid checks. Stop, and tell your manager.",
+      "rules": [
+        {
+          "title": "Write it down",
+          "detail": "Date, what was said, amounts and names. Facts, not opinions.",
+          "action": "Give your notes to your manager the same day."
+        }
+      ],
+      "photo": {
+        "src": "img/learn-36-2.jpg",
+        "alt": "Report inside your agency. Never warn the client"
+      }
+    }
+  ],
+  "roleplay": {
+    "scenario": "A buyer wants to pay in cash, in pieces",
+    "turns": [
+      {
+        "client": [
+          "I'll pay the deposit in cash, in a few smaller payments. Easier for me."
+        ],
+        "agent": "I *understand*. \u2027\u2027\u2027 Payments go only to the *company* account, \u2027\u2027\u2027 by bank *transfer*, \u2027\u2027\u2027 with an *official* receipt."
+      },
+      {
+        "client": [
+          "My business partner will pay part of it."
+        ],
+        "agent": "Then we'll need his *details* too, \u2027\u2027\u2027 and the *reason*. \u2027\u2027\u2027 It's a *standard* check \u2027\u2027\u2027 for every buyer."
+      },
+      {
+        "client": [
+          "That's a lot of questions."
+        ],
+        "agent": "It *protects* you. \u2027\u2027\u2027 A *clean* record now \u2027\u2027\u2027 keeps your *title* safe later."
+      }
+    ],
+    "note": "Did the agent stay polite, insist on the standard process, and not accuse? Afterwards: write it down and tell the manager.",
+    "debrief": "Stay calm and standard with the client. Then tell your manager the same day."
+  },
+  "quiz": [
+    {
+      "q": "Which is a money-laundering red flag?",
+      "opts": [
+        "A client asks about yield",
+        "A third party pays, with no clear reason",
+        "A client brings family to a viewing",
+        "A client asks for the contract"
+      ],
+      "correct": 1,
+      "explain": "Money from someone with no clear link to the buyer is a classic red flag."
+    },
+    {
+      "q": "You suspect something is wrong. Who do you tell?",
+      "opts": [
+        "The client",
+        "Your manager or compliance person",
+        "Nobody",
+        "Social media"
+      ],
+      "correct": 1,
+      "explain": "Tell your manager the same day. Never warn the client."
+    },
+    {
+      "q": "A buyer wants to split a cash deposit into many small payments. You:",
+      "opts": [
+        "Agree, it's easier",
+        "Insist on a bank transfer to the company account, and tell your manager",
+        "Take the cash yourself",
+        "Split it further"
+      ],
+      "correct": 1,
+      "explain": "Splitting payments to avoid checks is a red flag. Keep the standard process, and report inside."
+    },
+    {
+      "q": "How do you catch a fake seller?",
+      "opts": [
+        "Trust their word",
+        "Match their ID to the original title",
+        "Ask for a bigger deposit",
+        "Look at their car"
+      ],
+      "correct": 1,
+      "explain": "The seller's ID must match the name on the original title."
+    }
+  ],
+  "reflection": "Which red flag would be hardest for you to notice, and how will you check for it?"
+}

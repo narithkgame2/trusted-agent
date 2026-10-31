@@ -1,0 +1,165 @@
+{
+  "id": 9,
+  "week": 2,
+  "title": "Language & communication standards",
+  "short": "Language Standards",
+  "objectives": [
+    "Know the exact language rules for yield, guarantees and risk",
+    "Understand how your tone changes by client type",
+    "Adjust your style without changing your standards"
+  ],
+  "sections": [
+    {
+      "label": "Yield language",
+      "heading": "Gross or net: say it clearly, every time",
+      "body": "Yield is the number clients care about most, and the number most often used to mislead. The professional rule is absolute: always say net yield.",
+      "box": {
+        "title": "The professional yield standard",
+        "lines": [
+          "Always say: \"net yield, after management fees and vacancy\"",
+          "Never promise a return yourself. A developer's \"guaranteed rental return\" is their contract, with conditions: show the terms, and who stands behind them",
+          "Always give a range, like \"5.5 to 6.5% net on current data\", never one exact number",
+          "Always mention: management fees, vacancy, and Capital Gains Tax (CGT) when selling"
+        ]
+      },
+      "before": {
+        "text": "This project yields 8%."
+      },
+      "now": {
+        "text": "About 5.5 to 6.5% net, after management fees and vacancy. The developer's 8% is gross."
+      },
+      "pairWhy": "A single gross number misleads. A net range with the costs named is honest, and clients trust it more.",
+      "short": "Yield is the number most often used to mislead. Always say net yield.",
+      "photo": {
+        "src": "img/learn-19-0.jpg",
+        "alt": "Gross or net: say it clearly, every time"
+      }
+    },
+    {
+      "label": "Tone by client type",
+      "heading": "Same standards, different tone",
+      "body": "Your standards never change. How you deliver them should fit the person in front of you.",
+      "table": {
+        "headers": [
+          "Client type",
+          "Tone",
+          "What to emphasize"
+        ],
+        "rows": [
+          [
+            "Japanese investors",
+            "Formal, structured, unhurried",
+            "Risk first, verified data, always a written follow-up"
+          ],
+          [
+            "German and European",
+            "Logical, precise, no emotional words",
+            "Return on investment, the downside, legal clarity"
+          ],
+          [
+            "Overseas Cambodians",
+            "Warm, clear, family framing",
+            "Safety, community, developer reputation"
+          ],
+          [
+            "Local Khmer",
+            "Warm, respectful, community-focused",
+            "Comfort, status, flexible payment"
+          ],
+          [
+            "Russian and Eastern European investors",
+            "Direct, data first, efficient",
+            "Yield data, management quality, how to sell later"
+          ]
+        ]
+      },
+      "short": "Your standards never change. Your tone fits the person in front of you.",
+      "photo": {
+        "src": "img/learn-19-1.jpg",
+        "alt": "Same standards, different tone"
+      }
+    },
+    {
+      "label": "The absolute rule",
+      "heading": "Never pass on a gross yield as if it were net",
+      "body": "This is short because it must be remembered exactly.",
+      "warning": "Quoting a gross yield without saying it is gross is a misrepresentation. If a developer gives you a gross figure, convert it to net and say so before it reaches any client.",
+      "short": "Short, because it must be remembered exactly.",
+      "photo": {
+        "src": "img/learn-19-2.jpg",
+        "alt": "Never pass on a gross yield as if it were net"
+      }
+    }
+  ],
+  "roleplay": {
+    "scenario": "The same facts in two tones",
+    "instructions": "Say the same facts to a Japanese investor, then to a German investor. The tone changes. The facts don't.",
+    "turns": [
+      {
+        "client": [],
+        "agent": "Nakamura-san, \u2027\u2027\u2027 before I share any project *details*, \u2027\u2027\u2027 I'd like to walk through the *risks*. \u2198"
+      },
+      {
+        "client": [],
+        "agent": "Selling in Cambodia is getting *easier*, \u2027\u2027\u2027 but it's still *slower* than in *Japan*. \u2027\u2027\u2027 Rental income is *real*, \u2027\u2027\u2027 but it depends on *occupancy* \u2027\u2027\u2027 and *management*."
+      },
+      {
+        "client": [],
+        "agent": "Before we look at the *numbers*, \u2027\u2027\u2027 here's the full picture, \u2027\u2027\u2027 including the *downside*. \u2027\u2027\u2027 Net yield in BKK1 is *five* to *seven* percent \u2027\u2027\u2027 on current *data*."
+      },
+      {
+        "client": [],
+        "agent": "*Capital Gains Tax* applies when you *sell*. \u2027\u2027\u2027 For a *long* hold, \u2027\u2027\u2027 the data supports this market. \u2027\u2027\u2027 Under *five* years, \u2027\u2027\u2027 the numbers change *significantly*. \u2198"
+      }
+    ],
+    "note": "Same standard, different tone. What changed, and what stayed exactly the same?",
+    "debrief": "The Japanese client needed safety first. The German client wanted the complete numbers at once. Neither got a sales pitch. Both got the same honest standard, delivered differently."
+  },
+  "quiz": [
+    {
+      "q": "A developer says a project yields 9.5%. Before telling a client, you:",
+      "opts": [
+        "Repeat 9.5%",
+        "Say \"up to 9.5% depending on occupancy\"",
+        "Convert it to a net estimate, give a range, and say it's the developer's figure",
+        "Round it down to 8% to be safe"
+      ],
+      "correct": 2,
+      "explain": "Convert to net, give a range, and name the source. That is the professional standard for any yield claim."
+    },
+    {
+      "q": "A Japanese investor asks about yield. You:",
+      "opts": [
+        "Lead with the yield number",
+        "Lead with the risks, then give yield with evidence",
+        "Give a range with no data",
+        "Match the developer's number"
+      ],
+      "correct": 1,
+      "explain": "Japanese clients need to feel safe before they hear numbers. Risk first, then evidence."
+    },
+    {
+      "q": "\"This will definitely go up in value\" is:",
+      "opts": [
+        "Fine if BKK1 prices support it",
+        "Never acceptable",
+        "Fine for Khmer buyers who want reassurance",
+        "Fine with a disclaimer after"
+      ],
+      "correct": 1,
+      "explain": "Future prices are never guaranteed. This applies to every client."
+    },
+    {
+      "q": "With a German or European client, you emphasize:",
+      "opts": [
+        "Community and lifestyle",
+        "Return on investment, the downside and legal clarity",
+        "Family and safety",
+        "Fast decisions"
+      ],
+      "correct": 1,
+      "explain": "They respond to logic and precision, not lifestyle words."
+    }
+  ],
+  "reflection": "Write the exact words you would use to explain net yield to a Japanese investor who has never owned property outside Japan."
+}

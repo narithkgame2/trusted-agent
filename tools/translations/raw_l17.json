@@ -1,0 +1,149 @@
+{
+  "Know the 4 things you must find out about every client": [
+    "L17.obj[0]"
+  ],
+  "Qualify a client in under 10 minutes without it feeling like an interview": [
+    "L17.obj[1]"
+  ],
+  "Know which questions reveal the most, and why": [
+    "L17.obj[2]"
+  ],
+  "Why qualifying matters": [
+    "L17.s[0].label"
+  ],
+  "Showing the wrong project is worse than showing nothing": [
+    "L17.s[0].heading"
+  ],
+  "The wrong project is a failure, even if the client buys it. Find out four things first.": [
+    "L17.s[0].short"
+  ],
+  "Recommending the wrong project is a failure, even if the client buys it. It creates an unhappy client, a bad review and no referrals. Qualifying protects the client and your reputation. Find out four things.": [
+    "L17.s[0].body"
+  ],
+  "The questions": [
+    "L17.s[1].label"
+  ],
+  "Open questions, not closed ones": [
+    "L17.s[1].heading"
+  ],
+  "Ask open questions. They sound like curiosity, not an interrogation.": [
+    "L17.s[1].short"
+  ],
+  "Good qualifying questions sound like curiosity, not an interrogation. How you ask matters as much as what you ask.": [
+    "L17.s[1].body"
+  ],
+  "About their goal": [
+    "L17.s[1].r[0].title"
+  ],
+  "\"What do you hope this investment gives you, over 3 years and over 10 years?\" The gap between the two answers tells you a lot.": [
+    "L17.s[1].r[0].detail"
+  ],
+  "Ask about both time frames, not just one.": [
+    "L17.s[1].r[0].action"
+  ],
+  "About timeline": [
+    "L17.s[1].r[1].title"
+  ],
+  "\"If you found the right option today, what would need to happen before you could go ahead?\" This reveals hidden obstacles: a visa, money, family, other plans.": [
+    "L17.s[1].r[1].detail"
+  ],
+  "Listen for anything that sounds like a real blocker, and deal with it early.": [
+    "L17.s[1].r[1].action"
+  ],
+  "About budget": [
+    "L17.s[1].r[2].title"
+  ],
+  "\"What range are you working with, and is there room if the right option comes up?\"": [
+    "L17.s[1].r[2].detail"
+  ],
+  "Ask about flexibility. Don't assume the first number is final.": [
+    "L17.s[1].r[2].action"
+  ],
+  "About risk": [
+    "L17.s[1].r[3].title"
+  ],
+  "\"What would make this investment a mistake for you?\" It is the most honest question you can ask, and it shows real risk tolerance at once.": [
+    "L17.s[1].r[3].detail"
+  ],
+  "Ask it word for word. Don't soften it.": [
+    "L17.s[1].r[3].action"
+  ],
+  "Warning signs": [
+    "L17.s[2].label"
+  ],
+  "Know when to slow down, or step back": [
+    "L17.s[2].heading"
+  ],
+  "Not every client is right for you. Spot these signs early.": [
+    "L17.s[2].short"
+  ],
+  "Not every client is right for you. Seeing this quickly protects everyone's time.": [
+    "L17.s[2].body"
+  ],
+  "Unrealistic returns": [
+    "L17.s[2].r[0].title"
+  ],
+  "\"I need a 15% net yield.\" If expectations don't match the market, realign them with data. If they won't adjust, they are not your client.": [
+    "L17.s[2].r[0].detail"
+  ],
+  "Show real market data before you go any further.": [
+    "L17.s[2].r[0].action"
+  ],
+  "Rushed urgency": [
+    "L17.s[2].r[1].title"
+  ],
+  "\"I must buy this week.\" Urgency without information points to a poor decision, not a buying signal.": [
+    "L17.s[2].r[1].detail"
+  ],
+  "Slow the pace down. Ask what is driving the rush.": [
+    "L17.s[2].r[1].action"
+  ],
+  "Nominee requests": [
+    "L17.s[2].r[2].title"
+  ],
+  "A client who wants to hold property in a Cambodian national's name must be stopped. It is a legal risk no professional agent supports.": [
+    "L17.s[2].r[2].detail"
+  ],
+  "Explain the risk clearly, then the legal routes: a licensed trust, or a company at least 51% Cambodian-owned, set up with an independent lawyer.": [
+    "L17.s[2].r[2].action"
+  ],
+  "A client says \"I need a 15% net yield.\" What do you do?": [
+    "L17.quiz[0].prompt"
+  ],
+  "Realign calmly, with data: 15% net is not realistic in Phnom Penh today. If they won't adjust, they are not a fit.": [
+    "L17.quiz[0].why"
+  ],
+  "Which question shows a client's real risk tolerance best?": [
+    "L17.quiz[1].prompt"
+  ],
+  "It is open and personal. It brings out fears and deal-breakers that no closed question can.": [
+    "L17.quiz[1].why"
+  ],
+  "A client asks you to set up a Cambodian nominee to hold a villa for them. What do you do?": [
+    "L17.quiz[2].prompt"
+  ],
+  "A professional never supports nominee structures. Explain the risk, then the legal routes: a licensed trust or a majority-Cambodian company, with a lawyer.": [
+    "L17.quiz[2].why"
+  ],
+  "What does asking about a 3-year and a 10-year goal show you?": [
+    "L17.quiz[3].prompt"
+  ],
+  "Income now or security later: the gap shows what the client really cares about.": [
+    "L17.quiz[3].why"
+  ],
+  "Think of a conversation where you didn't understand what the client really wanted. Which questions would you ask differently now?": [
+    "L17.reflection"
+  ],
+  "A full qualifying conversation in under 10 minutes": [
+    "L17.rp.scenario"
+  ],
+  "Cover all four areas in a natural order, not as a checklist.": [
+    "L17.rp.instructions"
+  ],
+  "Did the agent correct the yield mix-up calmly, without embarrassing the client? Did it feel like a conversation?": [
+    "L17.rp.note"
+  ],
+  "Correct a wrong number at once, gently, with data. Never let a wrong number pass.": [
+    "L17.rp.debrief"
+  ]
+}

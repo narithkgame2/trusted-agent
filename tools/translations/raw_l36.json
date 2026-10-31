@@ -1,0 +1,107 @@
+{
+  "Spot the most common property fraud before money moves": [
+    "L36.obj[0]"
+  ],
+  "Recognize money-laundering red flags": [
+    "L36.obj[1]"
+  ],
+  "Know who to tell: your manager, never the client": [
+    "L36.obj[2]"
+  ],
+  "Property fraud": [
+    "L36.s[0].label"
+  ],
+  "Most fraud is visible before the money moves": [
+    "L36.s[0].heading"
+  ],
+  "Fake titles, fake sellers, units sold twice, personal accounts. Check before money moves.": [
+    "L36.s[0].short"
+  ],
+  "Fake or copied titles, a \"seller\" who isn't the owner, a unit sold twice, and payment to a personal account are the most common traps. Each one can be caught by checking documents before any money moves.": [
+    "L36.s[0].body"
+  ],
+  "Money-laundering red flags": [
+    "L36.s[1].label"
+  ],
+  "Some money should make you stop and ask": [
+    "L36.s[1].heading"
+  ],
+  "Money that doesn't fit the client's story is a reason to ask, write it down, and tell your manager.": [
+    "L36.s[1].short"
+  ],
+  "Cambodia's anti-money-laundering law covers real estate. Watch for money that doesn't fit the client's story. Unusual is not proof of a crime, but it is a reason to ask, write it down, and tell your manager.": [
+    "L36.s[1].body"
+  ],
+  "Large cash payments, or one payment split into many small ones": [
+    "L36.s[1].box[0]"
+  ],
+  "A third party pays for the buyer, with no clear reason": [
+    "L36.s[1].box[1]"
+  ],
+  "The buyer doesn't care about price, location or yield": [
+    "L36.s[1].box[2]"
+  ],
+  "The buyer refuses to show ID or explain where the money comes from": [
+    "L36.s[1].box[3]"
+  ],
+  "Rushed deals, with the buyer's name changing": [
+    "L36.s[1].box[4]"
+  ],
+  "Tell your manager": [
+    "L36.s[2].label"
+  ],
+  "Report inside your agency. Never warn the client": [
+    "L36.s[2].heading"
+  ],
+  "Write down what you saw. Tell your manager the same day. Never warn the client.": [
+    "L36.s[2].short"
+  ],
+  "If something feels wrong, write down what you saw and tell your manager or your agency's compliance person the same day. They decide whether to report it to the authorities. Never tell the client: warning them can break the law.": [
+    "L36.s[2].body"
+  ],
+  "Write it down": [
+    "L36.s[2].r[0].title"
+  ],
+  "Date, what was said, amounts and names. Facts, not opinions.": [
+    "L36.s[2].r[0].detail"
+  ],
+  "Give your notes to your manager the same day.": [
+    "L36.s[2].r[0].action"
+  ],
+  "Which is a money-laundering red flag?": [
+    "L36.quiz[0].prompt"
+  ],
+  "Money from someone with no clear link to the buyer is a classic red flag.": [
+    "L36.quiz[0].why"
+  ],
+  "You suspect something is wrong. Who do you tell?": [
+    "L36.quiz[1].prompt"
+  ],
+  "Tell your manager the same day. Never warn the client.": [
+    "L36.quiz[1].why"
+  ],
+  "A buyer wants to split a cash deposit into many small payments. You:": [
+    "L36.quiz[2].prompt"
+  ],
+  "Splitting payments to avoid checks is a red flag. Keep the standard process, and report inside.": [
+    "L36.quiz[2].why"
+  ],
+  "How do you catch a fake seller?": [
+    "L36.quiz[3].prompt"
+  ],
+  "The seller's ID must match the name on the original title.": [
+    "L36.quiz[3].why"
+  ],
+  "Which red flag would be hardest for you to notice, and how will you check for it?": [
+    "L36.reflection"
+  ],
+  "A buyer wants to pay in cash, in pieces": [
+    "L36.rp.scenario"
+  ],
+  "Did the agent stay polite, insist on the standard process, and not accuse? Afterwards: write it down and tell the manager.": [
+    "L36.rp.note"
+  ],
+  "Stay calm and standard with the client. Then tell your manager the same day.": [
+    "L36.rp.debrief"
+  ]
+}

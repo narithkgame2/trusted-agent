@@ -1,0 +1,54 @@
+{
+  "id": "d2",
+  "week": "1.7",
+  "title": "The missing title",
+  "short": "The missing title",
+  "review": true,
+  "decision": {
+    "situation": "The client is ready to pay a $2,000 reservation today. You ask the developer for proof of strata title. They say: \u201cIt's coming, just take the deposit.\u201d",
+    "svg": "d-title",
+    "steps": [
+      {
+        "prompt": "What do you do?",
+        "options": [
+          {
+            "t": "Take the deposit. The title will come.",
+            "v": "wrong",
+            "result": "Without proof of strata title, the client may not legally own anything. That's the biggest mistake in the job."
+          },
+          {
+            "t": "Pause, don't take the deposit, and tell your manager first.",
+            "v": "best",
+            "result": "No proof, no deposit. The rule from Step 3: if a developer can't prove strata title, stop and tell your manager."
+          },
+          {
+            "t": "Let the client decide whether to pay.",
+            "v": "risky",
+            "result": "The client relies on your advice. Leaving it to them hides the risk instead of explaining it."
+          }
+        ]
+      },
+      {
+        "prompt": "The client is upset: \u201cI'll lose the unit!\u201d What do you say?",
+        "options": [
+          {
+            "t": "\u201cDon't worry, it's refundable anyway.\u201d",
+            "v": "wrong",
+            "result": "Refund policies differ, and you haven't confirmed it in writing. Never reassure without facts."
+          },
+          {
+            "t": "\u201cI'll have an answer on the title by tomorrow. I'd rather lose the unit than risk your money.\u201d",
+            "v": "best",
+            "result": "Honest, specific, with a time. Trust is the real product."
+          },
+          {
+            "t": "\u201cLet me see if the developer can hold it for you.\u201d",
+            "v": "risky",
+            "result": "Fine to ask, but it dodges the real issue: the title. Say why you're pausing."
+          }
+        ]
+      }
+    ],
+    "principle": "No proof of strata title, no deposit. Tell your manager before anything else."
+  }
+}

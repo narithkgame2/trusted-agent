@@ -1,0 +1,199 @@
+{
+  "Know the pipeline stages and what moves each one": [
+    "L28.obj[0]"
+  ],
+  "Manage many clients at once without losing quality": [
+    "L28.obj[1]"
+  ],
+  "Decide which leads get your time, and which to park or close": [
+    "L28.obj[2]"
+  ],
+  "Pipeline stages": [
+    "L28.s[0].label"
+  ],
+  "Every client is at a stage. Know which one": [
+    "L28.s[0].heading"
+  ],
+  "Know what each client needs next. 20 leads managed well beat 50 managed loosely.": [
+    "L28.s[0].short"
+  ],
+  "Managing a pipeline is not about tracking. It is about knowing what each client needs next, and delivering it. 20 leads managed precisely beat 50 managed loosely.": [
+    "L28.s[0].body"
+  ],
+  "Stage": [
+    "L28.s[0].table.h"
+  ],
+  "Meaning": [
+    "L28.s[0].table.h"
+  ],
+  "What the client needs next": [
+    "L28.s[0].table.h"
+  ],
+  "New lead": [
+    "L28.s[0].table.cell"
+  ],
+  "First contact, not yet qualified": [
+    "L28.s[0].table.cell"
+  ],
+  "The 5-minute qualification": [
+    "L28.s[0].table.cell"
+  ],
+  "Qualified": [
+    "L28.s[0].table.cell"
+  ],
+  "Client type, budget and timeline confirmed": [
+    "L28.s[0].table.cell"
+  ],
+  "A shortlist and first proposal within 48 hours": [
+    "L28.s[0].table.cell"
+  ],
+  "Presented": [
+    "L28.s[0].table.cell"
+  ],
+  "Projects shown, first proposal sent": [
+    "L28.s[0].table.cell"
+  ],
+  "Answers to concerns, a site visit offer": [
+    "L28.s[0].table.cell"
+  ],
+  "Site visited": [
+    "L28.s[0].table.cell"
+  ],
+  "Viewing done": [
+    "L28.s[0].table.cell"
+  ],
+  "A summary, then a contract review or a better match": [
+    "L28.s[0].table.cell"
+  ],
+  "Proposal sent": [
+    "L28.s[0].table.cell"
+  ],
+  "Full written proposal delivered": [
+    "L28.s[0].table.cell"
+  ],
+  "Space to decide, a useful check-in at 7 days": [
+    "L28.s[0].table.cell"
+  ],
+  "Legal review": [
+    "L28.s[0].table.cell"
+  ],
+  "Contract with the client's lawyer": [
+    "L28.s[0].table.cell"
+  ],
+  "Help the review, answer questions, don't rush": [
+    "L28.s[0].table.cell"
+  ],
+  "Ready to close": [
+    "L28.s[0].table.cell"
+  ],
+  "Client has confirmed": [
+    "L28.s[0].table.cell"
+  ],
+  "The booking deposit and a clear timeline": [
+    "L28.s[0].table.cell"
+  ],
+  "Closed": [
+    "L28.s[0].table.cell"
+  ],
+  "Booking paid, contract signed": [
+    "L28.s[0].table.cell"
+  ],
+  "Handover help, property management set-up": [
+    "L28.s[0].table.cell"
+  ],
+  "Parked": [
+    "L28.s[0].table.cell",
+    "L28.s[1].r[2].title"
+  ],
+  "Not ready, 6+ months away": [
+    "L28.s[0].table.cell"
+  ],
+  "A light update every 4 to 6 weeks": [
+    "L28.s[0].table.cell"
+  ],
+  "Your time": [
+    "L28.s[1].label"
+  ],
+  "Who deserves your time this week": [
+    "L28.s[1].heading"
+  ],
+  "Put your time where it moves a deal forward. The rest get a light touch.": [
+    "L28.s[1].short"
+  ],
+  "Most agents spread their time evenly. That's a mistake. Put your time where your action moves a deal forward. The rest get a light touch.": [
+    "L28.s[1].body"
+  ],
+  "High focus": [
+    "L28.s[1].r[0].title"
+  ],
+  "Qualified leads who have seen at least one project and plan to decide within 3 months. Work on these every day.": [
+    "L28.s[1].r[0].detail"
+  ],
+  "Keep warm": [
+    "L28.s[1].r[1].title"
+  ],
+  "Qualified, but 3 to 6 months away. A weekly or fortnightly check-in with something useful. No heavy selling.": [
+    "L28.s[1].r[1].detail"
+  ],
+  "6+ months away, or missing something important. A monthly update, like a market figure or a new project. No meetings until they re-qualify.": [
+    "L28.s[1].r[2].detail"
+  ],
+  "Close politely": [
+    "L28.s[1].r[3].title"
+  ],
+  "No clear budget, unrealistic yield (15% net or more) or a nominee request. Close politely and don't invest time.": [
+    "L28.s[1].r[3].detail"
+  ],
+  "Weekly review": [
+    "L28.s[2].label"
+  ],
+  "Know your numbers before you're asked": [
+    "L28.s[2].heading"
+  ],
+  "Know your weekly numbers before anyone asks.": [
+    "L28.s[2].short"
+  ],
+  "Good managers review these numbers every week. Know yours before anyone asks.": [
+    "L28.s[2].body"
+  ],
+  "A client has sat at \"proposal sent\" for 10 days with no reply. You:": [
+    "L28.quiz[0].prompt"
+  ],
+  "Ten days of silence is normal. Something new, like a quota update or an answered question, reopens the conversation.": [
+    "L28.quiz[0].why"
+  ],
+  "Which lead gets the most of your time this week?": [
+    "L28.quiz[1].prompt"
+  ],
+  "Put your time where your next action can move the deal to the next stage.": [
+    "L28.quiz[1].why"
+  ],
+  "Which leads do you close politely?": [
+    "L28.quiz[2].prompt"
+  ],
+  "These leads take time and put your standards at risk.": [
+    "L28.quiz[2].why"
+  ],
+  "Which number best predicts upcoming closings?": [
+    "L28.quiz[3].prompt"
+  ],
+  "A qualified client who has seen a project and has a short timeline is the closest thing to a sale.": [
+    "L28.quiz[3].why"
+  ],
+  "Write your honest pipeline review for this week: how many qualified leads, what stage each is at, and the one action each needs.": [
+    "L28.reflection"
+  ],
+  "Your weekly pipeline review with your manager": [
+    "L28.rp.scenario"
+  ],
+  "One person plays the manager, one plays the agent. Then swap.": [
+    "L28.rp.instructions",
+    "L30.rp.instructions"
+  ],
+  "Was the agent specific? Did they know where each lead stands, and what it needs next?": [
+    "L28.rp.note"
+  ],
+  "Pipeline discipline is what separates a productive week from a reactive one. If you don't know every qualified lead's status by Monday morning, you are already behind.": [
+    "L28.rp.debrief"
+  ]
+}

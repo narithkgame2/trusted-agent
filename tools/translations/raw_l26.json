@@ -1,0 +1,182 @@
+{
+  "Prepare, run and debrief a site visit professionally": [
+    "L26.obj[0]"
+  ],
+  "Know what to point out on a walkthrough, and what never to say": [
+    "L26.obj[1]"
+  ],
+  "Turn a strong site visit into one clear next step": [
+    "L26.obj[2]"
+  ],
+  "Before the visit": [
+    "L26.s[0].label"
+  ],
+  "Preparation is the visit": [
+    "L26.s[0].heading"
+  ],
+  "Preparation decides most of the visit, before a single door opens.": [
+    "L26.s[0].short"
+  ],
+  "Most agents turn up and react to whatever happens. Professional agents prepare, and preparation decides most of the outcome. A well-prepared visit builds authority before a single door opens.": [
+    "L26.s[0].body"
+  ],
+  "Research the unit before you arrive": [
+    "L26.s[0].r[0].title"
+  ],
+  "Know the floor, unit number, size, view, management fee and payment schedule. If you check your phone for basic answers on site, you have already lost ground.": [
+    "L26.s[0].r[0].detail"
+  ],
+  "Set the agenda before arrival": [
+    "L26.s[0].r[1].title"
+  ],
+  "Message the client first: \"We'll see the unit and the facilities, meet the building team if they're in, and I'll take you through the full costs.\" It signals structure.": [
+    "L26.s[0].r[1].detail"
+  ],
+  "Know the foreign quota": [
+    "L26.s[0].r[2].title"
+  ],
+  "Confirm how much of the foreign quota is left before the visit. If it's low, tell the client before, not on site. Surprises on site destroy confidence.": [
+    "L26.s[0].r[2].detail"
+  ],
+  "Prepare your answers": [
+    "L26.s[0].r[3].title"
+  ],
+  "Expect the 2 or 3 concerns most likely for this client's profile, and prepare the data before you walk in.": [
+    "L26.s[0].r[3].detail"
+  ],
+  "Research the unit": [
+    "L26.s[0].f[0].title"
+  ],
+  "Floor, sqm, view, fees, payment plan": [
+    "L26.s[0].f[0].sub"
+  ],
+  "Set the agenda": [
+    "L26.s[0].f[1].title"
+  ],
+  "Tell the client what to expect": [
+    "L26.s[0].f[1].sub"
+  ],
+  "Check the quota": [
+    "L26.s[0].f[2].title"
+  ],
+  "Confirm the foreign share left": [
+    "L26.s[0].f[2].sub"
+  ],
+  "Prepare for objections": [
+    "L26.s[0].f[3].title"
+  ],
+  "Think through likely concerns": [
+    "L26.s[0].f[3].sub"
+  ],
+  "During the visit": [
+    "L26.s[1].label"
+  ],
+  "What to do, and what never to say": [
+    "L26.s[1].heading"
+  ],
+  "The visit is the client's chance to check. Guide, don't sell.": [
+    "L26.s[1].short"
+  ],
+  "A site visit is not a sales show. It is the client's chance to discover and check. Your role is to guide, not to sell.": [
+    "L26.s[1].body"
+  ],
+  "Let the client lead": [
+    "L26.s[1].r[0].title"
+  ],
+  "Open the door and step back. Let the client move through the space and note what they comment on. Their reactions are qualifying information.": [
+    "L26.s[1].r[0].detail"
+  ],
+  "Specifics, not general praise": [
+    "L26.s[1].r[1].title"
+  ],
+  "\"This is the 17th floor, facing south. Direct sun from 9 a.m. to 3 p.m.\" Not \"the views are amazing.\" Specifics sound like an expert. Praise sounds like a tour guide.": [
+    "L26.s[1].r[1].detail"
+  ],
+  "Introduce the building team": [
+    "L26.s[1].r[2].title"
+  ],
+  "If you can, introduce the building manager or reception. A third party, especially a Japanese management brand, carries more weight than you do.": [
+    "L26.s[1].r[2].detail"
+  ],
+  "No urgency on site": [
+    "L26.s[1].r[3].title"
+  ],
+  "\"Only 3 units left on this floor\" is a pressure tactic serious buyers see at once. If stock really is low, say it once, as a fact.": [
+    "L26.s[1].r[3].detail"
+  ],
+  "After the visit": [
+    "L26.s[2].label"
+  ],
+  "The debrief is where deals are won": [
+    "L26.s[2].heading"
+  ],
+  "The 15 minutes after the visit are the most valuable advisory time.": [
+    "L26.s[2].short"
+  ],
+  "The 15 minutes after a visit, in the lobby, a caf\u00e9 or on the phone, are the most valuable advisory time in the whole process. Use them on purpose.": [
+    "L26.s[2].body"
+  ],
+  "Ask three questions straight away": [
+    "L26.s[2].r[0].title"
+  ],
+  "\"What did you like most?\" \"What concerned you?\" \"Does this feel like the right kind of property for what you told me?\" Their answers show you the next step.": [
+    "L26.s[2].r[0].detail"
+  ],
+  "Confirm or change your recommendation": [
+    "L26.s[2].r[1].title"
+  ],
+  "\"Given what you said about space, the 2-bedroom in the same building may fit better. Can I show you that one next?\"": [
+    "L26.s[2].r[1].detail"
+  ],
+  "Propose one next step": [
+    "L26.s[2].r[2].title"
+  ],
+  "\"The natural next step is to review the contract together. Shall I arrange it with our legal team this week?\" One step. Never push to close.": [
+    "L26.s[2].r[2].detail"
+  ],
+  "Send a written summary within 24 hours": [
+    "L26.s[2].r[3].title"
+  ],
+  "The unit you saw, what you noticed, open questions and the agreed next step. Standard after every visit.": [
+    "L26.s[2].r[3].detail"
+  ],
+  "Before a site visit, the most important thing to confirm is:": [
+    "L26.quiz[0].prompt"
+  ],
+  "Know the unit before you go, especially the foreign quota. If it's nearly full, say so before the visit.": [
+    "L26.quiz[0].why"
+  ],
+  "On site, the client says \"the views are amazing.\" You say:": [
+    "L26.quiz[1].prompt"
+  ],
+  "Specifics sound like an Investment Advisor. Agreeing with \"amazing\" sounds like a tour guide.": [
+    "L26.quiz[1].why"
+  ],
+  "Right after a visit, you ask:": [
+    "L26.quiz[2].prompt"
+  ],
+  "These three show what they liked, what still worries them, and whether it fits.": [
+    "L26.quiz[2].why"
+  ],
+  "After a strong first site visit, the right next step is:": [
+    "L26.quiz[3].prompt"
+  ],
+  "One clear step. Pushing to close on the day of a first visit is pressure, not advice.": [
+    "L26.quiz[3].why"
+  ],
+  "Describe your ideal site visit, from the message you send before arrival to the written summary the next day.": [
+    "L26.reflection"
+  ],
+  "The debrief after a site visit": [
+    "L26.rp.scenario"
+  ],
+  "Ask all three questions before you suggest anything.": [
+    "L26.rp.instructions"
+  ],
+  "Did the agent ask all three questions before proposing anything? Did the change of unit feel natural?": [
+    "L26.rp.note"
+  ],
+  "The three questions are not small talk. The client's answers tell you exactly what to do next. Listen before you speak.": [
+    "L26.rp.debrief"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "p3",
+  "week": "1.5",
+  "title": "Slow down",
+  "short": "Slow down",
+  "objectives": [
+    "Speak slower and lower with clients",
+    "Slow down before every number",
+    "Keep the last word strong"
+  ],
+  "sections": [
+    {
+      "label": "Pace",
+      "heading": "Slower, lower, steady to the last word",
+      "body": "Nervous agents rush, their pitch rises, and the last words fade. Clients trust a voice that seems to have time. Speak about 20% slower than feels natural, and keep your volume up to the final word. The final word is usually the important one.",
+      "before": {
+        "label": "Most agents",
+        "text": "\u2026and the yield is around five point five percent so yeah it's pretty good."
+      },
+      "now": {
+        "label": "A professional agent",
+        "text": "The net yield is \u2027\u2027\u2027 five point five percent."
+      },
+      "rules": [
+        {
+          "title": "Slow down before the number",
+          "detail": "Numbers are what clients remember and repeat. Pause just before the number, say it clearly, then stop.",
+          "action": "When you give a price or a yield, pause before it. Then stop talking."
+        }
+      ],
+      "short": "Speak about 20% slower, and keep your volume to the last word. It is usually the important one.",
+      "photo": {
+        "src": "img/learn-6-0.jpg",
+        "alt": "Slower, lower, steady to the last word"
+      }
+    }
+  ],
+  "roleplay": {
+    "scenario": "Giving the key numbers",
+    "instructions": "Practice with a colleague: one plays the client, then switch.",
+    "turns": [
+      {
+        "client": [
+          "So what's the yield on this unit?"
+        ],
+        "agent": "The net yield is \u2027\u2027\u2027 *five* point five percent. \u2198"
+      },
+      {
+        "client": [
+          "And the price?"
+        ],
+        "agent": "One hundred and *fifty* thousand dollars. \u2198 \u2027\u2027\u2027\u2027\u2027 Fully *managed*. \u2198"
+      }
+    ],
+    "note": "Did you rush? Did your pitch rise? Did the last word fade?",
+    "debrief": "Record yourself. Fix one thing, then record again."
+  },
+  "quiz": [
+    {
+      "type": "pause",
+      "prompt": "Where does the pause go?",
+      "text": "The net yield is five point five percent.",
+      "answer": 3,
+      "why": "Slow down just before the number. It tells the client: this matters."
+    },
+    {
+      "type": "stress",
+      "prompt": "Which word must stay strongest?",
+      "text": "We recommend the BKK1 condo.",
+      "answer": 3,
+      "why": "Keep the volume up to the last word. Here it's the project name."
+    }
+  ],
+  "reflection": "Record yourself giving one price and one yield. What did you notice?"
+}

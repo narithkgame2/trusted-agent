@@ -1,0 +1,128 @@
+{
+  "Take a client from yes to signed, step by step": [
+    "L34.obj[0]"
+  ],
+  "Keep the client's money safe": [
+    "L34.obj[1]"
+  ],
+  "Keep the client after the sale": [
+    "L34.obj[2]"
+  ],
+  "From yes to signed": [
+    "L34.s[0].label"
+  ],
+  "A clear plan after the client says yes": [
+    "L34.s[0].heading"
+  ],
+  "After a yes, write the steps: what happens, who does it, and by when.": [
+    "L34.s[0].short"
+  ],
+  "When a client says yes, slow down, don't speed up. Write the next steps, who does each one, and by when. Clients feel safe when they can see the whole path.": [
+    "L34.s[0].body"
+  ],
+  "Confirm unit and price": [
+    "L34.s[0].f[0].title"
+  ],
+  "In writing": [
+    "L34.s[0].f[0].sub"
+  ],
+  "With an official receipt": [
+    "L34.s[0].f[1].sub"
+  ],
+  "Contract review": [
+    "L34.s[0].f[2].title"
+  ],
+  "By the client's lawyer, if they want one": [
+    "L34.s[0].f[2].sub"
+  ],
+  "Sign and pay": [
+    "L34.s[0].f[3].title"
+  ],
+  "Only to the company account": [
+    "L34.s[0].f[3].sub"
+  ],
+  "Title transfer": [
+    "L34.s[0].f[4].title"
+  ],
+  "Follow it to the end": [
+    "L34.s[0].f[4].sub"
+  ],
+  "Money safety": [
+    "L34.s[1].label"
+  ],
+  "Money goes to the company, never to a person": [
+    "L34.s[1].heading"
+  ],
+  "Payments go only to the official company account, with a receipt. Never to a person.": [
+    "L34.s[1].short"
+  ],
+  "Deposits and payments go only to the developer's or seller's official company account, with an official receipt. Never take cash yourself, and never ask a client to pay a personal account.": [
+    "L34.s[1].body"
+  ],
+  "Check the account name": [
+    "L34.s[1].r[0].title"
+  ],
+  "The account name must match the company or the title holder.": [
+    "L34.s[1].r[0].detail"
+  ],
+  "Read the account name with the client before they transfer.": [
+    "L34.s[1].r[0].action"
+  ],
+  "After the sale": [
+    "L34.s[2].label"
+  ],
+  "The sale is the start of the relationship": [
+    "L34.s[2].heading"
+  ],
+  "Follow the handover, help with the first tenant, and check in on the anniversary.": [
+    "L34.s[2].short"
+  ],
+  "Clients remember how you treated them after they paid. Follow the handover, help with the first tenant, and check in on the anniversary. Happy clients are your best source of referrals.": [
+    "L34.s[2].body"
+  ],
+  "Three after-sales touches": [
+    "L34.s[2].r[0].title"
+  ],
+  "At handover, after the first month, and on the anniversary.": [
+    "L34.s[2].r[0].detail"
+  ],
+  "Put all three dates in your calendar the day they sign.": [
+    "L34.s[2].r[0].action"
+  ],
+  "A client says yes. What's next?": [
+    "L34.quiz[0].prompt"
+  ],
+  "A written plan keeps the client calm and the deal on track.": [
+    "L34.quiz[0].why"
+  ],
+  "Where should a client send a deposit?": [
+    "L34.quiz[1].prompt"
+  ],
+  "Only the official company account, with an official receipt.": [
+    "L34.quiz[1].why"
+  ],
+  "When are the three after-sales touches?": [
+    "L34.quiz[2].prompt"
+  ],
+  "Three planned touches keep the relationship, and bring referrals.": [
+    "L34.quiz[2].why"
+  ],
+  "Someone asks the client to pay a personal account \"to save fees\". You:": [
+    "L34.quiz[3].prompt"
+  ],
+  "Payment to a personal account is a classic fraud sign. Stop and check.": [
+    "L34.quiz[3].why"
+  ],
+  "What would your one-page closing plan look like for your next client?": [
+    "L34.reflection"
+  ],
+  "The client says yes": [
+    "L34.rp.scenario"
+  ],
+  "Did the agent slow down after the yes, and protect the client's money?": [
+    "L34.rp.note"
+  ],
+  "A calm, written plan after the yes is what makes a client feel safe.": [
+    "L34.rp.debrief"
+  ]
+}

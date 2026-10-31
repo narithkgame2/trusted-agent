@@ -1,0 +1,292 @@
+{
+  "id": 3,
+  "week": 1,
+  "title": "How real estate works in Cambodia",
+  "short": "Real Estate Law",
+  "objectives": [
+    "Know the difference between 2 kinds of property title, and why the difference matters",
+    "Explain the 3 rules of foreign ownership to any client, in simple words",
+    "Know the 6 steps of buying an off-plan condo, in order, and explain a payment plan with real numbers"
+  ],
+  "sections": [
+    {
+      "label": "Title types",
+      "heading": "The single most important word in this lesson: title",
+      "body": "\"Title\" is the legal document that proves who owns a property. Different title types give different rights. If a client buys the wrong title type, they may not legally own anything. This is the single biggest mistake to avoid in your entire job.",
+      "analogy": "A strata title works like a car registration from the national government. It proves that exact car belongs to you, anywhere in the country, and any police officer can check it. A soft title is more like a note from your neighborhood chief. It might be true, but nobody outside that neighborhood has to accept it, and there is no national record of it at all.",
+      "dataTitle": "The 2 title types you need to know",
+      "data": [
+        "Strata Title: permanent ownership. Registered with the national government (Ministry of Land Management). The only title type foreigners can legally use. Never sell a foreigner a condo without it.",
+        "Soft Title: registered only with a local authority, not the national government. Not legally valid nationwide. Only for Cambodian citizens. Never recommend it to a foreign client.",
+        "Buildings from before 2010, or built without a strata licence, can't give a strata title, even if they sell units on a contract. Always check."
+      ],
+      "warning": "If a developer cannot prove strata title for a condo, stop the conversation. Tell your manager before you say anything else to the client.",
+      "photo": {
+        "src": "img/title-trio.jpg",
+        "alt": "A hard title, a strata title and a soft title side by side (samples)"
+      },
+      "short": "The title proves who owns a property. The wrong title can mean owning nothing."
+    },
+    {
+      "label": "Foreign ownership rules",
+      "heading": "3 rules for foreign buyers. Know these by heart.",
+      "body": "Cambodia does allow foreigners to own property, but only under 3 specific rules. A client will ask about this in almost every conversation. A wrong answer here breaks trust immediately. The two diagrams below show the two rules that are easiest to get wrong. Look at the picture, then read the rule.",
+      "diagrams": [
+        "floors",
+        "quota"
+      ],
+      "rules": [
+        {
+          "title": "No ground floor in a foreigner's own name",
+          "detail": "A foreigner can own a strata-title unit from the 1st floor up, in their own name. The ground floor cannot be in a foreigner's own name. Legal routes exist: since the 2019 Trust Law, a licensed trust company can hold it for them (over 1,700 trusts were registered by 2025), or a land-holding company that is at least 51% Cambodian-owned.",
+          "action": "If a foreign client likes a ground-floor unit, say clearly it can't be in their own name. Then offer both paths: the same layout one floor up, or a legal route set up with an independent lawyer. Check with your manager before you promise anything."
+        },
+        {
+          "title": "Up to 70% foreign ownership per building",
+          "detail": "No more than 70% of the units in one building can be owned by foreigners. This is called the \"foreign quota.\" Always check how much quota is left before you recommend a project.",
+          "action": "Before recommending any project, ask: how much foreign quota is left in this building? If it's under 5%, say so clearly before showing anything."
+        },
+        {
+          "title": "Strata title is required, no exceptions",
+          "detail": "Every unit sold to a foreign client must have strata title. This was covered in the section above, and it matters enough to repeat here.",
+          "action": "Check the title type for every unit, every time, before you mention it to a foreign client."
+        }
+      ],
+      "photo": {
+        "src": "img/photo-skyline.jpg",
+        "alt": "Condominium towers in Phnom Penh, December 2024",
+        "credit": "Photo: Looppty, Wikimedia Commons, CC BY-SA 4.0"
+      },
+      "short": "Foreigners can own property under 3 rules. Clients ask about this in almost every meeting."
+    },
+    {
+      "label": "The buying process",
+      "heading": "6 steps, from booking to the title in your name",
+      "body": "Most condos in Cambodia follow these same steps. What changes from project to project is the money: how much is paid at each step, and over how long. Learn the steps once, then learn each project's numbers.",
+      "rules": [
+        {
+          "title": "Booking",
+          "detail": "The booking fee holds one specific unit while the contract is prepared, usually $500 to $2,000. It is normally counted toward the down payment. Refund terms differ by developer.",
+          "action": "Confirm in writing whether the booking fee is refundable, and when, before the client pays."
+        },
+        {
+          "title": "Down payment and the contract (SPA)",
+          "detail": "The Sale and Purchase Agreement (SPA) is the main legal contract between the buyer and the developer. Check the terms, the developer's obligations, the penalties for delay, the handover date and how the title will be delivered. The down payment, usually 20 to 30%, is due when it is signed, and the booking fee is part of it.",
+          "action": "Say this to every client: \"I recommend having your own lawyer review the SPA before you sign.\""
+        },
+        {
+          "title": "Monthly instalments",
+          "detail": "While the building goes up, the client pays in instalments: monthly, quarterly, or at construction milestones. Each project has its own plan.",
+          "action": "Before you present a project, know its exact plan: how much, how often, and for how long."
+        },
+        {
+          "title": "Balance at handover",
+          "detail": "The largest single payment is usually the last one, when the building is finished. The client pays it in cash or with a bank loan, so a client who needs a loan should start early.",
+          "action": "Tell the client early how large the final payment is and when it falls due, so they can plan for it."
+        },
+        {
+          "title": "Handover",
+          "detail": "Before taking the keys, the client inspects the unit and lists any defects (a snag list) for the developer to fix.",
+          "action": "Go to the handover with the client, or send them a defect checklist beforehand."
+        },
+        {
+          "title": "Title registration",
+          "detail": "Once the unit is fully paid and finished, the strata title is registered in the buyer's name with the Ministry of Land Management, Urban Planning and Construction (MLMUPC). This is what makes them the legal owner.",
+          "action": "Tell the client about this step from the start, and follow up until they hold the title."
+        }
+      ],
+      "flow": [
+        {
+          "title": "Booking",
+          "sub": "Choose a unit and pay a booking fee, usually $500 to $2,000, to hold it."
+        },
+        {
+          "title": "Down payment and the contract (SPA)",
+          "sub": "About 20% of the price, paid when the client signs the Sale and Purchase Agreement (SPA)."
+        },
+        {
+          "title": "Monthly instalments",
+          "sub": "Paid during construction: monthly, quarterly, or at construction stages. For example 1% a month for 35 months."
+        },
+        {
+          "title": "Balance at handover",
+          "sub": "The rest, often 40 to 50%, at handover: in cash, or with a bank loan."
+        },
+        {
+          "title": "Handover",
+          "sub": "Inspect the finished unit and collect the keys."
+        },
+        {
+          "title": "Title registration",
+          "sub": "Once fully paid, the strata title is registered in the buyer's name with the Ministry of Land Management (MLMUPC).",
+          "photo": {
+            "src": "img/photo-ministry.jpg",
+            "alt": "The Ministry of Land Management, Urban Planning and Construction, Phnom Penh",
+            "credit": "Photo: Kiensvay, Wikimedia Commons, CC BY-SA 3.0"
+          }
+        }
+      ],
+      "calc": {
+        "title": "A typical off-plan payment plan, for a unit at $90,000",
+        "rows": [
+          {
+            "label": "Booking fee (part of the down payment)",
+            "value": "$1,000"
+          },
+          {
+            "label": "Down payment at the contract, 20%",
+            "value": "$18,000"
+          },
+          {
+            "label": "Monthly instalments, 1% for 35 months",
+            "value": "$900 a month ($31,500)"
+          },
+          {
+            "label": "Balance at handover, 45%",
+            "value": "$40,500"
+          },
+          {
+            "label": "Total",
+            "value": "$90,000",
+            "total": true
+          }
+        ]
+      },
+      "source": "Steps from Realestate.com.kh, Cambodia Condo Investment Guide 2026 (Buyer Toolbox)",
+      "photo": {
+        "src": "img/photo-offplan.jpg",
+        "alt": "Off-plan towers under construction in Phnom Penh",
+        "credit": "Photo: I G, Wikimedia Commons, CC BY 2.0"
+      },
+      "short": "Most condos follow these same 6 steps. Only the payments and timing change."
+    }
+  ],
+  "reflection": "In your own simple words, explain the foreign ownership rules to a first-time buyer from Japan who has never bought property outside Japan before.",
+  "quiz": [
+    {
+      "q": "A foreign buyer wants to buy a ground-floor unit in a new BKK1 condo. What do you do?",
+      "opts": [
+        "Continue. The ground floor is fine with a strata title",
+        "Explain it can't be in their own name, then offer a unit one floor up or a legal route checked by a lawyer",
+        "Ask the developer to make an exception",
+        "Suggest a Cambodian friend's name"
+      ],
+      "correct": 1,
+      "explain": "In their own name, foreigners own from the 1st floor up. The ground floor needs a legal route, like a licensed trust or a company at least 51% Cambodian-owned, set up with a lawyer. Never improvise one."
+    },
+    {
+      "q": "A building already has 68% foreign ownership. A Japanese investor wants to buy a unit there. What do you do?",
+      "opts": [
+        "Continue. 68% is under the 70% limit, so there's no problem",
+        "Point out that only 2% of the foreign quota remains, very close to the legal limit",
+        "Tell them foreigners cannot buy there because it's over 65%",
+        "It doesn't matter. Strata title protects them regardless of quota"
+      ],
+      "correct": 1,
+      "explain": "Only 2% of the foreign quota is left. This must be said clearly. The building could hit its limit before handover, which would block title registration."
+    },
+    {
+      "q": "What is an SPA?",
+      "opts": [
+        "A property valuation report",
+        "Sale & Purchase Agreement: the main legal contract between buyer and developer",
+        "A standard payment schedule",
+        "A government land tax form"
+      ],
+      "correct": 1,
+      "explain": "SPA = Sale & Purchase Agreement. It is a binding legal contract. Always recommend the client's own independent lawyer review it before signing."
+    },
+    {
+      "q": "What is the first step a buyer takes to hold a specific unit?",
+      "opts": [
+        "Sign the contract (SPA) immediately",
+        "Apply for a visa",
+        "Pay a booking fee to hold the unit",
+        "Pay the full price"
+      ],
+      "correct": 2,
+      "explain": "A booking fee comes first, often $1,000. It holds the unit while the contract is prepared and is usually counted toward the down payment. Confirm the refund terms before the client pays."
+    },
+    {
+      "q": "Soft Title is:",
+      "opts": [
+        "Acceptable for foreign buyers if the condo is already built",
+        "A national-level permanent title, equal to strata title",
+        "Registered only with a local authority, not recognized nationwide, for Cambodian citizens only",
+        "The same as strata title, but for commercial property"
+      ],
+      "correct": 2,
+      "explain": "Soft Title is not recognized at the national level. It is only for Cambodian citizens. Never recommend it to a foreign client."
+    },
+    {
+      "q": "A unit costs $90,000. The plan is 20% down, then 1% a month for 35 months. How much is due at handover?",
+      "opts": [
+        "$18,000",
+        "$31,500",
+        "$40,500",
+        "$90,000"
+      ],
+      "correct": 2,
+      "explain": "20% down is $18,000, the monthly payments add up to 35%, $31,500, so 45% is left at handover: $40,500. Clients need to plan for this last, largest payment."
+    }
+  ],
+  "roleplay": {
+    "scenario": "Explaining the foreign ownership rules",
+    "instructions": "Practice sounding calm and direct, not like you are reciting a rulebook. The client needs clarity, not a lecture.",
+    "turns": [
+      {
+        "client": [
+          "I like unit 01 on the ground floor. Can I buy it?"
+        ],
+        "agent": "I need to be *clear*: \u2027\u2027\u2027 as a foreigner, \u2027\u2027\u2027 you can't hold a *ground-floor* unit \u2027\u2027\u2027 in your *own* name. \u2198"
+      },
+      {
+        "client": [
+          "Why not?"
+        ],
+        "agent": "Cambodian law lets foreigners own from the *first* floor up. \u2027\u2027\u2027 The ground floor is reserved for *Cambodian* owners. \u2198"
+      },
+      {
+        "client": [
+          "So there's no way at all?"
+        ],
+        "agent": "There *are* legal routes: \u2027\u2027\u2027 a licensed *trust*, \u2027\u2027\u2027 or a company that's at least *fifty-one* percent Cambodian. \u2027\u2027\u2027 They need a *lawyer*, \u2027\u2027\u2027 and they add *cost*."
+      },
+      {
+        "client": [],
+        "agent": "Or, \u2027\u2027\u2027 unit 02, \u2027\u2027\u2027 one floor *up*, \u2027\u2027\u2027 has the *same* layout, \u2027\u2027\u2027 in your *own* name. \u2027\u2027\u2027 Would you like to *see* it?"
+      }
+    ],
+    "note": "Did the agent sound clear without being harsh? Did the client hear both paths: one floor up, or a legal route with a lawyer?",
+    "debrief": "Be exact: not in their own name. Then show both paths. Never improvise a workaround, and never promise a route before a lawyer and your manager have checked it."
+  },
+  "pics": [
+    {
+      "after": 0,
+      "prompt": "Which title can a foreign client buy?",
+      "options": [
+        {
+          "svg": "strata",
+          "cap": "Strata title, national registry"
+        },
+        {
+          "svg": "soft",
+          "cap": "Soft title, local authority"
+        }
+      ],
+      "answer": 0,
+      "why": "Only strata title, registered with the Ministry of Land Management, is valid for foreigners."
+    },
+    {
+      "after": 1,
+      "kind": "floors",
+      "prompt": "Tap every floor a foreigner can own in their own name.",
+      "answer": [
+        1,
+        2,
+        3
+      ],
+      "why": "1st floor and up. The ground floor can't be in a foreigner's own name. Only a legal route, like a trust or a majority-Cambodian company, can hold it."
+    }
+  ]
+}

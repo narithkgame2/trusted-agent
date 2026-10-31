@@ -1,0 +1,170 @@
+{
+  "Written follow-up": [
+    "L16.s[0].f[4].title",
+    "L30.s[1].f[3].title"
+  ],
+  "One person plays the manager, one plays the agent. Then swap.": [
+    "L28.rp.instructions",
+    "L30.rp.instructions"
+  ],
+  "Bring every lesson together in one client case": [
+    "L30.obj[0]"
+  ],
+  "Know the professional standard in five lines": [
+    "L30.obj[1]"
+  ],
+  "Know your responsibilities after training": [
+    "L30.obj[2]"
+  ],
+  "What you've covered": [
+    "L30.s[0].label"
+  ],
+  "Every level. One standard": [
+    "L30.s[0].heading"
+  ],
+  "You've climbed every level. Now use everything together.": [
+    "L30.s[0].short"
+  ],
+  "You've climbed every level of Trusted Agent. Before your certificate, this last lesson asks you to use everything together, not recall single facts.": [
+    "L30.s[0].body"
+  ],
+  "The professional standard": [
+    "L30.s[1].label"
+  ],
+  "Non-negotiable, every day": [
+    "L30.s[1].heading"
+  ],
+  "These principles define a trusted agent. Not just in training. Always.": [
+    "L30.s[1].short",
+    "L30.s[1].body"
+  ],
+  "Clarity over persuasion": [
+    "L30.s[1].r[0].title"
+  ],
+  "If it can't be explained simply and honestly, don't sell it. Yields are net, risks are named, Capital Gains Tax is disclosed. Always.": [
+    "L30.s[1].r[0].detail"
+  ],
+  "Trust is the product": [
+    "L30.s[1].r[1].title"
+  ],
+  "One lost deal protects ten future relationships. Protect your reputation even when it costs a sale.": [
+    "L30.s[1].r[1].detail"
+  ],
+  "Client first, project second": [
+    "L30.s[1].r[2].title"
+  ],
+  "The client's profile, goal and risk comfort decide the recommendation. Never the commission.": [
+    "L30.s[1].r[2].detail"
+  ],
+  "Written follow-up, every time": [
+    "L30.s[1].r[3].title"
+  ],
+  "A same-day summary after every meeting. A proposal within 48 hours for every qualified client. Every lead followed up within 7 days.": [
+    "L30.s[1].r[3].detail"
+  ],
+  "Ask about what you don't know": [
+    "L30.s[1].r[4].title"
+  ],
+  "Legal questions, strata titles, foreign quotas or a developer's credibility go to your manager or a lawyer at once. Confidence without knowledge is the most dangerous thing in advice.": [
+    "L30.s[1].r[4].detail"
+  ],
+  "Clarity": [
+    "L30.s[1].f[0].title"
+  ],
+  "Net yield, risks named, no spin": [
+    "L30.s[1].f[0].sub"
+  ],
+  "Trust": [
+    "L30.s[1].f[1].title"
+  ],
+  "The product you're really selling": [
+    "L30.s[1].f[1].sub"
+  ],
+  "Client first": [
+    "L30.s[1].f[2].title"
+  ],
+  "The client's profile picks the project": [
+    "L30.s[1].f[2].sub"
+  ],
+  "Every meeting, every time": [
+    "L30.s[1].f[3].sub"
+  ],
+  "Ask": [
+    "L30.s[1].f[4].title"
+  ],
+  "When unsure, ask your manager or a lawyer": [
+    "L30.s[1].f[4].sub"
+  ],
+  "After training": [
+    "L30.s[2].label"
+  ],
+  "The training ends. The standard doesn't": [
+    "L30.s[2].heading"
+  ],
+  "The training ends. Staying current is now your job.": [
+    "L30.s[2].short"
+  ],
+  "Graduating means you are ready to work with clients to a professional standard. The market changes, new projects launch and tax rules evolve. Staying current is now your job.": [
+    "L30.s[2].body"
+  ],
+  "Market updates": [
+    "L30.s[2].r[0].title"
+  ],
+  "Read Realestate.com.kh (REAKH) news and reports. Know what launched, what finished and what sold. Your knowledge is your credibility.": [
+    "L30.s[2].r[0].detail"
+  ],
+  "Product knowledge": [
+    "L30.s[2].r[1].title"
+  ],
+  "For every new project, know the developer's record, title type, foreign quota, price per sqm, rent estimate and management before you present it.": [
+    "L30.s[2].r[1].detail"
+  ],
+  "Cultural fluency": [
+    "L30.s[2].r[2].title"
+  ],
+  "Cambodia's buyers are Khmer, American, Russian, Polish, French, Japanese and more. Keep improving how you communicate with each, not just the language.": [
+    "L30.s[2].r[2].detail"
+  ],
+  "Ask for help early": [
+    "L30.s[2].r[3].title"
+  ],
+  "A hard objection, a legal question, an unusual request: if you're unsure, ask your manager or a lawyer. That is how professionals keep their standard high.": [
+    "L30.s[2].r[3].detail"
+  ],
+  "A client opens with \"I want a guaranteed 8% income.\" The professional response is:": [
+    "L30.quiz[0].prompt"
+  ],
+  "Acknowledge the goal, correct the number, explain the principle, show the data.": [
+    "L30.quiz[0].why"
+  ],
+  "What most separates a trusted agent from a typical one?": [
+    "L30.quiz[1].prompt"
+  ],
+  "The advisory standard is the difference, not the features.": [
+    "L30.quiz[1].why"
+  ],
+  "You're not sure a project's strata title is confirmed for a foreign buyer. You:": [
+    "L30.quiz[2].prompt"
+  ],
+  "Don't guess, and don't rely on a developer's word without documents.": [
+    "L30.quiz[2].why"
+  ],
+  "Finishing the training means:": [
+    "L30.quiz[3].prompt"
+  ],
+  "The standard never stops. The market changes, and staying current is ongoing.": [
+    "L30.quiz[3].why"
+  ],
+  "Write one specific commitment, not a list. One thing you will do in every client conversation from now on. Be precise: not \"I will be more professional\" but \"I will always give net yield and name every cost before any return figure.\"": [
+    "L30.reflection"
+  ],
+  "Your graduation review: one full client case": [
+    "L30.rp.scenario"
+  ],
+  "Did the agent refuse the guarantee, realign the yield with data, and match the project to the client's profile?": [
+    "L30.rp.note"
+  ],
+  "This is the professional standard in action: no guarantees, honest yield, risks first, a recommendation matched to the client. Not because it's scripted, but because it's right.": [
+    "L30.rp.debrief"
+  ]
+}

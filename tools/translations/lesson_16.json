@@ -1,0 +1,162 @@
+{
+  "id": 6,
+  "week": 2,
+  "title": "The advisor mindset",
+  "short": "Advisor Mindset",
+  "objectives": [
+    "Understand what separates a trusted advisor from a salesperson",
+    "Know the trust-building order for a first meeting",
+    "Avoid the 5 most common mistakes new agents make"
+  ],
+  "sections": [
+    {
+      "label": "The mindset shift",
+      "heading": "Calm questions build more trust than talking",
+      "body": "Most agents try to impress a client by showing what they know. Professional agents do the opposite. They ask more than they tell. They explain risk before return. They say \"this project might not be right for you\" and mean it. That calm, patient approach is what builds trust.",
+      "flow": [
+        {
+          "title": "Listen first",
+          "sub": "Understand the client before showing anything"
+        },
+        {
+          "title": "Risk before return",
+          "sub": "Name the downside before the upside"
+        },
+        {
+          "title": "Show 2 or 3 options",
+          "sub": "With a reason for each one"
+        },
+        {
+          "title": "No pressure",
+          "sub": "Never force a decision in the first meeting"
+        },
+        {
+          "title": "Written follow-up",
+          "sub": "A same-day summary, always"
+        }
+      ],
+      "before": {
+        "text": "This one will definitely go up. If I were you, I'd buy now."
+      },
+      "now": {
+        "text": "Here's what the data shows, and here's the main risk. Take the time you need."
+      },
+      "pairWhy": "No advisor can promise what a market will do. Data and an honest risk build trust. A promise and a push destroy it.",
+      "short": "Ask more than you tell. Explain risk before return. That calm approach builds trust.",
+      "photo": {
+        "src": "img/learn-16-0.jpg",
+        "alt": "Calm questions build more trust than talking"
+      }
+    },
+    {
+      "label": "The 5 mistakes",
+      "heading": "What destroys trust instantly",
+      "body": "These five habits damage your credibility with a client. Each one is common. None of them is acceptable for a professional.",
+      "rules": [
+        {
+          "title": "Calling gross yield net yield",
+          "detail": "Always show the net figure. Gross yield leaves out the real costs the client will pay.",
+          "action": "Say the word \"net\" every time you say a yield number."
+        },
+        {
+          "title": "Promising future prices",
+          "detail": "\"This will definitely go up\" or \"guaranteed rental income\" damage your credibility. No one can promise what a market will do.",
+          "action": "Replace any guarantee with: \"Here is what the data shows.\""
+        },
+        {
+          "title": "Creating false urgency",
+          "detail": "\"Only 2 units left\" or \"the price goes up tomorrow\" works once, then destroys trust for good. Professionals never use these tactics.",
+          "action": "If you feel the urge to create urgency, don't. Let the facts speak."
+        },
+        {
+          "title": "Showing projects too early",
+          "detail": "Leading with a project before you understand the client is what a volume salesperson does, not an advisor.",
+          "action": "Ask at least 2 qualifying questions before you show any project."
+        },
+        {
+          "title": "Skipping the written follow-up",
+          "detail": "A conversation is forgotten. A written summary shows professionalism and gives the client something to check later.",
+          "action": "Send it the same day. Every time."
+        }
+      ],
+      "short": "Five common habits that damage your credibility. None is acceptable.",
+      "photo": {
+        "src": "img/learn-16-1.jpg",
+        "alt": "What destroys trust instantly"
+      }
+    }
+  ],
+  "roleplay": {
+    "scenario": "Starting a first meeting with a new client",
+    "instructions": "Build trust with questions, not by talking.",
+    "turns": [
+      {
+        "client": [
+          "I've been looking at property in Phnom Penh for a while. I know what I want."
+        ],
+        "agent": "That's a great *start*. \u2027\u2027\u2027 What draws you to Phnom Penh: \u2027\u2027\u2027 *investment*, \u2027\u2027\u2027 *lifestyle*, \u2027\u2027\u2027 or *both*?"
+      },
+      {
+        "client": [
+          "Investment. I want an 8% return."
+        ],
+        "agent": "Understood. \u2027\u2027\u2027 Before I show you *anything*, \u2027\u2027\u2027 what have you looked at so *far*, \u2027\u2027\u2027 and what made you *hesitate*?"
+      },
+      {
+        "client": [
+          "A couple of projects. The yields looked good, but I wasn't sure about the developer."
+        ],
+        "agent": "That's the right *instinct*. \u2027\u2027\u2027 The developer's *track record* \u2027\u2027\u2027 is one of the biggest *risks* here. \u2027\u2027\u2027 Let me ask about your *timeline* \u2027\u2027\u2027 before I recommend *anything*. \u2198"
+      }
+    ],
+    "note": "The agent asked four questions before naming a single project. Did it feel natural, or slow?",
+    "debrief": "A good advisor asks more questions than a salesperson would think of. Every question delays the pitch, and that delay is what builds trust."
+  },
+  "quiz": [
+    {
+      "q": "What is the professional approach to a first meeting?",
+      "opts": [
+        "Show the best project first to impress",
+        "Listen, assess, then match. Never show a project before you understand the client",
+        "Give a market overview, then wait for questions",
+        "Ask the price range early to filter buyers"
+      ],
+      "correct": 1,
+      "explain": "Listen, assess, match. This order never changes."
+    },
+    {
+      "q": "A client asks you to guarantee an 8% return. What do you do?",
+      "opts": [
+        "Give a cautious estimate to make them feel good",
+        "Explain that a responsible advisor never guarantees returns, and why",
+        "Check with the developer and repeat their number",
+        "Quote the highest gross yield you've heard"
+      ],
+      "correct": 1,
+      "explain": "Never guarantee a return. Explaining why honestly builds trust, not resistance."
+    },
+    {
+      "q": "Why is a same-day written follow-up required?",
+      "opts": [
+        "It shows you are busy",
+        "It records what was discussed and shows professionalism",
+        "It gives the client time to read brochures",
+        "It helps you get a commitment before a competitor does"
+      ],
+      "correct": 1,
+      "explain": "It confirms what you discussed and the risks you disclosed, and gives the client something to check later."
+    },
+    {
+      "q": "Which mistake is most likely to lose a serious investor for good?",
+      "opts": [
+        "Forgetting to mention a promotion",
+        "Fake urgency, like \"only 2 units left\"",
+        "Asking too many questions",
+        "Starting five minutes late"
+      ],
+      "correct": 1,
+      "explain": "False urgency works once, then destroys trust. A serious investor sees the tactic immediately."
+    }
+  ],
+  "reflection": "Think of a time you felt respected and not sold to. What did that person do differently, and how can you do the same?"
+}

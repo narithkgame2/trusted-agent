@@ -1,0 +1,185 @@
+{
+  "Know the 5-stage advisory conversation": [
+    "L18.obj[0]"
+  ],
+  "Know what to say at each stage, and what never to say": [
+    "L18.obj[1]"
+  ],
+  "Move through the stages naturally, without sounding scripted": [
+    "L18.obj[2]"
+  ],
+  "The framework": [
+    "L18.s[0].label"
+  ],
+  "Five stages, every client, every time": [
+    "L18.s[0].heading"
+  ],
+  "Five stages, always in this order. Risks come before options.": [
+    "L18.s[0].short"
+  ],
+  "Every professional conversation follows the same five stages. The content changes. The order never does. Risks come before options: that order is what sets a professional apart.": [
+    "L18.s[0].body"
+  ],
+  "Open": [
+    "L18.s[0].f[0].title",
+    "L18.s[1].r[0].title"
+  ],
+  "Build comfort, no selling": [
+    "L18.s[0].f[0].sub"
+  ],
+  "Qualify": [
+    "L18.s[0].f[1].title",
+    "L18.s[1].r[1].title"
+  ],
+  "Goal, timeline, budget, risk": [
+    "L18.s[0].f[1].sub"
+  ],
+  "Risks": [
+    "L18.s[0].f[2].title",
+    "L18.s[1].r[2].title",
+    "L27.s[1].f[3].title"
+  ],
+  "Name every relevant risk clearly": [
+    "L18.s[0].f[2].sub"
+  ],
+  "Match": [
+    "L18.s[0].f[3].title",
+    "L18.s[1].r[3].title"
+  ],
+  "Show 2 or 3 options, with reasons": [
+    "L18.s[0].f[3].sub"
+  ],
+  "Next step": [
+    "L18.s[0].f[4].title",
+    "L18.s[1].r[4].title",
+    "L27.s[1].f[4].title"
+  ],
+  "One clear action, no pressure": [
+    "L18.s[0].f[4].sub"
+  ],
+  "Each stage": [
+    "L18.s[1].label"
+  ],
+  "Know the goal of each stage before you enter it": [
+    "L18.s[1].heading"
+  ],
+  "Each stage has one job. Doing two at once breaks the flow.": [
+    "L18.s[1].short"
+  ],
+  "Each stage has one job. Doing two at once, like selling while you open, breaks the whole flow.": [
+    "L18.s[1].body"
+  ],
+  "Welcome the client and build comfort. Sell nothing yet. Goal: the client feels relaxed and free to talk.": [
+    "L18.s[1].r[0].detail"
+  ],
+  "If you mention a project in the first 2 minutes, stop and go back to listening.": [
+    "L18.s[1].r[0].action"
+  ],
+  "Ask about goal, timeline, budget and risk tolerance. No project talk yet. Goal: you understand the client better than they expected.": [
+    "L18.s[1].r[1].detail"
+  ],
+  "Don't move on until you can sum up the client's goal in one sentence.": [
+    "L18.s[1].r[1].action"
+  ],
+  "Before any option, name the real risks: how fast they could sell, realistic net yield, the developer's record, and Capital Gains Tax (CGT). Goal: the client feels informed, not sold to.": [
+    "L18.s[1].r[2].detail"
+  ],
+  "Say the risks before the client asks. Don't wait to be questioned.": [
+    "L18.s[1].r[2].action"
+  ],
+  "Show 2 or 3 options only, each with a clear reason. Never show everything. Goal: you are a filter, not a catalog.": [
+    "L18.s[1].r[3].detail"
+  ],
+  "For each project, say exactly why it fits. Never just \"this is a good one.\"": [
+    "L18.s[1].r[3].action"
+  ],
+  "Propose one clear action: a site visit, a contract review, a meeting with a specialist. Never end a meeting without one.": [
+    "L18.s[1].r[4].detail"
+  ],
+  "Suggest exactly one next step, not a list.": [
+    "L18.s[1].r[4].action"
+  ],
+  "What professional agents say, and never say": [
+    "L18.s[2].heading"
+  ],
+  "The words you choose matter as much as the order.": [
+    "L18.s[2].short",
+    "L18.s[2].body"
+  ],
+  "Instead of\u2026": [
+    "L18.s[2].table.h"
+  ],
+  "Say\u2026": [
+    "L18.s[2].table.h"
+  ],
+  "\"Guaranteed returns\"": [
+    "L18.s[2].table.cell"
+  ],
+  "\"Based on current data, net yield is 5 to 7%\"": [
+    "L18.s[2].table.cell"
+  ],
+  "\"You should buy now\"": [
+    "L18.s[2].table.cell"
+  ],
+  "\"Given your timeline, this window may matter\"": [
+    "L18.s[2].table.cell"
+  ],
+  "\"Only 2 units left\"": [
+    "L18.s[2].table.cell"
+  ],
+  "Never use scarcity tactics": [
+    "L18.s[2].table.cell"
+  ],
+  "\"This will definitely go up\"": [
+    "L18.s[2].table.cell"
+  ],
+  "\"Past data shows this. The future isn't guaranteed\"": [
+    "L18.s[2].table.cell"
+  ],
+  "\"Don't worry about CGT\"": [
+    "L18.s[2].table.cell",
+    "L22.s[2].table.cell"
+  ],
+  "\"CGT applies. Here's what it means for you\"": [
+    "L18.s[2].table.cell"
+  ],
+  "When do you disclose risks in the advisory flow?": [
+    "L18.quiz[0].prompt"
+  ],
+  "Risks come before options. Always. It is what sets a professional apart.": [
+    "L18.quiz[0].why"
+  ],
+  "How many options do you show at the Match stage?": [
+    "L18.quiz[1].prompt"
+  ],
+  "A long list says you don't understand the client. A short list with reasons says you do.": [
+    "L18.quiz[1].why"
+  ],
+  "What replaces \"only 2 units left\"?": [
+    "L18.quiz[2].prompt"
+  ],
+  "There is no acceptable version. The tactic itself is the problem.": [
+    "L18.quiz[2].why"
+  ],
+  "What is the goal of the Open stage?": [
+    "L18.quiz[3].prompt"
+  ],
+  "Open is about comfort. Rushing into projects or budget breaks the flow.": [
+    "L18.quiz[3].why"
+  ],
+  "Which of the five stages comes most naturally to you, and which will you need to practice most?": [
+    "L18.reflection"
+  ],
+  "All five stages in one conversation": [
+    "L18.rp.scenario"
+  ],
+  "Move through the stages naturally. The client should never feel processed.": [
+    "L18.rp.instructions"
+  ],
+  "Did the risks come before any project was shown? That is the professional order.": [
+    "L18.rp.note"
+  ],
+  "Risks before options is the biggest difference between a professional agent and everyone else. Master this order.": [
+    "L18.rp.debrief"
+  ]
+}

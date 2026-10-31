@@ -1,0 +1,110 @@
+{
+  "Tell a buying signal from a stall signal": [
+    "L20.obj[0]"
+  ],
+  "Respond to hesitation without pressure": [
+    "L20.obj[1]"
+  ],
+  "Know when to re-qualify a client who has gone quiet": [
+    "L20.obj[2]"
+  ],
+  "Buying or stalling": [
+    "L20.s[0].label"
+  ],
+  "Read what a client is really saying": [
+    "L20.s[0].heading"
+  ],
+  "Clients rarely say \u201cI'm ready.\u201d They show it. Learn to read the signals.": [
+    "L20.s[0].short"
+  ],
+  "Clients rarely say \"I'm ready to buy.\" They show it. Reading these signals correctly is one of the most valuable advisory skills.": [
+    "L20.s[0].body"
+  ],
+  "Responding to hesitation": [
+    "L20.s[1].label"
+  ],
+  "Curiosity beats pressure, every time": [
+    "L20.s[1].heading"
+  ],
+  "An unsure client is not a lost client. Pushing will lose them; curiosity won't.": [
+    "L20.s[1].short"
+  ],
+  "A client who is unsure is not a lost client. Pushing past the hesitation will lose them.": [
+    "L20.s[1].body"
+  ],
+  "\"I need to think about it\"": [
+    "L20.s[1].r[0].title"
+  ],
+  "This is information, not failure. Ask: \"Of course. Is there a part you'd like to think through more? I want you to have everything you need.\"": [
+    "L20.s[1].r[0].detail"
+  ],
+  "Ask what exactly needs more thought. Don't accept the vague answer.": [
+    "L20.s[1].r[0].action"
+  ],
+  "\"I'm looking at other options too\"": [
+    "L20.s[1].r[1].title"
+  ],
+  "Normal. Ask: \"What are you comparing us with? It helps me give you an honest comparison.\"": [
+    "L20.s[1].r[1].detail"
+  ],
+  "Never speak badly about another agency or project.": [
+    "L20.s[1].r[1].action"
+  ],
+  "\"My accountant needs to review it\"": [
+    "L20.s[1].r[2].title"
+  ],
+  "A strong buying signal from a careful investor. Send the legal documents right away and make the review easy.": [
+    "L20.s[1].r[2].detail"
+  ],
+  "Send the documents the same day. Don't make them ask twice.": [
+    "L20.s[1].r[2].action"
+  ],
+  "Silence for more than 7 days": [
+    "L20.s[1].r[3].title"
+  ],
+  "Re-qualify gently with a message that brings new information, not pressure: \"I wanted to share an update on the project. Let me know if it's still relevant for you.\"": [
+    "L20.s[1].r[3].detail"
+  ],
+  "Always add something new. Never just \"following up.\"": [
+    "L20.s[1].r[3].action"
+  ],
+  "A client asks \"which floor do you recommend?\" This is:": [
+    "L20.quiz[0].prompt"
+  ],
+  "Questions about a specific floor or unit are among the clearest buying signals.": [
+    "L20.quiz[0].why"
+  ],
+  "A client has been silent for 10 days after a strong meeting. You send:": [
+    "L20.quiz[1].prompt"
+  ],
+  "New information, like a market update or project milestone, reopens the conversation naturally. \"Just checking in\" feels like pressure.": [
+    "L20.quiz[1].why"
+  ],
+  "\"My accountant needs to review this first\" means:": [
+    "L20.quiz[2].prompt"
+  ],
+  "Send the legal documents at once and make the review easy.": [
+    "L20.quiz[2].why"
+  ],
+  "\"I'm also looking at other options.\" You:": [
+    "L20.quiz[3].prompt"
+  ],
+  "Never criticize a competitor. It hurts your credibility more than theirs.": [
+    "L20.quiz[3].why"
+  ],
+  "Think of a client who went cold. What signal were they giving, and what could you have done differently?": [
+    "L20.reflection"
+  ],
+  "A client hesitates after a strong first meeting": [
+    "L20.rp.scenario"
+  ],
+  "Respond with curiosity, not pressure.": [
+    "L20.rp.instructions"
+  ],
+  "Did the agent answer the hesitation with curiosity, not a defense or a push?": [
+    "L20.rp.note"
+  ],
+  "Every hesitation carries information. Find it, and answer the real concern, not the surface words.": [
+    "L20.rp.debrief"
+  ]
+}

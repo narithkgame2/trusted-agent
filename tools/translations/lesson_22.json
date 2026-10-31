@@ -1,0 +1,196 @@
+{
+  "id": 12,
+  "week": 3,
+  "title": "The Japanese investor protocol",
+  "short": "Japanese Protocol",
+  "objectives": [
+    "Understand how Japanese investors think about risk and decisions",
+    "Know the protocol for every stage of a Japanese investor conversation",
+    "Match your tone, evidence and follow-up to Japanese professional standards"
+  ],
+  "sections": [
+    {
+      "label": "Understanding the client",
+      "heading": "Who you're talking to",
+      "body": "Japanese investors in Cambodia are usually professionals aged 40 to 65 with a high income and low risk tolerance. They prefer stability over high returns, think long term, distrust urgency, and need evidence they can check before they decide.",
+      "box": {
+        "title": "Japanese investor profile",
+        "lines": [
+          "Age: usually 40 to 65. Income: high. Risk tolerance: low",
+          "Main goal: stable passive income and a safe capital",
+          "Decision style: structured, evidence-based, often with the family",
+          "Best fit: completed buildings by a Japanese developer or with Japanese management, and a verified delivery record"
+        ]
+      },
+      "short": "Usually 40 to 65, high income, low risk tolerance. Stability over high returns, and evidence before deciding.",
+      "photo": {
+        "src": "img/learn-22-0.jpg",
+        "alt": "Who you're talking to"
+      }
+    },
+    {
+      "label": "The protocol",
+      "heading": "This exact order, every time",
+      "body": "With Japanese investors, the order is not flexible. Showing yield before risk signals inexperience and ends the trust at once.",
+      "flow": [
+        {
+          "title": "Respectful open",
+          "sub": "No product talk yet"
+        },
+        {
+          "title": "Risk before return",
+          "sub": "Always, no exceptions"
+        },
+        {
+          "title": "2 options at most",
+          "sub": "With verified evidence"
+        },
+        {
+          "title": "No pressure",
+          "sub": "Family consultation is normal"
+        },
+        {
+          "title": "Same-day written summary",
+          "sub": "Non-negotiable"
+        }
+      ],
+      "rules": [
+        {
+          "title": "Open with respect, not a product",
+          "detail": "\"Thank you for your time today. Before I share anything about our projects, I'd like to understand your goals and concerns.\"",
+          "action": "Never mention a project in your first sentence."
+        },
+        {
+          "title": "Never rush a decision",
+          "detail": "\"I need to discuss this with my family\" is normal, not a stall. Respect it and set up a second meeting.",
+          "action": "Say: \"Of course. Take the time you need. I'll prepare a written summary for that conversation.\""
+        }
+      ],
+      "short": "With Japanese investors the order never changes. Yield before risk ends the trust.",
+      "photo": {
+        "src": "img/learn-22-1.jpg",
+        "alt": "This exact order, every time"
+      }
+    },
+    {
+      "label": "Language and evidence",
+      "heading": "What to say, and never say",
+      "body": "Precision matters more with this client than with any other.",
+      "table": {
+        "headers": [
+          "Never say",
+          "Say instead"
+        ],
+        "rows": [
+          [
+            "\"Guaranteed 8% return\"",
+            "\"On verified data, net yield is 5 to 7%\""
+          ],
+          [
+            "\"Buy now, prices are rising\"",
+            "\"Four major projects launched in early 2026. Here is the data on timing\""
+          ],
+          [
+            "\"This is a great opportunity\"",
+            "\"This developer has a verified delivery record. Here are the facts\""
+          ],
+          [
+            "\"Don't worry about CGT\"",
+            "\"Capital Gains Tax applies when you sell. Here is the calculation for you\""
+          ],
+          [
+            "\"Other Japanese investors are buying\"",
+            "Never use social pressure. Show data instead"
+          ]
+        ]
+      },
+      "before": {
+        "text": "This is a great opportunity. Many Japanese investors are buying here."
+      },
+      "now": {
+        "text": "This developer has a verified delivery record. Here are the facts."
+      },
+      "pairWhy": "Enthusiasm and social pressure make a Japanese investor cautious. Verified facts make them comfortable.",
+      "short": "Precision matters more with this client than with any other.",
+      "photo": {
+        "src": "img/learn-22-2.jpg",
+        "alt": "What to say, and never say"
+      }
+    }
+  ],
+  "roleplay": {
+    "scenario": "Opening a first meeting with a Japanese investor",
+    "instructions": "Risk before return, never the reverse.",
+    "turns": [
+      {
+        "client": [],
+        "agent": "Tanaka-san, \u2027\u2027\u2027 thank you for coming *today*. \u2027\u2027\u2027 Before I share anything about our *projects*, \u2027\u2027\u2027 what matters *most* to you? \u2027\u2027\u2027 *Stability*, \u2027\u2027\u2027 *income*, \u2027\u2027\u2027 or *both*?"
+      },
+      {
+        "client": [
+          "Capital safety first. Income is secondary."
+        ],
+        "agent": "Thank you. \u2027\u2027\u2027 Then let me be *honest* about this market first. \u2027\u2027\u2027 Selling here is *slower* than in Japan. \u2027\u2027\u2027 If you needed to sell within *three* years, \u2027\u2027\u2027 that could be a *real* limit."
+      },
+      {
+        "client": [],
+        "agent": "For a *seven* to *ten* year hold, \u2027\u2027\u2027 the data supports it *much* better. \u2198"
+      },
+      {
+        "client": [
+          "I understand. What about rental income?"
+        ],
+        "agent": "One *verified* sale is a good guide. \u2027\u2027\u2027 A comparable unit returned about *six point eight five* percent a year, \u2027\u2027\u2027 rent and *growth* together, \u2027\u2027\u2027 over *five* years. \u2027\u2027\u2027 That's a *real* result, \u2027\u2027\u2027 not a *projection*. \u2198"
+      }
+    ],
+    "note": "Was risk mentioned before any return figure? Did the agent use verified data instead of enthusiasm?",
+    "debrief": "Risk before return, evidence before enthusiasm. This order is why a Japanese client trusts one agent over another."
+  },
+  "quiz": [
+    {
+      "q": "With a Japanese investor, when do you disclose risk?",
+      "opts": [
+        "After the options, so it doesn't scare them",
+        "Before any specific project, always",
+        "Only if they ask",
+        "At the end, as a formality"
+      ],
+      "correct": 1,
+      "explain": "Risk before return, with no exceptions. It is the most important rule for this client."
+    },
+    {
+      "q": "A Japanese client says \"I need to discuss this with my family.\" This means:",
+      "opts": [
+        "They're not serious",
+        "A normal part of how they decide. Respect it",
+        "Try to close before they leave",
+        "Lower the price"
+      ],
+      "correct": 1,
+      "explain": "Family consultation is normal. Respect it and prepare a written summary they can take home."
+    },
+    {
+      "q": "Which kind of project fits a cautious Japanese investor best?",
+      "opts": [
+        "The newest launch with the highest advertised yield",
+        "A beach project with a low entry price",
+        "A completed building by a Japanese developer or with Japanese management",
+        "Whatever has the biggest discount this month"
+      ],
+      "correct": 2,
+      "explain": "A Japanese developer or Japanese management, plus a verified delivery record, are the strongest trust signals for this client."
+    },
+    {
+      "q": "What must follow every meeting with a Japanese investor?",
+      "opts": [
+        "Nothing extra",
+        "A same-day written summary",
+        "A follow-up only if asked",
+        "A discount offer"
+      ],
+      "correct": 1,
+      "explain": "A same-day written summary is required. It is the professionalism this client expects."
+    }
+  ],
+  "reflection": "Write the first 3 sentences you would say to open a meeting with a 55-year-old Japanese investor, building trust before any product is mentioned."
+}

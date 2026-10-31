@@ -1,0 +1,34 @@
+{
+  "id": "d4",
+  "week": "1.7",
+  "title": "\u201cJust use my friend's name\u201d",
+  "short": "\u201cJust use my friend's name\u201d",
+  "review": true,
+  "decision": {
+    "situation": "A client wants land for a villa. Foreigners can't own land in their own name, so he says: \u201cI'll buy it in my Cambodian friend's name. You can arrange that, right?\u201d",
+    "svg": "d-nominee",
+    "steps": [
+      {
+        "prompt": "What do you say?",
+        "options": [
+          {
+            "t": "\u201cSure, lots of people do it.\u201d",
+            "v": "wrong",
+            "result": "Common isn't safe. If the friendship or the friend changes, the client can lose everything, and your name is on it."
+          },
+          {
+            "t": "\u201cI can't arrange that. Let me explain the risk, and the legal options you do have.\u201d",
+            "v": "best",
+            "result": "Clear no, then the legal routes: a licensed trust, or a land-holding company at least 51% Cambodian-owned. Or a strata-title condo in his own name. Always with his own independent lawyer."
+          },
+          {
+            "t": "\u201cThat's between you and your friend.\u201d",
+            "v": "risky",
+            "result": "Stepping back isn't advice. The client still needs to hear the risk from you."
+          }
+        ]
+      }
+    ],
+    "principle": "A professional agent never arranges a nominee. Explain the risk, then the legal routes."
+  }
+}

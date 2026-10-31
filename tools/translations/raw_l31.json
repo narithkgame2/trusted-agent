@@ -1,0 +1,119 @@
+{
+  "Know where good leads come from": [
+    "L31.obj[0]"
+  ],
+  "Reply to a new lead within the hour, the professional way": [
+    "L31.obj[1]"
+  ],
+  "Turn a first message into a short qualifying call": [
+    "L31.obj[2]"
+  ],
+  "Where leads come from": [
+    "L31.s[0].label"
+  ],
+  "Good leads come from trust, not volume": [
+    "L31.s[0].heading"
+  ],
+  "Portals, referrals, your content and walk-ins. Referrals convert best, because trust comes with them.": [
+    "L31.s[0].short"
+  ],
+  "Portals like Realestate.com.kh, referrals from happy clients, your own content and walk-ins all bring leads. Referrals usually convert best, because trust arrives with them. Write down where every lead comes from, so you know where your time pays off.": [
+    "L31.s[0].body"
+  ],
+  "Ask for referrals at the right moment": [
+    "L31.s[0].r[0].title"
+  ],
+  "Ask once, after a good outcome, not before. A happy client at handover is the best moment.": [
+    "L31.s[0].r[0].detail"
+  ],
+  "After a good result, ask: \"Who else do you know who should hear this?\"": [
+    "L31.s[0].r[0].action"
+  ],
+  "The first reply": [
+    "L31.s[1].label"
+  ],
+  "Reply within the hour, with one useful thing": [
+    "L31.s[1].heading"
+  ],
+  "Reply within the hour. Answer what they asked, then ask one question.": [
+    "L31.s[1].short"
+  ],
+  "Speed matters more than polish. A lead that waits a day usually talks to another agent. Reply within the hour: thank them, answer what they asked, and ask one question that starts qualifying.": [
+    "L31.s[1].body"
+  ],
+  "Answer the question they asked": [
+    "L31.s[1].r[0].title"
+  ],
+  "Give the number or fact they asked for, clearly. Then ask one question.": [
+    "L31.s[1].r[0].detail"
+  ],
+  "One answer, one question. Nothing else.": [
+    "L31.s[1].r[0].action"
+  ],
+  "Move to a short call": [
+    "L31.s[1].r[1].title"
+  ],
+  "Messages are slow for qualifying. A ten-minute call does what twenty messages cannot.": [
+    "L31.s[1].r[1].detail"
+  ],
+  "Offer two call times.": [
+    "L31.s[1].r[1].action"
+  ],
+  "Respect their data": [
+    "L31.s[2].label"
+  ],
+  "Protect the client's details, and your name": [
+    "L31.s[2].heading"
+  ],
+  "Never share or sell a client's details. Ask before you add anyone to a list.": [
+    "L31.s[2].short"
+  ],
+  "Clients trust you with their phone number, budget and plans. Never share or sell them, and never add anyone to a mass message list without asking first.": [
+    "L31.s[2].body"
+  ],
+  "Ask before sending updates": [
+    "L31.s[2].r[0].title"
+  ],
+  "Updates are welcome only when the client agreed to receive them.": [
+    "L31.s[2].r[0].detail"
+  ],
+  "Ask: \"May I send you a market update once a month?\"": [
+    "L31.s[2].r[0].action"
+  ],
+  "Which lead source usually converts best?": [
+    "L31.quiz[0].prompt"
+  ],
+  "Trust arrives with a referral. That is why it converts best.": [
+    "L31.quiz[0].why"
+  ],
+  "A lead messages at 9 in the morning. When should you reply?": [
+    "L31.quiz[1].prompt"
+  ],
+  "Speed wins. A lead that waits a day usually talks to another agent.": [
+    "L31.quiz[1].why"
+  ],
+  "What should a first reply contain?": [
+    "L31.quiz[2].prompt"
+  ],
+  "One useful answer and one question shows you listen.": [
+    "L31.quiz[2].why"
+  ],
+  "A colleague offers you a list of 5,000 phone numbers. What do you do?": [
+    "L31.quiz[3].prompt"
+  ],
+  "Unrequested mass messages damage your name and can break privacy rules.": [
+    "L31.quiz[3].why"
+  ],
+  "Where did your last five leads come from, and which source deserves more of your time?": [
+    "L31.reflection"
+  ],
+  "A new lead asks about a listing": [
+    "L31.rp.scenario"
+  ],
+  "Did the agent answer first, then ask one question, and move to a call without pressure?": [
+    "L31.rp.note"
+  ],
+  "Fast, useful, and one question at a time. That is how a message becomes a client.": [
+    "L31.rp.debrief"
+  ]
+}

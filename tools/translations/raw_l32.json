@@ -1,0 +1,137 @@
+{
+  "Check the seller and the title before you list": [
+    "L32.obj[0]"
+  ],
+  "Price a listing with evidence, not hope": [
+    "L32.obj[1]"
+  ],
+  "Agree clear terms with the seller in writing": [
+    "L32.obj[2]"
+  ],
+  "Check before you list": [
+    "L32.s[0].label"
+  ],
+  "No title check, no listing": [
+    "L32.s[0].heading"
+  ],
+  "See the original title, match the seller's ID, and ask about loans. Then list.": [
+    "L32.s[0].short"
+  ],
+  "Before you list a property, see the original title, check that the seller's ID matches the name on it, and ask whether a bank holds the title for a loan. Listing a property the seller can't legally sell harms every buyer who sees it.": [
+    "L32.s[0].body"
+  ],
+  "The seller must be the owner": [
+    "L32.s[0].r[0].title"
+  ],
+  "If someone sells \"for a relative\", ask for a legal power of attorney, and have a lawyer check it.": [
+    "L32.s[0].r[0].detail"
+  ],
+  "No owner and no power of attorney: no listing.": [
+    "L32.s[0].r[0].action"
+  ],
+  "See the original title": [
+    "L32.s[0].f[0].title"
+  ],
+  "Not a photo, not a copy": [
+    "L32.s[0].f[0].sub"
+  ],
+  "Match the ID": [
+    "L32.s[0].f[1].title"
+  ],
+  "The seller's ID matches the name on the title": [
+    "L32.s[0].f[1].sub"
+  ],
+  "Ask about loans": [
+    "L32.s[0].f[2].title"
+  ],
+  "Does a bank hold the title?": [
+    "L32.s[0].f[2].sub"
+  ],
+  "Check the building": [
+    "L32.s[0].f[3].title"
+  ],
+  "Title type, foreign quota, management fees": [
+    "L32.s[0].f[3].sub"
+  ],
+  "Pricing with evidence": [
+    "L32.s[1].label"
+  ],
+  "Price from real sales, not from hope": [
+    "L32.s[1].heading"
+  ],
+  "Show recent prices per square meter nearby. Agree a price that will actually sell.": [
+    "L32.s[1].short"
+  ],
+  "Sellers often want the highest number they have heard. Show recent prices per square meter for similar units in the same building or area, and agree a price that will actually sell.": [
+    "L32.s[1].body"
+  ],
+  "Bring three comparables": [
+    "L32.s[1].r[0].title"
+  ],
+  "Three recent sales or listings in the same building or street, per square meter.": [
+    "L32.s[1].r[0].detail"
+  ],
+  "Bring a one-page price sheet to the meeting.": [
+    "L32.s[1].r[0].action"
+  ],
+  "Terms in writing": [
+    "L32.s[2].label"
+  ],
+  "Agree the terms before the first viewing": [
+    "L32.s[2].heading"
+  ],
+  "Price, commission, exclusive or not, and for how long. In writing, before any viewing.": [
+    "L32.s[2].short"
+  ],
+  "Write down the asking price, your commission and who pays it, whether the listing is exclusive, and for how long. Clear terms prevent arguments at the worst moment: when a buyer appears.": [
+    "L32.s[2].body"
+  ],
+  "Asking price, and the lowest price the seller accepts": [
+    "L32.s[2].box[0]"
+  ],
+  "Your commission, and who pays it (usually the seller)": [
+    "L32.s[2].box[1]"
+  ],
+  "Exclusive or open, and for how long": [
+    "L32.s[2].box[2]"
+  ],
+  "Who holds the keys and arranges viewings": [
+    "L32.s[2].box[3]"
+  ],
+  "Before listing a condo, what must you see?": [
+    "L32.quiz[0].prompt"
+  ],
+  "The original title, and an ID that matches it. Photos and copies can be faked.": [
+    "L32.quiz[0].why"
+  ],
+  "A man wants to sell his sister's unit for her. What do you need?": [
+    "L32.quiz[1].prompt"
+  ],
+  "Only the owner, or someone with a valid power of attorney, can sell.": [
+    "L32.quiz[1].why"
+  ],
+  "How do you agree a price with a seller?": [
+    "L32.quiz[2].prompt"
+  ],
+  "Evidence sets a price that sells, and keeps your name clean.": [
+    "L32.quiz[2].why"
+  ],
+  "Why put the listing terms in writing?": [
+    "L32.quiz[3].prompt"
+  ],
+  "Written terms protect the seller, the buyer and you.": [
+    "L32.quiz[3].why"
+  ],
+  "Think of a seller you met. What evidence would you bring to agree a realistic price?": [
+    "L32.reflection"
+  ],
+  "A seller wants a price the market won't pay": [
+    "L32.rp.scenario"
+  ],
+  "Did the agent use evidence instead of opinion, and stay calm?": [
+    "L32.rp.note"
+  ],
+  "Numbers move a seller. Opinions start an argument.": [
+    "L32.rp.debrief"
+  ]
+}

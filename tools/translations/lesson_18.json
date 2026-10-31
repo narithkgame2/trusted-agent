@@ -1,0 +1,210 @@
+{
+  "id": 8,
+  "week": 2,
+  "title": "The advisory conversation flow",
+  "short": "Advisory Flow",
+  "objectives": [
+    "Know the 5-stage advisory conversation",
+    "Know what to say at each stage, and what never to say",
+    "Move through the stages naturally, without sounding scripted"
+  ],
+  "sections": [
+    {
+      "label": "The framework",
+      "heading": "Five stages, every client, every time",
+      "body": "Every professional conversation follows the same five stages. The content changes. The order never does. Risks come before options: that order is what sets a professional apart.",
+      "flow": [
+        {
+          "title": "Open",
+          "sub": "Build comfort, no selling"
+        },
+        {
+          "title": "Qualify",
+          "sub": "Goal, timeline, budget, risk"
+        },
+        {
+          "title": "Risks",
+          "sub": "Name every relevant risk clearly"
+        },
+        {
+          "title": "Match",
+          "sub": "Show 2 or 3 options, with reasons"
+        },
+        {
+          "title": "Next step",
+          "sub": "One clear action, no pressure"
+        }
+      ],
+      "short": "Five stages, always in this order. Risks come before options.",
+      "photo": {
+        "src": "img/learn-18-0.jpg",
+        "alt": "Five stages, every client, every time"
+      }
+    },
+    {
+      "label": "Each stage",
+      "heading": "Know the goal of each stage before you enter it",
+      "body": "Each stage has one job. Doing two at once, like selling while you open, breaks the whole flow.",
+      "rules": [
+        {
+          "title": "Open",
+          "detail": "Welcome the client and build comfort. Sell nothing yet. Goal: the client feels relaxed and free to talk.",
+          "action": "If you mention a project in the first 2 minutes, stop and go back to listening."
+        },
+        {
+          "title": "Qualify",
+          "detail": "Ask about goal, timeline, budget and risk tolerance. No project talk yet. Goal: you understand the client better than they expected.",
+          "action": "Don't move on until you can sum up the client's goal in one sentence."
+        },
+        {
+          "title": "Risks",
+          "detail": "Before any option, name the real risks: how fast they could sell, realistic net yield, the developer's record, and Capital Gains Tax (CGT). Goal: the client feels informed, not sold to.",
+          "action": "Say the risks before the client asks. Don't wait to be questioned."
+        },
+        {
+          "title": "Match",
+          "detail": "Show 2 or 3 options only, each with a clear reason. Never show everything. Goal: you are a filter, not a catalog.",
+          "action": "For each project, say exactly why it fits. Never just \"this is a good one.\""
+        },
+        {
+          "title": "Next step",
+          "detail": "Propose one clear action: a site visit, a contract review, a meeting with a specialist. Never end a meeting without one.",
+          "action": "Suggest exactly one next step, not a list."
+        }
+      ],
+      "short": "Each stage has one job. Doing two at once breaks the flow.",
+      "photo": {
+        "src": "img/learn-18-1.jpg",
+        "alt": "Know the goal of each stage before you enter it"
+      }
+    },
+    {
+      "label": "Language",
+      "heading": "What professional agents say, and never say",
+      "body": "The words you choose matter as much as the order.",
+      "table": {
+        "headers": [
+          "Instead of\u2026",
+          "Say\u2026"
+        ],
+        "rows": [
+          [
+            "\"Guaranteed returns\"",
+            "\"Based on current data, net yield is 5 to 7%\""
+          ],
+          [
+            "\"You should buy now\"",
+            "\"Given your timeline, this window may matter\""
+          ],
+          [
+            "\"Only 2 units left\"",
+            "Never use scarcity tactics"
+          ],
+          [
+            "\"This will definitely go up\"",
+            "\"Past data shows this. The future isn't guaranteed\""
+          ],
+          [
+            "\"Don't worry about CGT\"",
+            "\"CGT applies. Here's what it means for you\""
+          ]
+        ]
+      },
+      "before": {
+        "text": "Returns here are guaranteed. Only two units left, so you should buy now."
+      },
+      "now": {
+        "text": "Based on current data, net yield is 5 to 7%. Here are the risks before we look at options."
+      },
+      "pairWhy": "Guarantees and scarcity are sales tactics. A range, the data and the risks are what an advisor offers.",
+      "short": "The words you choose matter as much as the order.",
+      "photo": {
+        "src": "img/learn-18-2.jpg",
+        "alt": "What professional agents say, and never say"
+      }
+    }
+  ],
+  "roleplay": {
+    "scenario": "All five stages in one conversation",
+    "instructions": "Move through the stages naturally. The client should never feel processed.",
+    "turns": [
+      {
+        "client": [],
+        "agent": "Thanks for coming in *today*. \u2027\u2027\u2027 How did you first hear about *us*?"
+      },
+      {
+        "client": [
+          "Through Realestate.com.kh. I've been watching for a few months."
+        ],
+        "agent": "*Great*. \u2027\u2027\u2027 What's behind the *timing*? \u2027\u2027\u2027 *Income*, \u2027\u2027\u2027 a place to *live*, \u2027\u2027\u2027 or *both*?"
+      },
+      {
+        "client": [
+          "Investment. I want passive income."
+        ],
+        "agent": "Understood. \u2027\u2027\u2027 What's your *timeline*, \u2027\u2027\u2027 and roughly what *budget*?"
+      },
+      {
+        "client": [
+          "One hundred and fifty to two hundred thousand. Within three months, ideally."
+        ],
+        "agent": "That's *workable*. \u2027\u2027\u2027 Before I show you *options*, \u2027\u2027\u2027 I want to be clear about the *risks*. \u2027\u2027\u2027 Selling here is *slower* than in Singapore. \u2027\u2027\u2027 *Net* yield is lower than the advertised *gross*. \u2027\u2027\u2027 And *Capital Gains Tax* \u2027\u2027\u2027 applies when you *sell*."
+      },
+      {
+        "client": [
+          "I'd rather know that up front."
+        ],
+        "agent": "*Good*. \u2027\u2027\u2027 Then let me show you the *two* options I think fit *best*, \u2027\u2027\u2027 and *why*. \u2198"
+      }
+    ],
+    "note": "Did the risks come before any project was shown? That is the professional order.",
+    "debrief": "Risks before options is the biggest difference between a professional agent and everyone else. Master this order."
+  },
+  "quiz": [
+    {
+      "q": "When do you disclose risks in the advisory flow?",
+      "opts": [
+        "At the end, once the client is interested",
+        "Before you show any project options",
+        "Only if the client asks",
+        "After the site visit"
+      ],
+      "correct": 1,
+      "explain": "Risks come before options. Always. It is what sets a professional apart."
+    },
+    {
+      "q": "How many options do you show at the Match stage?",
+      "opts": [
+        "As many as possible",
+        "Just 1",
+        "2 or 3, each with a clear reason",
+        "5, one per client type"
+      ],
+      "correct": 2,
+      "explain": "A long list says you don't understand the client. A short list with reasons says you do."
+    },
+    {
+      "q": "What replaces \"only 2 units left\"?",
+      "opts": [
+        "\"There's high demand for this building\"",
+        "Nothing. A professional never uses scarcity tactics",
+        "\"I'd decide soon\"",
+        "\"The developer says stock is limited\""
+      ],
+      "correct": 1,
+      "explain": "There is no acceptable version. The tactic itself is the problem."
+    },
+    {
+      "q": "What is the goal of the Open stage?",
+      "opts": [
+        "Get the budget fast",
+        "Build comfort, with no selling",
+        "Show the strongest project",
+        "Confirm contact details"
+      ],
+      "correct": 1,
+      "explain": "Open is about comfort. Rushing into projects or budget breaks the flow."
+    }
+  ],
+  "reflection": "Which of the five stages comes most naturally to you, and which will you need to practice most?"
+}

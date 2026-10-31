@@ -1,0 +1,84 @@
+{
+  "id": "p5",
+  "week": "1.5",
+  "title": "Sound certain",
+  "short": "Sound certain",
+  "objectives": [
+    "Remove the weak words",
+    "End with a falling pitch",
+    "Recommend clearly"
+  ],
+  "sections": [
+    {
+      "label": "Weak words",
+      "heading": "Cut the words that take your authority away",
+      "body": "I think, maybe, just, sort of: each one asks the client to doubt you. Clients come to an advisor for clear advice. Say your recommendation straight, and let your pitch fall at the end, like setting something down on a table.",
+      "before": {
+        "label": "Most agents",
+        "text": "I just think maybe the BKK1 condo could sort of be a good option for you?"
+      },
+      "now": {
+        "label": "A professional agent",
+        "text": "I recommend the BKK1 condo. It fits your goal: fully managed income."
+      },
+      "rules": [
+        {
+          "title": "Certain, not pushy",
+          "detail": "Being certain is not the same as persuading. You can recommend clearly and still say \u201cdon't buy\u201d when it doesn't fit.",
+          "action": "In your next meeting, count how many times you say \u201cI think\u201d or \u201cjust\u201d."
+        }
+      ],
+      "short": "Drop \u201cI think\u201d, \u201cmaybe\u201d and \u201cjust\u201d. Say your recommendation straight, and let your voice fall at the end.",
+      "photo": {
+        "src": "img/learn-8-0.jpg",
+        "alt": "Cut the words that take your authority away"
+      }
+    }
+  ],
+  "roleplay": {
+    "scenario": "Making a recommendation",
+    "instructions": "Practice with a colleague: one plays the client, then switch.",
+    "turns": [
+      {
+        "client": [
+          "So which one would you choose?"
+        ],
+        "agent": "I *recommend* the BKK1 condo. \u2198 \u2027\u2027\u2027 It fits your goal: \u2027\u2027\u2027 fully *managed* income. \u2198"
+      },
+      {
+        "client": [
+          "Are you sure?"
+        ],
+        "agent": "*Yes*. \u2027\u2027\u2027 And if it stops fitting your goals, \u2027\u2027\u2027 I'll *tell* you. \u2198"
+      }
+    ],
+    "note": "Did your voice fall at the end of the recommendation?",
+    "debrief": "Certain and honest. That's what clients pay an advisor for."
+  },
+  "quiz": [
+    {
+      "type": "weak",
+      "prompt": "Tap the weak words",
+      "text": "I just think maybe this could sort of work for you.",
+      "answer": [
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "why": "Remove them and the same advice sounds twice as strong."
+    },
+    {
+      "q": "How should your voice end a recommendation?",
+      "opts": [
+        "Rising, to sound open",
+        "Falling, like setting something down",
+        "Fading, to sound polite"
+      ],
+      "correct": 1,
+      "explain": "A rising end turns a statement into a question."
+    }
+  ],
+  "reflection": "Write your recommendation for a current client in one sentence, with no weak words."
+}

@@ -28,7 +28,9 @@ text, one idea per card, natural voices, a journey home screen (a tower: each le
   bm_george for `who:"Manager"` turns). `"~/Desktop/Speak Like A Leader/tools/.venv/bin/python" tools/make_voice.py`
   (only changed lines regenerate; `speakable()` reads money/percent/years naturally).
 - `sw.js`: offline copy, caches `ta-*`. Storage: localStorage `trusted-agent-v1`, IndexedDB `trusted-agent`.
-- Icons: `icons/icon-{180,192,512}.png` (a brass house with a check on deep ink).
+- Logo (2026-12-11, owner chose "B"): a brass shield with a white check on deep ink. Source `icons/logo.svg`; app icons
+  `icons/icon-{180,192,512}.png` are rendered from it; the same mark is inline in the top bar (`#topMark`, home screens
+  only) and the computer sidebar (`.nav-logo`).
 
 ## Steps, voice and look (2026-10-02, approved)
 - Steps (`flow`) are taught page by page: card `sec` shows the section and all steps (the coach names each,

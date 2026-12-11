@@ -2838,7 +2838,7 @@ window.AUDIO_FILES = {
 "c-at17-s0-x2": {
 "url": "audio/c-at17-s0-x2.m4a",
 "voice": "af_heart",
-"h": "6b0f813e8109"
+"h": "13de880f01da"
 },
 "c-at17-s0-x3": {
 "url": "audio/c-at17-s0-x3.m4a",
@@ -2883,7 +2883,7 @@ window.AUDIO_FILES = {
 "c-at17-s1-r2": {
 "url": "audio/c-at17-s1-r2.m4a",
 "voice": "af_heart",
-"h": "8859bdd54086"
+"h": "3b629f2866a4"
 },
 "c-at17-s1-r3": {
 "url": "audio/c-at17-s1-r3.m4a",
@@ -3153,7 +3153,7 @@ window.AUDIO_FILES = {
 "c-at18-s1-r1": {
 "url": "audio/c-at18-s1-r1.m4a",
 "voice": "af_heart",
-"h": "41268ccc97de"
+"h": "64a4fee05287"
 },
 "c-at18-s1-r2": {
 "url": "audio/c-at18-s1-r2.m4a",
@@ -3248,12 +3248,12 @@ window.AUDIO_FILES = {
 "at18-t2": {
 "url": "audio/at18-t2.m4a",
 "voice": "am_michael",
-"h": "0970606eed43"
+"h": "0bbc93c5676b"
 },
 "at18-t3-c0": {
 "url": "audio/at18-t3-c0.m4a",
 "voice": "am_fenrir",
-"h": "99efc76a016b"
+"h": "2afc3df84cfb"
 },
 "at18-t3": {
 "url": "audio/at18-t3.m4a",
@@ -5719,6 +5719,26 @@ window.AUDIO_FILES = {
 "url": "audio/c-at27-s2.m4a",
 "voice": "af_heart",
 "h": "24e9172ac9ca"
+},
+"c-at27-s2-x0": {
+"url": "audio/c-at27-s2-x0.m4a",
+"voice": "af_heart",
+"h": "f97f77d53e2f"
+},
+"c-at27-s2-x1": {
+"url": "audio/c-at27-s2-x1.m4a",
+"voice": "af_heart",
+"h": "b895423623f2"
+},
+"c-at27-s2-x2": {
+"url": "audio/c-at27-s2-x2.m4a",
+"voice": "af_heart",
+"h": "8ddaf9a3b857"
+},
+"c-at27-s2-x3": {
+"url": "audio/c-at27-s2-x3.m4a",
+"voice": "af_heart",
+"h": "d4b0ebcc61d4"
 },
 "c-at27-s2-r0": {
 "url": "audio/c-at27-s2-r0.m4a",
@@ -8214,5 +8234,480 @@ window.AUDIO_FILES = {
 "url": "audio/c-at37-intro.m4a",
 "voice": "af_heart",
 "h": "e437bb8920fb"
+},
+"c-at38-intro": {
+"url": "audio/c-at38-intro.m4a",
+"voice": "af_heart",
+"h": "32e6f476a5ea"
+},
+"c-at38-s0": {
+"url": "audio/c-at38-s0.m4a",
+"voice": "af_heart",
+"h": "b782b99d6a6d"
+},
+"c-lesson38-ask": {
+"url": "audio/c-lesson38-ask.m4a",
+"voice": "af_heart",
+"h": "b7bd63059f97"
+},
+"qz38-a": {
+"url": "audio/qz38-a.m4a",
+"voice": "af_heart",
+"h": "e90a6458df45"
+},
+"qz38-b": {
+"url": "audio/qz38-b.m4a",
+"voice": "af_heart",
+"h": "d314fd3a66b8"
+},
+"c-lesson38-p0-note": {
+"url": "audio/c-lesson38-p0-note.m4a",
+"voice": "af_heart",
+"h": "4ae3eaae267b"
+},
+"c-at38-s1": {
+"url": "audio/c-at38-s1.m4a",
+"voice": "af_heart",
+"h": "b665cd237722"
+},
+"c-at38-s1-f0": {
+"url": "audio/c-at38-s1-f0.m4a",
+"voice": "af_heart",
+"h": "ca844cff7ce0"
+},
+"c-at38-s1-f0t": {
+"url": "audio/c-at38-s1-f0t.m4a",
+"voice": "af_heart",
+"h": "afed67567597"
+},
+"c-at38-s1-f1": {
+"url": "audio/c-at38-s1-f1.m4a",
+"voice": "af_heart",
+"h": "4b589d9d09db"
+},
+"c-at38-s1-f1t": {
+"url": "audio/c-at38-s1-f1t.m4a",
+"voice": "af_heart",
+"h": "91244ce84ffa"
+},
+"c-at38-s1-f2": {
+"url": "audio/c-at38-s1-f2.m4a",
+"voice": "af_heart",
+"h": "77a80dd9af14"
+},
+"c-at38-s1-f2t": {
+"url": "audio/c-at38-s1-f2t.m4a",
+"voice": "af_heart",
+"h": "2096f44685f1"
+},
+"c-at38-s1-r0": {
+"url": "audio/c-at38-s1-r0.m4a",
+"voice": "af_heart",
+"h": "98b569812f1a"
+},
+"c-at38-s1-r1": {
+"url": "audio/c-at38-s1-r1.m4a",
+"voice": "af_heart",
+"h": "5078314f2a63"
+},
+"c-at38-s2": {
+"url": "audio/c-at38-s2.m4a",
+"voice": "af_heart",
+"h": "426792d333c2"
+},
+"c-at38-s2-f0": {
+"url": "audio/c-at38-s2-f0.m4a",
+"voice": "af_heart",
+"h": "949c3c926020"
+},
+"c-at38-s2-f0t": {
+"url": "audio/c-at38-s2-f0t.m4a",
+"voice": "af_heart",
+"h": "99bad0d5e7b5"
+},
+"c-at38-s2-f1": {
+"url": "audio/c-at38-s2-f1.m4a",
+"voice": "af_heart",
+"h": "e533c2a6a80a"
+},
+"c-at38-s2-f1t": {
+"url": "audio/c-at38-s2-f1t.m4a",
+"voice": "af_heart",
+"h": "9f658a93b326"
+},
+"c-at38-s2-f2": {
+"url": "audio/c-at38-s2-f2.m4a",
+"voice": "af_heart",
+"h": "39d159d06bdc"
+},
+"c-at38-s2-f2t": {
+"url": "audio/c-at38-s2-f2t.m4a",
+"voice": "af_heart",
+"h": "147d67d8c253"
+},
+"c-at38-s2-x0": {
+"url": "audio/c-at38-s2-x0.m4a",
+"voice": "af_heart",
+"h": "f23ebc42e2df"
+},
+"c-at38-s2-x1": {
+"url": "audio/c-at38-s2-x1.m4a",
+"voice": "af_heart",
+"h": "2302af3beb27"
+},
+"c-at38-s2-x2": {
+"url": "audio/c-at38-s2-x2.m4a",
+"voice": "af_heart",
+"h": "b1c672da41fa"
+},
+"c-at38-s2-x3": {
+"url": "audio/c-at38-s2-x3.m4a",
+"voice": "af_heart",
+"h": "d2ddf94454fb"
+},
+"c-at38-s3": {
+"url": "audio/c-at38-s3.m4a",
+"voice": "af_heart",
+"h": "d86bbff89913"
+},
+"c-at38-s3-x0": {
+"url": "audio/c-at38-s3-x0.m4a",
+"voice": "af_heart",
+"h": "a8ce4b529d6d"
+},
+"c-at38-s3-x1": {
+"url": "audio/c-at38-s3-x1.m4a",
+"voice": "af_heart",
+"h": "73802a14891d"
+},
+"c-at38-s3-x2": {
+"url": "audio/c-at38-s3-x2.m4a",
+"voice": "af_heart",
+"h": "8f6d7cac2dbd"
+},
+"c-at38-s3-x3": {
+"url": "audio/c-at38-s3-x3.m4a",
+"voice": "af_heart",
+"h": "7dedeb7f44f3"
+},
+"c-at38-s3-x4": {
+"url": "audio/c-at38-s3-x4.m4a",
+"voice": "af_heart",
+"h": "8b496a5d3451"
+},
+"c-at38-s3-x5": {
+"url": "audio/c-at38-s3-x5.m4a",
+"voice": "af_heart",
+"h": "48cf6baacaa4"
+},
+"c-at38-s4": {
+"url": "audio/c-at38-s4.m4a",
+"voice": "af_heart",
+"h": "478d676647e5"
+},
+"c-lesson38-p1-ask": {
+"url": "audio/c-lesson38-p1-ask.m4a",
+"voice": "af_heart",
+"h": "4c29bbd61c5e"
+},
+"c-lesson38-p1-note": {
+"url": "audio/c-lesson38-p1-note.m4a",
+"voice": "af_heart",
+"h": "e6dd07ea34a8"
+},
+"c-at38-s4-f0": {
+"url": "audio/c-at38-s4-f0.m4a",
+"voice": "af_heart",
+"h": "72bfca310386"
+},
+"c-at38-s4-f0t": {
+"url": "audio/c-at38-s4-f0t.m4a",
+"voice": "af_heart",
+"h": "d03027307d99"
+},
+"c-at38-s4-f1": {
+"url": "audio/c-at38-s4-f1.m4a",
+"voice": "af_heart",
+"h": "7ce77f232946"
+},
+"c-at38-s4-f1t": {
+"url": "audio/c-at38-s4-f1t.m4a",
+"voice": "af_heart",
+"h": "a6db0ff94736"
+},
+"c-at38-s4-f2": {
+"url": "audio/c-at38-s4-f2.m4a",
+"voice": "af_heart",
+"h": "aa288a57adce"
+},
+"c-at38-s4-f2t": {
+"url": "audio/c-at38-s4-f2t.m4a",
+"voice": "af_heart",
+"h": "f90d3103a8fa"
+},
+"c-at38-s5": {
+"url": "audio/c-at38-s5.m4a",
+"voice": "af_heart",
+"h": "e739d498b0d5"
+},
+"c-at38-s5-x0": {
+"url": "audio/c-at38-s5-x0.m4a",
+"voice": "af_heart",
+"h": "8cb648b0a53d"
+},
+"c-at38-s5-x1": {
+"url": "audio/c-at38-s5-x1.m4a",
+"voice": "af_heart",
+"h": "b895423623f2"
+},
+"c-at38-s5-x2": {
+"url": "audio/c-at38-s5-x2.m4a",
+"voice": "af_heart",
+"h": "8ddaf9a3b857"
+},
+"c-at38-s5-x3": {
+"url": "audio/c-at38-s5-x3.m4a",
+"voice": "af_heart",
+"h": "d4b0ebcc61d4"
+},
+"c-at38-s5-r0": {
+"url": "audio/c-at38-s5-r0.m4a",
+"voice": "af_heart",
+"h": "55d1571f1a84"
+},
+"c-at38-s5-r1": {
+"url": "audio/c-at38-s5-r1.m4a",
+"voice": "af_heart",
+"h": "cf62269121cd"
+},
+"c-at38-rp": {
+"url": "audio/c-at38-rp.m4a",
+"voice": "af_heart",
+"h": "1027346572e8"
+},
+"at38-t0": {
+"url": "audio/at38-t0.m4a",
+"voice": "am_michael",
+"h": "f9b0634f80c8"
+},
+"at38-t1-c0": {
+"url": "audio/at38-t1-c0.m4a",
+"voice": "am_fenrir",
+"h": "bf94e98451dd"
+},
+"at38-t1": {
+"url": "audio/at38-t1.m4a",
+"voice": "am_michael",
+"h": "68d6fe7e52cf"
+},
+"at38-t2-c0": {
+"url": "audio/at38-t2-c0.m4a",
+"voice": "am_fenrir",
+"h": "f8af2ab4d05a"
+},
+"at38-t2": {
+"url": "audio/at38-t2.m4a",
+"voice": "am_michael",
+"h": "63b4d850a188"
+},
+"at38-t3-c0": {
+"url": "audio/at38-t3-c0.m4a",
+"voice": "am_fenrir",
+"h": "c6827193a4d3"
+},
+"at38-t3": {
+"url": "audio/at38-t3.m4a",
+"voice": "am_michael",
+"h": "3276c03f18ea"
+},
+"c-at38-db": {
+"url": "audio/c-at38-db.m4a",
+"voice": "af_heart",
+"h": "412c25573807"
+},
+"c-lesson38-q0": {
+"url": "audio/c-lesson38-q0.m4a",
+"voice": "af_heart",
+"h": "b01248b39df9"
+},
+"c-lesson38-q0-why": {
+"url": "audio/c-lesson38-q0-why.m4a",
+"voice": "af_heart",
+"h": "ccef4af7e7d7"
+},
+"qz38-0-o0": {
+"url": "audio/qz38-0-o0.m4a",
+"voice": "af_heart",
+"h": "8a947f1a29d1"
+},
+"qz38-0-o1": {
+"url": "audio/qz38-0-o1.m4a",
+"voice": "af_heart",
+"h": "8b21fc7abf18"
+},
+"qz38-0-o2": {
+"url": "audio/qz38-0-o2.m4a",
+"voice": "af_heart",
+"h": "a521078133f2"
+},
+"qz38-0-o3": {
+"url": "audio/qz38-0-o3.m4a",
+"voice": "af_heart",
+"h": "f39d255e14d8"
+},
+"c-lesson38-q1": {
+"url": "audio/c-lesson38-q1.m4a",
+"voice": "af_heart",
+"h": "900ff523ebe5"
+},
+"c-lesson38-q1-why": {
+"url": "audio/c-lesson38-q1-why.m4a",
+"voice": "af_heart",
+"h": "f290d9986e47"
+},
+"qz38-1-o0": {
+"url": "audio/qz38-1-o0.m4a",
+"voice": "af_heart",
+"h": "68600319e992"
+},
+"qz38-1-o1": {
+"url": "audio/qz38-1-o1.m4a",
+"voice": "af_heart",
+"h": "5b0ea9996d7d"
+},
+"qz38-1-o2": {
+"url": "audio/qz38-1-o2.m4a",
+"voice": "af_heart",
+"h": "1431273560b4"
+},
+"qz38-1-o3": {
+"url": "audio/qz38-1-o3.m4a",
+"voice": "af_heart",
+"h": "3e85a2b8574b"
+},
+"c-lesson38-q2": {
+"url": "audio/c-lesson38-q2.m4a",
+"voice": "af_heart",
+"h": "0dfb73313f90"
+},
+"c-lesson38-q2-why": {
+"url": "audio/c-lesson38-q2-why.m4a",
+"voice": "af_heart",
+"h": "04b83abb3a51"
+},
+"qz38-2-o0": {
+"url": "audio/qz38-2-o0.m4a",
+"voice": "af_heart",
+"h": "6bf53b5957c5"
+},
+"qz38-2-o1": {
+"url": "audio/qz38-2-o1.m4a",
+"voice": "af_heart",
+"h": "d66a157dcfff"
+},
+"qz38-2-o2": {
+"url": "audio/qz38-2-o2.m4a",
+"voice": "af_heart",
+"h": "00c04b4d33c7"
+},
+"qz38-2-o3": {
+"url": "audio/qz38-2-o3.m4a",
+"voice": "af_heart",
+"h": "cca151f0d70c"
+},
+"c-lesson38-q3": {
+"url": "audio/c-lesson38-q3.m4a",
+"voice": "af_heart",
+"h": "cfaddc818160"
+},
+"c-lesson38-q3-why": {
+"url": "audio/c-lesson38-q3-why.m4a",
+"voice": "af_heart",
+"h": "994d1db971f8"
+},
+"qz38-3-o0": {
+"url": "audio/qz38-3-o0.m4a",
+"voice": "af_heart",
+"h": "69ab460d02ec"
+},
+"qz38-3-o1": {
+"url": "audio/qz38-3-o1.m4a",
+"voice": "af_heart",
+"h": "2596dac8bc39"
+},
+"qz38-3-o2": {
+"url": "audio/qz38-3-o2.m4a",
+"voice": "af_heart",
+"h": "aca914c8949d"
+},
+"qz38-3-o3": {
+"url": "audio/qz38-3-o3.m4a",
+"voice": "af_heart",
+"h": "f709925abc8e"
+},
+"c-lesson38-q4": {
+"url": "audio/c-lesson38-q4.m4a",
+"voice": "af_heart",
+"h": "f66469000f78"
+},
+"c-lesson38-q4-why": {
+"url": "audio/c-lesson38-q4-why.m4a",
+"voice": "af_heart",
+"h": "206ff959d6be"
+},
+"qz38-4-o0": {
+"url": "audio/qz38-4-o0.m4a",
+"voice": "af_heart",
+"h": "deeb5034a3bd"
+},
+"qz38-4-o1": {
+"url": "audio/qz38-4-o1.m4a",
+"voice": "af_heart",
+"h": "cf62a699bd3d"
+},
+"qz38-4-o2": {
+"url": "audio/qz38-4-o2.m4a",
+"voice": "af_heart",
+"h": "fad0c851a5fe"
+},
+"qz38-4-o3": {
+"url": "audio/qz38-4-o3.m4a",
+"voice": "af_heart",
+"h": "1bf833a771e3"
+},
+"c-at38-rf": {
+"url": "audio/c-at38-rf.m4a",
+"voice": "af_heart",
+"h": "f97f6033a17b"
+},
+"c-at39-intro": {
+"url": "audio/c-at39-intro.m4a",
+"voice": "af_heart",
+"h": "d71e442f62d5"
+},
+"c-dc39-s0": {
+"url": "audio/c-dc39-s0.m4a",
+"voice": "af_heart",
+"h": "6f94c8b711eb"
+},
+"c-dc39-s0-o0": {
+"url": "audio/c-dc39-s0-o0.m4a",
+"voice": "af_heart",
+"h": "8ed23c18a38e"
+},
+"c-dc39-s0-o1": {
+"url": "audio/c-dc39-s0-o1.m4a",
+"voice": "af_heart",
+"h": "e4cdafc24e1d"
+},
+"c-dc39-s0-o2": {
+"url": "audio/c-dc39-s0-o2.m4a",
+"voice": "af_heart",
+"h": "75763da2269b"
+},
+"c-dc39-pr": {
+"url": "audio/c-dc39-pr.m4a",
+"voice": "af_heart",
+"h": "2bcde4d5674f"
 }
 };

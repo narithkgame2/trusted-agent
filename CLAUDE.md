@@ -65,9 +65,17 @@ text, one idea per card, natural voices, a journey home screen (a tower: each le
   scene library) and `short` (1 to 2 sentences shown on screen); the coach still reads the full `body`.
 - Level 7 "Growing Your Business" (week "3.5"): lessons 21 to 26 (leads, listings, rentals, closing, personal brand, fraud and
   AML red flags), appended at the END of `lessons` so saved progress (by lesson index) never shifts. RANKS 8, CAMPS 7, ALTS 8.
-- Final assessment (`assessment:true`, last lesson): `examCards` draws 15 choice questions from 15 random lessons
+- Final assessment (`assessment:true`, the last step of the tower; found by its flag, not by its index): `examCards` draws 15 choice questions from 15 random lessons
   (cards carry `si`, the source lesson, so the quiz voice clips still match); PASS 12. Pass = done + `state.cert`
   {name,date,score,total} + certificate card (`certHTML`), saved as a PNG via the share sheet or download (`certSave`).
+- "Answer first, then one easy question" (2026-12-11, built by Claude, owner's approval pending): the expert-led
+  consultative selling method, made neutral. Lesson index 38 (week 2, `pos: 18.5`, so `units()` shows it right after
+  "The advisory conversation flow") and tough call index 39 ("The owner might take $210,000", id `d7`, week "1.7", picture
+  `scene-d-offer`). `pos` is an optional sort key inside a level; lessons without it keep their index order. The same
+  change made lessons 18 and 19 offer a real price range before asking the budget ($105,000 one bedroom, 2026 guide) and
+  gave lesson 28 a "Before you press send" check. Script: `tools/add_answer_first.py` (one-off, refuses to run twice).
+  Pictures `img/learn-38-*.jpg` are HTML scenes over the Gemini cast with crisp bubbles, rendered in headless Chrome.
+  Outside material (agency skills, ChatGPT frameworks) gives ideas only: never its branding, project names or real cases.
 - Khmer draft (hidden: the switch shows only with `?km` in the URL; to be redone with Gemini): Settings → Language (`state.lang`). `KM` maps exact English strings to Khmer; `kmWatch` swaps text on screen
   (MutationObserver). So far: interface, level and lesson titles, lesson 1. Voice stays English. Needs a native reviewer.
 - The voice never reads markup: `flowing()` in make_voice.py turns pause dots into commas/full stops so each line is one

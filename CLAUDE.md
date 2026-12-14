@@ -87,6 +87,10 @@ text, one idea per card, natural voices, a journey home screen (a tower: each le
   lesson index 44 (Growing Your Business, `pos: 31.5`) with tough call 45 ("Please stop messaging me", `d10`, `scene-d-stop`).
   Round story prices only. Script `tools/add_resale_quiet.py` (one-off); pictures `tools/pics/make_resale_quiet_pics.py`.
   Roleplay turns may name the speaker (`who`); Sophea and Anna use a woman's voice (`CLIENT_F`, af_sarah) in make_voice.py.
+- Rule card pictures (style A, approved 2026-12-11; Foundation built 2026-12-14): a rule may have `photo` {src, alt},
+  shown under its title in English lessons only (the words in the picture are English). `img/rule-<lesson>-<section>-<rule>.jpg`,
+  made by `tools/pics/make_rule_pics.py` (a cast scene from art/ with a bubble or label taken from the rule itself). Done:
+  Foundation, 19 rules in lessons 0 to 3 and 42. Other levels next, one level at a time, each previewed first.
 - Feedback (2026-12-14): "Was this part helpful?" on Part done (`fbHTML`, English lessons only). One answer per part
   (`state.fb`), optional comment after "Not really". Answers wait in `state.fbQ` and go to the owner's Google Form
   (`FEEDBACK` = form id + entry ids; empty = kept on the device) by a no-cors POST; retried at start and when back online.

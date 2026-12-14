@@ -82,6 +82,11 @@ text, one idea per card, natural voices, a journey home screen (a tower: each le
   private limit $220,000 (story only, not market figures). Script `tools/add_buyer_seller.py` (one-off); pictures
   `tools/pics/make_buyer_seller_pics.py` (HTML scenes over the Gemini cast). Each before/now card in a lesson has its own
   clips: `qz{i}-a/b` for the first, `qz{i}-p{k}-a/b` for the next (before, every pair in a lesson shared one clip).
+- "New projects or resale?" and "Winning back quiet clients" (2026-12-14, built by Claude from the owner's approved drafts):
+  lesson index 42 (Foundation, `pos: 2.5`) with tough call 43 ("It's cheaper, so it's safer", `d9`, picture `scene-d-cheap`), and
+  lesson index 44 (Growing Your Business, `pos: 31.5`) with tough call 45 ("Please stop messaging me", `d10`, `scene-d-stop`).
+  Round story prices only. Script `tools/add_resale_quiet.py` (one-off); pictures `tools/pics/make_resale_quiet_pics.py`.
+  Roleplay turns may name the speaker (`who`); Sophea and Anna use a woman's voice (`CLIENT_F`, af_sarah) in make_voice.py.
 - Feedback (2026-12-14): "Was this part helpful?" on Part done (`fbHTML`, English lessons only). One answer per part
   (`state.fb`), optional comment after "Not really". Answers wait in `state.fbQ` and go to the owner's Google Form
   (`FEEDBACK` = form id + entry ids; empty = kept on the device) by a no-cors POST; retried at start and when back online.

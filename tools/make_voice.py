@@ -17,6 +17,7 @@ sys.path.insert(0, os.path.join(SLA_DIR, "tools"))
 import make_voice as mv   # Kokoro engine, pauses, loudness and the 150 ms lead-in
 
 YOU, COACH, CLIENT, MANAGER = ("am_michael", 0.92), ("af_heart", 1.0), ("am_fenrir", 1.0), ("bm_george", 1.0)   # MANAGER: the manager in review roleplays
+CLIENT_F = ("af_sarah", 1.0)   # a woman client in roleplays (who: Sophea or Anna)
 
 # ---- say numbers the way people do: "$1,000" is "one thousand dollars", not "dollar one thousand" ----
 _ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
@@ -158,7 +159,7 @@ def jobs():
         how = rp.get("context") or ("Hear the model line, then say it yourself." if not w else f"You're the agent. Hear {w.get('who') or 'the client'}, hear the model answer, then say it yourself.")
         add(f"c-at{i}-rp", COACH, dot(rp["scenario"]) + " " + how)
         for j, tn in enumerate(rp["turns"]):
-            for m, c in enumerate(tn["client"]): add(f"at{i}-t{j}-c{m}", MANAGER if tn.get("who") == "Manager" else CLIENT, c)
+            for m, c in enumerate(tn["client"]): add(f"at{i}-t{j}-c{m}", MANAGER if tn.get("who") == "Manager" else CLIENT_F if tn.get("who") in ("Sophea", "Anna") else CLIENT, c)
             add(f"at{i}-t{j}", YOU, tn["agent"])
         add(f"c-at{i}-db", COACH, dot(rp["note"]) + " " + rp["debrief"])
         for k, q in enumerate(l["quiz"]):

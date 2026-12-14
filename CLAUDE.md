@@ -76,6 +76,12 @@ text, one idea per card, natural voices, a journey home screen (a tower: each le
   gave lesson 28 a "Before you press send" check. Script: `tools/add_answer_first.py` (one-off, refuses to run twice).
   Pictures `img/learn-38-*.jpg` are HTML scenes over the Gemini cast with crisp bubbles, rendered in headless Chrome.
   Outside material (agency skills, ChatGPT frameworks) gives ideas only: never its branding, project names or real cases.
+- "Between buyer and seller" (2026-12-14, built by Claude from the owner's approved draft): lesson index 40 (week 2,
+  `pos: 18.6`, right after "Answer first") and tough call index 41 ("The owner would accept less", id `d8`, week "1.7", picture
+  `scene-d-private`). Story prices are round numbers the owner chose: asking $250,000, offer $200,000, written reply $230,000,
+  private limit $220,000 (story only, not market figures). Script `tools/add_buyer_seller.py` (one-off); pictures
+  `tools/pics/make_buyer_seller_pics.py` (HTML scenes over the Gemini cast). Each before/now card in a lesson has its own
+  clips: `qz{i}-a/b` for the first, `qz{i}-p{k}-a/b` for the next (before, every pair in a lesson shared one clip).
 - Khmer draft (hidden: the switch shows only with `?km` in the URL; to be redone with Gemini): Settings → Language (`state.lang`). `KM` maps exact English strings to Khmer; `kmWatch` swaps text on screen
   (MutationObserver). So far: interface, level and lesson titles, lesson 1. Voice stays English. Needs a native reviewer.
 - The voice never reads markup: `flowing()` in make_voice.py turns pause dots into commas/full stops so each line is one

@@ -143,7 +143,8 @@ def jobs():
             add(f"c-at{i}-s{k}", COACH, dot(plain(x["heading"])) + " " + plain(x["body"]))
             if x.get("before") and x.get("now"):
                 add(f"c-lesson{i}-ask" if pk == 0 else f"c-lesson{i}-p{pk}-ask", COACH, dot(x["heading"]) + " Which is the professional way?")
-                add(f"qz{i}-a", COACH, x["before"]["text"]); add(f"qz{i}-b", COACH, x["now"]["text"])
+                qp = f"qz{i}" if pk == 0 else f"qz{i}-p{pk}"   # one clip pair per before/now card
+                add(f"{qp}-a", COACH, x["before"]["text"]); add(f"{qp}-b", COACH, x["now"]["text"])
                 add(f"c-lesson{i}-p{pk}-note", COACH, x.get("pairWhy") or (x["rules"][0]["detail"] if x.get("rules") else plain(x["body"]))); pk += 1
             for j, f in enumerate(x.get("flow", [])):
                 add(f"c-at{i}-s{k}-f{j}", COACH, f"Step {words(j + 1)}: {dot(f['title'])} {dot(f['sub'])}")

@@ -7101,7 +7101,7 @@ function viewHome(){
 }
 /* Camera: s = pixels per world unit. Frame a step so its neighbours sit ~62px apart, a little below centre. */
 function camFor(step,W,H){ const over=Math.min(W/MW,H/(MH-60));
-  if(!step||!MTN.steps.indexOf(step)) return camOverview(W,H);
+  if(!step) return camOverview(W,H);   // step 1 zooms in too, to the entrance
   let s=Math.min(2.4,Math.max(over,0.9,95/Math.max(step.arc,1)));
   // In the last camp, keep the summit in view above you.
   if(step.ui===MTN.us.length-1){ const top=PEAK[1]-110; s=Math.min(s,(H-90)/(step.y-top)); return {x:step.x*0.5+250,y:top+H/2/s,s}; }
@@ -7160,7 +7160,7 @@ function drawScene(){ const st=$('mstage'); if(!st) return;
   if(just&&just.done){ flown=true; clearTimeout(flyT); flyT=0; camMode='you'; zoomLabel(); camTo(camFor(just,W,H),false); mtnDrag(st); return playUnlock(just); }
   // Once per visit: the whole mountain first, then fly in to where you are.
   if(flyT) camTo(camOverview(W,H),false);
-  else if(!flown&&camMode==='you'&&edge&&MTN.steps.indexOf(edge)>0){ flown=true; camTo(camOverview(W,H),false);
+  else if(!flown&&camMode==='you'&&edge){ flown=true; camTo(camOverview(W,H),false);
     flyT=setTimeout(()=>{ flyT=0; const s2=$('mstage'); if(s2&&camMode==='you') camTo(camFor(MTN.edge,s2.clientWidth,s2.clientHeight),true,1600); },700); }
   else camTo(camMode==='all'?camOverview(W,H):camFor(edge,W,H),false);
   mtnDrag(st); }

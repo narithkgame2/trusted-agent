@@ -528,6 +528,13 @@ main.home{ padding-bottom:0; }
 .mn.fog:not(.is-now) .node{ left:-6px; top:-6px; width:12px; height:12px; border-width:1.5px; outline:none; }
 .mn.fog .nnum, .mn.fog .node svg, .mn.fog .mstars{ display:none; }
 .mcamp.locked{ opacity:.75; }
+.fbk{ margin-top:22px; padding:16px 18px; border:1px solid var(--line); border-radius:18px; background:var(--card); }
+.fbk > p{ margin:0 0 12px; font-weight:600; } .fbk-row{ display:flex; gap:10px; }
+.fbk-row button{ flex:1; display:flex; align-items:center; justify-content:center; gap:8px; padding:11px 12px; border-radius:999px; border:1px solid var(--line); background:var(--bg); font:inherit; font-weight:600; color:var(--text); cursor:pointer; }
+.fbk-row button.on.yes{ border-color:#2E8B57; background:#E8F2EC; color:#1F6B41; } .fbk-row button.on.no{ border-color:#B7791F; background:#FBF1E1; color:#8A5A14; }
+.fbk textarea{ display:block; width:100%; min-height:76px; margin-top:12px; padding:10px 12px; border:1px solid var(--line); border-radius:12px; font:inherit; background:var(--bg); color:var(--text); resize:vertical; }
+.fbk-send{ display:block; width:100%; margin-top:10px; padding:11px; border:0; border-radius:999px; background:var(--ink,#1B2430); color:#fff; font:inherit; font-weight:600; cursor:pointer; }
+.fbk > p.fbk-thanks{ margin:12px 0 0; font-weight:400; color:var(--mute); }
 .solid-btn .cont-main{ display:block; } .solid-btn .cont-sub{ display:block; margin-top:2px; font-size:.8rem; font-weight:500; opacity:.78; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; } .j-cont .cont-sub{ white-space:normal!important; text-wrap:balance; } .mcamp.locked .camp-dot{ background:var(--mute); box-shadow:none; }
 .mflag{ width:0; height:0; z-index:2; pointer-events:none !important; }
 .mflag .me{ left:2px; bottom:22px; margin:0; }
@@ -8453,6 +8460,10 @@ function lessonAct(a,btn){
   const c=lsess.cards[lsess.n], P=lsess.kind==='lesson'?LESSONS[lsess.i].practice:null;
   if(a==='ls-exit'){ const f=lsess.from; endLesson(); return go(f); }
   if(a==='ls-stop-here'){ const f=lsess.from||'home'; endLesson(); return go(f); }
+  if(a==='ls-fb'&&c.type==='part_done'){ const k=fbKey(lsess.i,c), v=btn.dataset.v; state.fb=state.fb||{}; if(state.fb[k]) return;   // one answer per part
+    state.fb[k]={a:v}; fbQueue(lsess.i,c,v==='yes'?'Yes':'Not really'); return render(); }
+  if(a==='ls-fb-send'&&c.type==='part_done'){ const k=fbKey(lsess.i,c), t=(document.getElementById('fbText')||{}).value||''; if(t.trim()) fbQueue(lsess.i,c,'Comment',t.trim().slice(0,500));
+    state.fb[k].sent=true; save(); return render(); }
   if(a==='ls-next'){ if(lsess.n<lsess.cards.length-1){ lsess.n++; enterCard(); } return; }
   if(a==='ls-why'){ c.why=true; return render(); }
   if(a==='ls-rd'){ stopAll(); const t=++tok; document.querySelector('#main').classList.remove('rd-seq');
@@ -8542,6 +8553,22 @@ const KIND={learn:['Learn','<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.
 const KIND_OF={breathe:'practice',intro:'learn',sec:'learn',step:'learn',secx:'learn',rule:'learn',debrief:'learn',rp:'practice',say:'practice',decide:'decide',principle:'decide',quiz:'quiz',q:'quiz',pq:'quiz',reflect:'reflect',part_done:'learn'};
 /* Part done: the part's score, today's goal and the streak, so finishing a part feels like progress.
    English lessons only for now: these words have no reviewed Khmer yet, and a lesson never mixes languages. */
+/* Feedback on Part done (2026-12-14). Answers go to the owner's Google Form (free, no server); with no form set they stay
+   on this device. Sent: lesson, part, Yes / Not really / Comment, the optional comment. Never a name or contact. */
+const FEEDBACK={form:'', lesson:'', part:'', answer:'', comment:''};   // form: the id in docs.google.com/forms/d/e/<id>/viewform; the rest: entry.NNN
+const fbKey=(i,c)=>`${i}-${c.partIdx||0}`;
+function fbQueue(i,c,answer,comment=''){ (state.fbQ=state.fbQ||[]).push({lesson:LESSONS[i].title,part:`${(c.partIdx||0)+1} of ${c.totalParts||1}`,answer,comment,t:Date.now()}); save(); fbFlush(); }
+function fbFlush(){ if(!FEEDBACK.form||!(state.fbQ||[]).length||!navigator.onLine) return;
+  const q=state.fbQ.slice(); q.forEach(x=>{ const b=new URLSearchParams(); b.set(FEEDBACK.lesson,x.lesson); b.set(FEEDBACK.part,x.part); b.set(FEEDBACK.answer,x.answer); if(x.comment) b.set(FEEDBACK.comment,x.comment);
+    fetch(`https://docs.google.com/forms/d/e/${FEEDBACK.form}/formResponse`,{method:'POST',mode:'no-cors',body:b}).then(()=>{ state.fbQ=(state.fbQ||[]).filter(y=>y!==x&&!(y.t===x.t&&y.answer===x.answer)); save(); }).catch(()=>{}); }); }
+function fbHTML(i,c){ if(curLang()!=='en') return '';   // English only until the words are reviewed in Khmer
+  const f=(state.fb||{})[fbKey(i,c)];
+  const btn=(v,label)=>`<button type="button" class="${f&&f.a===v?'on '+v:''}" data-act="ls-fb" data-v="${v}">${label}</button>`;
+  const row=`<div class="fbk-row">${btn('yes','👍 Yes')}${btn('no','👎 Not really')}</div>`;
+  let more='';
+  if(f&&(f.a==='yes'||f.sent)) more=`<p class="fbk-thanks">Thank you. It helps us improve the training.</p>`;
+  else if(f&&f.a==='no') more=`<textarea id="fbText" maxlength="500" placeholder="What was unclear or too long? (optional)"></textarea><button type="button" class="fbk-send" data-act="ls-fb-send">Send</button>`;
+  return `<div class="fbk"><p>Was this part helpful?</p>${row}${more}</div>`; }
 function partStats(i,c){
   if(curLang()!=='en') return '';
   const ps=(state.partScore&&state.partScore[i]&&state.partScore[i][c.partIdx])||null, d=streak();
@@ -8564,7 +8591,7 @@ function viewLessonSession(){
     const pNum=(c.partIdx||0)+1, tot=c.totalParts||1;
     body=`<div class="ls-ico">${ICO.done}</div><p class="eyebrow">${esc(l.title)} · Part ${pNum} of ${tot} complete</p>
       <h1 class="fx-title">Part done</h1>${partStats(i,c)}<p class="ctx" style="margin-top:14px">What you learned</p>
-      <ul class="at-objs">${(c.learned||[]).map(o=>`<li>${esc(o)}</li>`).join('')}</ul>`;
+      <ul class="at-objs">${(c.learned||[]).map(o=>`<li>${esc(o)}</li>`).join('')}</ul>${fbHTML(i,c)}`;
     ft=`<div class="fx-btns"><button class="ghost-btn" type="button" data-act="ls-stop-here">Stop here</button><button class="solid-btn" type="button" data-act="ls-next">Continue</button></div>`; }
   else if(c.type==='intro'&&l.decision){ const d=l.decision;
     body=`<p class="eyebrow">Step ${stepNo('lesson',i)} · Tough call</p><h1 class="fx-title">${esc(l.title)}</h1><div class="at-pic">${atSVG(d.svg,l.title)}</div><p class="at-body">${esc(d.situation)}</p>`;
@@ -9143,7 +9170,7 @@ if(document.fonts) document.fonts.ready.then(()=>{ if(state.route.name==='home')
 matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change',()=>{ if(state.route.name==='home') drawScene(); });
 $('backBtn').addEventListener('click',()=>{ if(sess) act('exit'); else go($('backBtn').dataset.go); });
 $('main').addEventListener('click',e=>{ const b=e.target.closest('[data-act]'); if(b) act(b.dataset.act,b); });
-load(); if(state.vsV!==2){ state.vsV=2; delete state.voiceSrc; save(); }   // once: every device back to the natural voices (an old "Device voice" choice made everything robotic)
+load(); setTimeout(fbFlush,4000); addEventListener('online',fbFlush); if(state.vsV!==2){ state.vsV=2; delete state.voiceSrc; save(); }   // once: every device back to the natural voices (an old "Device voice" choice made everything robotic)
 state.route={name:'home'}; render(); kmWatch(); scrollToNow(); offlineInit(); setTimeout(()=>loadMineReady.then(pvBuild),1000);   // every visit opens on the mountain, at your current step
 const loadMineReady=loadMine().then(()=>{ if(['studio','settings'].includes(state.route.name)) render(); });
 

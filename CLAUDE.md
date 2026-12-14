@@ -82,6 +82,10 @@ text, one idea per card, natural voices, a journey home screen (a tower: each le
   private limit $220,000 (story only, not market figures). Script `tools/add_buyer_seller.py` (one-off); pictures
   `tools/pics/make_buyer_seller_pics.py` (HTML scenes over the Gemini cast). Each before/now card in a lesson has its own
   clips: `qz{i}-a/b` for the first, `qz{i}-p{k}-a/b` for the next (before, every pair in a lesson shared one clip).
+- Feedback (2026-12-14): "Was this part helpful?" on Part done (`fbHTML`, English lessons only). One answer per part
+  (`state.fb`), optional comment after "Not really". Answers wait in `state.fbQ` and go to the owner's Google Form
+  (`FEEDBACK` = form id + entry ids; empty = kept on the device) by a no-cors POST; retried at start and when back online.
+  Sent: lesson title, part, Yes / Not really / Comment, comment text. Never a name or contact.
 - Khmer draft (hidden: the switch shows only with `?km` in the URL; to be redone with Gemini): Settings → Language (`state.lang`). `KM` maps exact English strings to Khmer; `kmWatch` swaps text on screen
   (MutationObserver). So far: interface, level and lesson titles, lesson 1. Voice stays English. Needs a native reviewer.
 - The voice never reads markup: `flowing()` in make_voice.py turns pause dots into commas/full stops so each line is one

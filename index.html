@@ -449,7 +449,7 @@ body.focus main{ padding-top:16px; padding-bottom:calc(240px + env(safe-area-ins
 @media (min-width:1080px){ .j-cont{ display:block; } .cont-bar{ display:none !important; } }
 @media (min-width:1200px){ .home-grid{ grid-template-columns:minmax(0,1fr) 300px; gap:48px; } }
 .cont-bar{ position:fixed; left:0; right:0; bottom:calc(var(--tabh) + env(safe-area-inset-bottom,0px)); z-index:6; padding:12px 18px; display:flex; justify-content:center; pointer-events:none; }
-.cont-bar .solid-btn{ pointer-events:auto; width:100%; max-width:440px; padding:15px 20px; font-size:1rem; box-shadow:0 1px 0 var(--ink-d), 0 14px 30px -12px rgba(0,0,0,.55); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.cont-bar .solid-btn{ pointer-events:auto; width:100%; max-width:440px; padding:10px 20px 11px; font-size:1rem; box-shadow:0 1px 0 var(--ink-d), 0 14px 30px -12px rgba(0,0,0,.55); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
 main.home{ padding-bottom:0; }
 @media (min-width:900px){ .cont-bar{ left:250px; bottom:18px; } main.home{ padding-bottom:0; } }
 .stat small{ font-size:.66rem; font-weight:500; color:var(--dim); margin-left:1px; }
@@ -527,7 +527,8 @@ main.home{ padding-bottom:0; }
 /* Locked levels stay quiet: small dots, no numbers, so a new agent sees the next floor, not 38 steps. */
 .mn.fog:not(.is-now) .node{ left:-6px; top:-6px; width:12px; height:12px; border-width:1.5px; outline:none; }
 .mn.fog .nnum, .mn.fog .node svg, .mn.fog .mstars{ display:none; }
-.mcamp.locked{ opacity:.75; } .mcamp.locked .camp-dot{ background:var(--mute); box-shadow:none; }
+.mcamp.locked{ opacity:.75; }
+.solid-btn .cont-main{ display:block; } .solid-btn .cont-sub{ display:block; margin-top:2px; font-size:.8rem; font-weight:500; opacity:.78; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; } .j-cont .cont-sub{ white-space:normal!important; text-wrap:balance; } .mcamp.locked .camp-dot{ background:var(--mute); box-shadow:none; }
 .mflag{ width:0; height:0; z-index:2; pointer-events:none !important; }
 .mflag .me{ left:2px; bottom:22px; margin:0; }
 .mn.is-now .node{ animation:nowPulse 2.4s ease-in-out infinite; }
@@ -7007,7 +7008,7 @@ function viewJourney(us){
   const nx=nextItem(), nxProg=nx&&nx.kind==='lesson'?lessonPartProgress(nx.i):'';
   return `<aside class="journey home-rail"><p class="eyebrow">Your climb</p><div class="j-rank">${RANKS[c.r]}</div>
     <p class="j-next">${fmtM(c.alt)}${next?` · next: ${RANKS[c.r+1]}`:''}</p>
-    ${profileSVG(c.alt)}${nx?`<button class="solid-btn j-cont" type="button" data-act="nextup">Continue · ${esc(nx.title)}${nxProg?` · ${nxProg}`:''}</button>`:'<p class="j-next" style="margin-top:8px">Every level complete.</p>'}</aside>`;
+    ${profileSVG(c.alt)}${nx?`<button class="solid-btn j-cont" type="button" data-act="nextup"><span class="cont-main">Continue</span><small class="cont-sub">${esc(nx.title)}${nxProg?` · ${nxProg}`:''}</small></button>`:'<p class="j-next" style="margin-top:8px">Every level complete.</p>'}</aside>`;
 }
 /* ---------------- THE MOUNTAIN ----------------
    Home is one screen: a mountain seen from afar, the trail switching back and forth up its face.
@@ -7096,7 +7097,7 @@ function viewHome(){
     <div class="mstage" id="mstage"><svg class="mart" id="mart" aria-hidden="true"><g id="mworld"></g></svg><svg class="mtrail" id="mtrail" aria-hidden="true"></svg>
       <div class="mlayer" id="mlayer"></div><div class="msheet" id="msheet" hidden></div>
       <button class="mzoom" type="button" data-act="mzoom" id="mzoom"></button></div>
-    ${now?`<div class="cont-bar"><button class="solid-btn" type="button" data-act="nextup">Continue · ${esc(now.title)}${nowProg?` · ${nowProg}`:''}</button></div>`:''}</div></div>`;
+    ${now?`<div class="cont-bar"><button class="solid-btn" type="button" data-act="nextup"><span class="cont-main">Continue</span><small class="cont-sub">${esc(now.title)}${nowProg?` · ${nowProg}`:''}</small></button></div>`:''}</div></div>`;
 }
 /* Camera: s = pixels per world unit. Frame a step so its neighbours sit ~62px apart, a little below centre. */
 function camFor(step,W,H){ const over=Math.min(W/MW,H/(MH-60));
